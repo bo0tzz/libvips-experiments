@@ -1,0 +1,4 @@
+#!/bin/bash
+# pkg-config wrapper: ask for --static flags only for MagickCore/MagickWand (they are static-only builds).
+for a in "$@"; do case $a in Magick*) exec pkg-config --static "$@";; esac; done
+exec pkg-config "$@"

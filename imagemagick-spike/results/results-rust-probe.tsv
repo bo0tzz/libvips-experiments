@@ -1,0 +1,223 @@
+pil_combined_larger_than_size	FAIL I/O error :Not enough bytes, expected 2 but found 0
+
+
+pil_composite	ok 2x1 Some(RGB) Some(Eight)
+pil_five_channels	ok 1x1 Some(RGB) Some(Eight)
+pil_hopper	ok 128x128 Some(RGB) Some(Eight)
+pil_hopper_merged	ok 128x128 Some(RGB) Some(Eight)
+pil_negative_layer_count	ok 100x100 Some(RGBA) Some(Eight)
+pil_negative_top_left_layer	ok 100x100 Some(RGBA) Some(Eight)
+pil_psd-large-bytecounts	FAIL Too large dimensions, supported 16384 but found 4294967295
+
+pil_psd-oob-write-overflow	ok 10x10 Some(Luma) Some(Eight)
+pil_psd-oob-write-x	ok 1x1 Some(RGB) Some(Eight)
+pil_psd-oob-write-y	ok 1x1 Some(RGB) Some(Eight)
+pil_psd-oob-write	ok 100x100 Some(RGB) Some(Eight)
+pil_rgba	ok 100x100 Some(RGBA) Some(Eight)
+pil_timeout-1ee28a249896e05b83840ae8140622de8e648ba9	FAIL Unknown compression format
+
+pil_timeout-598843abc37fc080ec36a2699ebbd44f795d3a6f	FAIL Unknown compression format
+
+pil_timeout-c8efc3fded6426986ba867a399791bae544f59bc	FAIL Unknown compression format
+
+pil_timeout-dedc7a4ebd856d79b4359bbcc79e8ef231ce38f6	ok 128x128 Some(RGB) Some(Eight)
+pt_0layers	ok 1600x1200 Some(RGB) Some(Eight)
+pt_0layers_tblocks	ok 150x150 Some(RGB) Some(Eight)
+pt_16bit5x5	ok 5x5 Some(RGB) Some(Sixteen)
+pt_1layer	ok 101x55 Some(RGB) Some(Eight)
+pt_1layer2	ok 101x55 Some(RGB) Some(Eight)
+pt_2layer_8ele_tblocks	ok 1x1 Some(RGB) Some(Eight)
+pt_2layers	ok 101x55 Some(RGB) Some(Eight)
+pt_300dpi	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_32bit	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_32bit5x5	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_adjustment-fillers	ok 512x512 Some(RGB) Some(Eight)
+pt_adjustment-mask	ok 512x512 Some(RGB) Some(Eight)
+pt_advanced-blending	ok 1200x628 Some(RGBA) Some(Eight)
+pt_artboard-bgcolor	ok 750x550 Some(RGBA) Some(Eight)
+pt_artboard-duplicate	ok 900x500 Some(RGBA) Some(Eight)
+pt_artboard	ok 1154x1061 Some(RGBA) Some(Eight)
+pt_background-red-opacity-80	ok 1000x867 Some(RGBA) Some(Eight)
+pt_blend-and-clipping	ok 512x512 Some(RGB) Some(Eight)
+pt_broken-groups	ok 621x514 Some(RGBA) Some(Eight)
+pt_clip-adjustment	ok 32x32 Some(RGBA) Some(Eight)
+pt_clipping-mask	ok 360x200 Some(RGB) Some(Eight)
+pt_clipping-mask2	ok 512x512 Some(RGB) Some(Eight)
+pt_clipping-mask3	ok 32x32 Some(RGB) Some(Eight)
+pt_clipping-mask4	ok 32x32 Some(RGBA) Some(Eight)
+pt_clipping-mask5	ok 32x32 Some(RGBA) Some(Eight)
+pt_cmyk-alpha-spot	FAIL Unsupported channel count 6
+
+pt_cmyk-gray-ramp	ok 144x16 Some(CMYK) Some(Eight)
+pt_cmyk-spot	FAIL Unsupported channel count 7
+
+pt_colormodes_100x20_1bit_bitmap_rle	FAIL Unsupported bit depth 1, supported depths are 8 and 16
+
+pt_colormodes_20x5_1bit_bitmap	FAIL Unsupported bit depth 1, supported depths are 8 and 16
+
+pt_colormodes_4x4_16bit_cmyk	ok 4x4 Some(CMYK) Some(Sixteen)
+pt_colormodes_4x4_16bit_grayscale	ok 4x4 Some(Luma) Some(Sixteen)
+pt_colormodes_4x4_16bit_lab	FAIL Unsupported color format  LabColor, supported formats RGB,CMYK and Grayscale currently
+
+pt_colormodes_4x4_16bit_multichannel	FAIL Unsupported color format  DuoTone, supported formats RGB,CMYK and Grayscale currently
+
+pt_colormodes_4x4_16bit_rgb	ok 4x4 Some(RGB) Some(Sixteen)
+pt_colormodes_4x4_1bit_bitmap	FAIL Unsupported bit depth 1, supported depths are 8 and 16
+
+pt_colormodes_4x4_32bit_grayscale	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_colormodes_4x4_32bit_rgb	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_colormodes_4x4_8bit_cmyk	ok 4x4 Some(CMYK) Some(Eight)
+pt_colormodes_4x4_8bit_duotone	FAIL Unknown color mode
+
+pt_colormodes_4x4_8bit_grayscale	ok 4x4 Some(Luma) Some(Eight)
+pt_colormodes_4x4_8bit_index_color	FAIL Unsupported color format  IndexedColor, supported formats RGB,CMYK and Grayscale currently
+
+pt_colormodes_4x4_8bit_lab	FAIL Unsupported color format  LabColor, supported formats RGB,CMYK and Grayscale currently
+
+pt_colormodes_4x4_8bit_rgb	ok 4x4 Some(RGB) Some(Eight)
+pt_colormodes_4x4_8bit_rgba	ok 4x4 Some(RGBA) Some(Eight)
+pt_effect-stroke-gradient	ok 128x128 Some(RGB) Some(Eight)
+pt_empty-group	ok 100x150 Some(RGB) Some(Eight)
+pt_empty-layer	ok 100x150 Some(RGB) Some(Eight)
+pt_fill_adjustments	ok 256x256 Some(RGB) Some(Eight)
+pt_gradient-fill	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_gradient-sizes	ok 105x105 Some(RGBA) Some(Eight)
+pt_gradient-styles	ok 160x182 Some(RGBA) Some(Eight)
+pt_gray0	FAIL Bad RLE
+
+pt_gray1	ok 1800x1200 Some(Luma) Some(Eight)
+pt_group	ok 100x200 Some(RGB) Some(Eight)
+pt_hidden-groups	ok 100x200 Some(RGB) Some(Eight)
+pt_hidden-layer	ok 100x150 Some(RGB) Some(Eight)
+pt_history	ok 100x150 Some(RGB) Some(Eight)
+pt_layer-name-emoji	ok 4x4 Some(RGB) Some(Eight)
+pt_layer_comps	ok 200x200 Some(RGB) Some(Eight)
+pt_layer_effects	ok 800x640 Some(RGB) Some(Eight)
+pt_layer_mask_data	ok 200x200 Some(RGB) Some(Eight)
+pt_layer_params	ok 600x600 Some(RGB) Some(Eight)
+pt_mask-density-layermask	ok 32x32 Some(RGB) Some(Eight)
+pt_mask-density-layervectormask	ok 32x32 Some(RGB) Some(Eight)
+pt_mask-density-vectormask	ok 32x32 Some(RGB) Some(Eight)
+pt_mask-disabled	ok 100x150 Some(RGB) Some(Eight)
+pt_mask-index	ok 1000x867 Some(RGBA) Some(Eight)
+pt_mask-parameters-no-real-channel	ok 256x256 Some(RGB) Some(Eight)
+pt_mask-vector-density	ok 32x32 Some(RGB) Some(Eight)
+pt_mask	ok 100x150 Some(RGB) Some(Eight)
+pt_mask_parameters	ok 200x200 Some(RGB) Some(Eight)
+pt_masks	ok 640x1394 Some(RGB) Some(Eight)
+pt_masks2	ok 640x1136 Some(RGB) Some(Eight)
+pt_masks3	ok 32x32 Some(RGB) Some(Eight)
+pt_metadata	ok 100x100 Some(RGBA) Some(Eight)
+pt_multichannel-pattern-fill	ok 32x32 Some(RGB) Some(Eight)
+pt_note	ok 300x300 Some(RGB) Some(Eight)
+pt_opacity-fill	ok 32x32 Some(RGBA) Some(Eight)
+pt_passthrough_blendmodes1	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_blendmodes2	ok 32x32 Some(RGBA) Some(Eight)
+pt_passthrough_blendmodes3	ok 32x32 Some(RGBA) Some(Eight)
+pt_passthrough_clipping_mask_adjustment	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_clipping_mask_blendmode	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_fill_adjustment	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_fill_blendmode	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_opacity	ok 32x32 Some(RGB) Some(Eight)
+pt_passthrough_vector_mask	ok 32x32 Some(RGB) Some(Eight)
+pt_patterns	ok 256x256 Some(RGB) Some(Eight)
+pt_pen-text	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_placedLayer	ok 256x256 Some(RGB) Some(Eight)
+pt_semi-transparent-layers	ok 100x100 Some(RGB) Some(Eight)
+pt_slices	ok 240x180 Some(RGB) Some(Eight)
+pt_smart-object-slice	ok 100x100 Some(RGB) Some(Eight)
+pt_smart-object-v8	ok 16x16 Some(RGB) Some(Eight)
+pt_stroke-center-no-fill	ok 100x100 Some(RGB) Some(Eight)
+pt_stroke-center	ok 100x100 Some(RGB) Some(Eight)
+pt_stroke-outer-no-fill	ok 100x100 Some(RGB) Some(Eight)
+pt_stroke-outer	ok 100x100 Some(RGB) Some(Eight)
+pt_stroke	ok 256x256 Some(RGB) Some(Eight)
+pt_text	ok 400x400 Some(RGB) Some(Eight)
+pt_transparentbg-gimp	ok 40x40 Some(RGBA) Some(Eight)
+pt_transparentbg	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_unicode_pathname	ok 1024x1352 Some(RGB) Some(Eight)
+pt_vector-mask-disabled	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_vector-mask	FAIL Unsupported bit depth 32, supported depths are 8 and 16
+
+pt_vector-mask2	ok 32x32 Some(RGBA) Some(Eight)
+pt_vector-mask3	ok 256x256 Some(RGBA) Some(Eight)
+bmp_b_badbitcount	FAIL Format error decoding Bmp: Invalid channel bit count for RGB: 30000
+bmp_b_badbitssize	ok 127x64 Rgb8
+bmp_b_baddens1	ok 127x64 Rgb8
+bmp_b_baddens2	ok 127x64 Rgb8
+bmp_b_badfilesize	ok 127x64 Rgb8
+bmp_b_badheadersize	FAIL The decoder for Bmp does not support the format features Unknown bitmap header type (size=66)
+bmp_b_badpalettesize	FAIL Format error decoding Bmp: Palette size 305402420 exceeds maximum size for BMP with bit count of 8
+bmp_b_badplanes	FAIL Format error decoding Bmp: More than one plane
+bmp_b_badrle	FAIL Format error decoding Bmp: Corrupt RLE data
+bmp_b_badwidth	FAIL Format error decoding Bmp: Negative width (-127)
+bmp_b_pal8badindex	ok 127x64 Rgb8
+bmp_b_reallybig	FAIL Format error decoding Bmp: Image too large (one of (3000000, 2000000) > soft limit of 65535)
+bmp_b_rletopdown	FAIL Format error decoding Bmp: Invalid image type 1 for top-down image.
+bmp_b_shortfile	FAIL failed to fill whole buffer
+bmp_g_pal1	ok 127x64 Rgb8
+bmp_g_pal1bg	ok 127x64 Rgb8
+bmp_g_pal1wb	ok 127x64 Rgb8
+bmp_g_pal4	ok 127x64 Rgb8
+bmp_g_pal4rle	ok 127x64 Rgb8
+bmp_g_pal8-0	ok 127x64 Rgb8
+bmp_g_pal8	ok 127x64 Rgb8
+bmp_g_pal8nonsquare	ok 127x32 Rgb8
+bmp_g_pal8os2	ok 127x64 Rgb8
+bmp_g_pal8rle	ok 127x64 Rgb8
+bmp_g_pal8topdown	ok 127x64 Rgb8
+bmp_g_pal8v4	ok 127x64 Rgb8
+bmp_g_pal8v5	ok 127x64 Rgb8
+bmp_g_pal8w124	ok 124x61 Rgb8
+bmp_g_pal8w125	ok 125x62 Rgb8
+bmp_g_pal8w126	ok 126x63 Rgb8
+bmp_g_rgb16-565	ok 127x64 Rgb8
+bmp_g_rgb16-565pal	ok 127x64 Rgb8
+bmp_g_rgb16	ok 127x64 Rgb8
+bmp_g_rgb24	ok 127x64 Rgb8
+bmp_g_rgb24pal	ok 127x64 Rgb8
+bmp_g_rgb32	ok 127x64 Rgb8
+bmp_g_rgb32bf	ok 127x64 Rgb8
+bmp_q_pal1p1	ok 127x64 Rgb8
+bmp_q_pal2	ok 127x64 Rgb8
+bmp_q_pal4rletrns	ok 127x64 Rgb8
+bmp_q_pal8offs	ok 127x64 Rgb8
+bmp_q_pal8os2sp	ok 127x64 Rgb8
+bmp_q_pal8os2v2-16	FAIL The decoder for Bmp does not support the format features Unknown bitmap header type (size=16)
+bmp_q_pal8os2v2	FAIL The decoder for Bmp does not support the format features Unknown bitmap header type (size=64)
+bmp_q_pal8oversizepal	FAIL Format error decoding Bmp: Palette size 300 exceeds maximum size for BMP with bit count of 8
+bmp_q_pal8rletrns	ok 127x64 Rgb8
+bmp_q_rgb16-231	ok 127x64 Rgb8
+bmp_q_rgb24jpeg	FAIL The decoder for Bmp does not support the format features JPEG compression
+bmp_q_rgb24largepal	ok 127x64 Rgb8
+bmp_q_rgb24lprof	ok 127x64 Rgb8
+bmp_q_rgb24png	FAIL The decoder for Bmp does not support the format features PNG compression
+bmp_q_rgb24prof	ok 127x64 Rgb8
+bmp_q_rgb32-111110	ok 127x64 Rgb8
+bmp_q_rgb32bf-xbgr	ok 127x64 Rgb8
+bmp_q_rgb32fakealpha	ok 127x64 Rgb8
+bmp_q_rgb32h52	ok 127x64 Rgb8
+bmp_q_rgba16-4444	ok 127x64 Rgba8
+bmp_q_rgba32	ok 127x64 Rgba8
+bmp_q_rgba32abf	FAIL Format error decoding Bmp: Unknown image compression type 6
+bmp_q_rgba32h56	ok 127x64 Rgba8
+eps_1	ok 100x67 Rgb8
+hopper	ok 128x128 Rgb8
+hopper_emboss_3x3	ok 128x128 Rgb8
+hopper_emboss_5x5	ok 128x128 Rgb8
+hopper_rle8	ok 128x128 Rgb8
+hopper_rle8_grayscale	ok 256x10 Rgb8
+hopper_rle8_row_overflow	ok 128x128 Rgb8
+l2rgb_read	FAIL Format error decoding Bmp: Image too large (one of (3158064, 48) > soft limit of 65535)
+mmap_error	ok 127x64 Rgb8
+rgb32bf-abgr	ok 127x64 Rgba8
+rgb32bf-rgba	ok 127x64 Rgba8

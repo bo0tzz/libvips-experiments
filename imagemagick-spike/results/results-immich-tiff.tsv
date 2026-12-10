@@ -1,0 +1,170 @@
+sample	IM(today)	tiffload	result	detail
+big_8000x6000_strips	ok	ok	same	8000x6000 rgb mean=0.00 max=0 alpha_max=0 avgIM=129 avgTIF=129
+big_8000x6000_tiled	ok	ok	same	8000x6000 rgb mean=0.00 max=0 alpha_max=0 avgIM=129 avgTIF=129
+bilevel_g4	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=145 avgTIF=145
+bilevel_none	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=145 avgTIF=145
+cmyk16_icc	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=120 avgTIF=120
+cmyk8	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=125 avgTIF=125
+cmyk8_icc	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=120 avgTIF=120
+cmyk8_icc_jpeg	ok	ok	same	640x480 rgb mean=0.01 max=6 alpha_max=0 avgIM=120 avgTIF=120
+cmyka8_icc	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=120 avgTIF=120
+gray16	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=136 avgTIF=136
+gray32_float	ok	ok	DIFF pixels	640x480 rgb mean=252.00 max=255 alpha_max=0 avgIM=252 avgTIF=0
+gray8	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=136 avgTIF=136
+gray8_jpeg	ok	ok	same	640x480 rgb mean=0.00 max=1 alpha_max=0 avgIM=136 avgTIF=136
+gray8_miniswhite	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=136 avgTIF=136
+graya8	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=136 avgTIF=136
+multipage3	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+multipage_samesize	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient1	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient2	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient3	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient4	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient5	ok	ok	same	480x640 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient6	ok	ok	same	480x640 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient6_jpeg	ok	ok	DIFF pixels	480x640 rgb mean=113.45 max=255 alpha_max=0 avgIM=35 avgTIF=130
+orient7	ok	ok	same	480x640 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+orient8	ok	ok	same	480x640 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+palette8	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=128 avgTIF=128
+pyramid_pages	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+pyramid_subifd	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb16_bigendian	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb16_deflate_pred	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb16_float	ok	ok	DIFF pixels	640x480 rgb mean=45.00 max=74 alpha_max=0 avgIM=130 avgTIF=175
+rgb16_icc_p3	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=123 avgTIF=123
+rgb16_none	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb32_float	ok	ok	DIFF pixels	640x480 rgb mean=77.01 max=255 alpha_max=0 avgIM=252 avgTIF=175
+rgb32_float_hdr	ok	ok	DIFF pixels	640x480 rgb mean=22.58 max=255 alpha_max=0 avgIM=252 avgTIF=229
+rgb32_uint	ok	ok	DIFF pixels	640x480 rgb mean=142.08 max=255 alpha_max=0 avgIM=252 avgTIF=110
+rgb64_float	ok	FAIL: DECODE-FAIL tiffload: tiff2vips: samples out of range	only one loads	
+rgb8_bigendian	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_bigtiff	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_bigtiff_lzw	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_deflate	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_extra_unspecified	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_icc_p3	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=123 avgTIF=123
+rgb8_icc_srgb	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_jpeg_rgb	ok	ok	same	640x480 rgb mean=0.00 max=1 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_jpeg_tiled	ok	ok	same	640x480 rgb mean=0.40 max=7 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_jpeg_ycbcr	ok	ok	DIFF pixels	640x480 rgb mean=113.45 max=255 alpha_max=0 avgIM=35 avgTIF=130
+rgb8_lzma	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_lzw	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_lzw_pred	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_none	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_packbits	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_planar	FAIL: DECODE-FAIL magickload: magickload: Magick: MaximumChannelsExceeded `tiff/rgb8_planar.tif' @ error/tiff.c/ReadTIFFImage/1326 (null)	ok	only one loads	
+rgb8_tiled	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_webp	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgb8_zstd	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgba16_unassoc	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgba8_assoc	ok	ok	same	640x480 rgb mean=0.01 max=1 alpha_max=0 avgIM=130 avgTIF=130
+rgba8_unassoc	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=130 avgTIF=130
+rgbf_icc_p3	ok	ok	DIFF pixels	640x480 rgb mean=127.93 max=255 alpha_max=0 avgIM=251 avgTIF=123
+thumb_first	ok	ok	same	80x60 rgb mean=0.00 max=0 alpha_max=0 avgIM=129 avgTIF=129
+10ct_32bit_128	FAIL: DECODE-FAIL magickload: magickload: Magick: ImproperImageHeader `pillow-tiff/10ct_32bit_128.tiff' @ error/tiff.c/ReadTIFFImage/1315 (null)	FAIL: DECODE-FAIL tiffload: tiff2vips: required field 262 missing	both fail	
+12bit.cropped	ok	FAIL: DECODE-FAIL tiffload: tiff2vips: samples_per_pixel not a whole number of bytes	only one loads	
+12in16bit	ok	ok	same	100x100 rgb mean=0.00 max=0 alpha_max=0 avgIM=0 avgTIF=0
+16_bit_binary_pgm	ok	ok	same	20x100 rgb mean=0.00 max=0 alpha_max=0 avgIM=0 avgTIF=0
+16_bit_noise	ok	ok	same	32x32 rgb mean=0.00 max=0 alpha_max=0 avgIM=0 avgTIF=0
+16bit.MM.cropped	ok	ok	same	64x64 rgb mean=0.00 max=0 alpha_max=0 avgIM=1 avgTIF=1
+16bit.MM.deflate	ok	ok	same	64x64 rgb mean=0.00 max=0 alpha_max=0 avgIM=1 avgTIF=1
+16bit.cropped	ok	ok	same	64x64 rgb mean=0.00 max=0 alpha_max=0 avgIM=1 avgTIF=1
+16bit.deflate	ok	ok	same	64x64 rgb mean=0.00 max=0 alpha_max=0 avgIM=1 avgTIF=1
+16bit.r	ok	ok	same	64x64 rgb mean=0.00 max=0 alpha_max=0 avgIM=1 avgTIF=1
+16bit.s	ok	ok	DIFF pixels	10x10 rgb mean=12.80 max=128 alpha_max=0 avgIM=13 avgTIF=26
+8bit.s	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=85 avgTIF=85
+child_ifd	ok	ok	DIFF pixels	32x32 rgb mean=99.72 max=255 alpha_max=0 avgIM=29 avgTIF=85
+child_ifd_jpeg	ok	ok	same	1x1 rgb mean=0.00 max=0 alpha_max=0 avgIM=0 avgTIF=0
+cmx3g8_wv_1998.260_0745_mcidas	ok	ok	same	1800x400 rgb mean=0.00 max=0 alpha_max=0 avgIM=28 avgTIF=28
+compression	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=230 avgTIF=230
+copyleft	ok	ok	same	220x220 rgb mean=0.00 max=0 alpha_max=0 avgIM=142 avgTIF=142
+g4-fillorder-test	ok	ok	same	218x84 rgb mean=0.00 max=0 alpha_max=0 avgIM=229 avgTIF=229
+g4-multi	ok	ok	same	3307x4677 rgb mean=0.00 max=0 alpha_max=0 avgIM=255 avgTIF=255
+g4_orientation_1	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_2	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_3	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_4	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_5	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_6	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_7	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+g4_orientation_8	ok	ok	same	590x88 rgb mean=0.00 max=0 alpha_max=0 avgIM=227 avgTIF=227
+hopper.Lab	ok	ok	DIFF pixels	128x128 rgb mean=62.91 max=188 alpha_max=0 avgIM=116 avgTIF=86
+hopper.iccprofile	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper.iccprofile_binary	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_bigtiff	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_bigtiff_be	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_float_dpi_2	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_float_dpi_3	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_float_dpi_None	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_g4	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=99 avgTIF=99
+hopper_g4_500	ok	ok	same	500x500 rgb mean=0.00 max=0 alpha_max=0 avgIM=99 avgTIF=99
+hopper_gray_4bpp	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=85 avgTIF=85
+hopper_jpg	ok	ok	DIFF pixels	128x128 rgb mean=0.16 max=10 alpha_max=0 avgIM=88 avgTIF=88
+hopper_lzma	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_lzw	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+hopper_unknown_pixel_mode	ok	ok	DIFF pixels	128x128 rgb mean=79.04 max=255 alpha_max=0 avgIM=255 avgTIF=176
+hopper_webp	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=88 avgTIF=88
+ifd_tag_type	ok	ok	same	640x512 rgb mean=0.00 max=0 alpha_max=0 avgIM=30 avgTIF=30
+imagedraw_polygon_width_I	ok	ok	same	100x100 rgb mean=0.00 max=0 alpha_max=0 avgIM=3 avgTIF=3
+imagedraw_rectangle_I	ok	ok	same	100x100 rgb mean=0.00 max=0 alpha_max=0 avgIM=4 avgTIF=4
+issue_2278	ok	ok	same	640x480 rgb mean=0.00 max=0 alpha_max=0 avgIM=231 avgTIF=231
+l_ycbcr	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: source input: Unknown pseudo-tag 65538 tiff2vips: source input: Unknown pse	same	1680x2218 rgb mean=0.00 max=0 alpha_max=0 avgIM=255 avgTIF=255
+lab-green	ok	ok	DIFF pixels	10x10 rgb mean=87.00 max=128 alpha_max=0 avgIM=95 avgTIF=89
+lab-red	ok	ok	DIFF pixels	10x10 rgb mean=120.00 max=228 alpha_max=0 avgIM=161 avgTIF=126
+lab	ok	ok	DIFF pixels	10x10 rgb mean=84.67 max=127 alpha_max=0 avgIM=170 avgTIF=255
+libtiff_segfault	FAIL: DECODE-FAIL magickload: magickload: Magick: MaximumChannelsExceeded `pillow-tiff/libtiff_segfault.tif' @ error/tiff.c/ReadTIFFImage/1326 (null)	FAIL: DECODE-FAIL tiffload: tiff2vips: samples out of range   (process:1108): VIPS-WARNING **: 17:17:27.923: Incorrect count for "StripOffsets"; tag ignored  (process	both fail	
+multipage-lastframe	ok	ok	same	20x20 rgb mean=0.00 max=0 alpha_max=0 avgIM=85 avgTIF=85
+multipage-mmap	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=43 avgTIF=43
+multipage	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=43 avgTIF=43
+multipage_multiple_frame_loop	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=43 avgTIF=43
+multipage_out_of_order	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=43 avgTIF=43
+multipage_single_frame_loop	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=43 avgTIF=43
+no_rows_per_strip	FAIL: DECODE-FAIL magickload: magickload: Magick: ImproperImageHeader `pillow-tiff/no_rows_per_strip.tif' @ error/tiff.c/ReadTIFFImage/1315 (null)	ok	only one loads	
+old-style-jpeg-compression-no-samplesperpixel	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: source input: Unknown pseudo-tag 65538 tiff2vips: source input: Unknown pse	DIFF pixels	4160x870 rgb mean=61.10 max=255 alpha_max=0 avgIM=48 avgTIF=81
+old-style-jpeg-compression	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: source input: Unknown pseudo-tag 65538 tiff2vips: source input: Unknown pse	DIFF pixels	4160x870 rgb mean=61.10 max=255 alpha_max=0 avgIM=48 avgTIF=81
+pil136	ok	ok	same	55x43 rgb mean=0.00 max=0 alpha_max=0 avgIM=17 avgTIF=17
+pil168	ok	ok	same	256x256 rgb mean=0.03 max=1 alpha_max=0 avgIM=115 avgTIF=115
+pport_g4	ok	ok	same	2548x3296 rgb mean=0.00 max=0 alpha_max=0 avgIM=234 avgTIF=234
+rdf	ok	ok	same	518x556 rgb mean=0.00 max=0 alpha_max=0 avgIM=241 avgTIF=241
+seek_too_large	FAIL: DECODE-FAIL magickload: magickload: Magick: pillow-tiff/seek_too_large.tif: Seek error accessing TIFF directory. `TIFFFetchDirectory' @ error/tiff.c/TIFFErrors/	FAIL: DECODE-FAIL magickload: magickload: Magick: pillow-tiff/seek_too_large.tif: Seek error accessing TIFF directory. `TIFFFetchDirectory' @ error/tiff.c/TIFFErrors/	both fail	
+separate_planar_extra_samples	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: Invalid strip byte count 0, strip 1   (process:1188): VIPS-WARNING **: 17:1	DIFF pixels	50x50 rgb mean=127.50 max=255 alpha_max=0 avgIM=128 avgTIF=128
+tiff_16bit_RGB	ok	ok	same	100x40 rgb mean=0.00 max=0 alpha_max=0 avgIM=31 avgTIF=31
+tiff_16bit_RGBa	ok	ok	same	100x40 rgb mean=0.00 max=0 alpha_max=0 avgIM=96 avgTIF=96
+tiff_adobe_deflate	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_gray_2_4_bpp_hopper2	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=78 avgTIF=78
+tiff_gray_2_4_bpp_hopper2I	ok	ok	DIFF pixels	128x128 rgb mean=165.99 max=255 alpha_max=0 avgIM=177 avgTIF=78
+tiff_gray_2_4_bpp_hopper2IR	ok	ok	DIFF pixels	128x128 rgb mean=165.99 max=255 alpha_max=0 avgIM=177 avgTIF=78
+tiff_gray_2_4_bpp_hopper2R	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=78 avgTIF=78
+tiff_gray_2_4_bpp_hopper4	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=84 avgTIF=84
+tiff_gray_2_4_bpp_hopper4I	ok	ok	DIFF pixels	128x128 rgb mean=131.85 max=255 alpha_max=0 avgIM=171 avgTIF=84
+tiff_gray_2_4_bpp_hopper4IR	ok	ok	DIFF pixels	128x128 rgb mean=131.85 max=255 alpha_max=0 avgIM=171 avgTIF=84
+tiff_gray_2_4_bpp_hopper4R	ok	ok	same	128x128 rgb mean=0.00 max=0 alpha_max=0 avgIM=84 avgTIF=84
+tiff_overflow_rows_per_strip	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: Not enough data for scanline 0, expected a request for at most 8062 bytes, 	DIFF pixels	278x374 rgb mean=170.12 max=255 alpha_max=0 avgIM=170 avgTIF=0
+tiff_strip_cmyk_16l_jpeg	ok	ok	same	100x100 rgb mean=0.00 max=0 alpha_max=0 avgIM=44 avgTIF=44
+tiff_strip_cmyk_jpeg	ok	ok	same	100x100 rgb mean=0.00 max=1 alpha_max=0 avgIM=44 avgTIF=44
+tiff_strip_planar_16bit_RGB	ok	ok	same	100x40 rgb mean=0.00 max=0 alpha_max=0 avgIM=31 avgTIF=31
+tiff_strip_planar_16bit_RGBa	ok	ok	same	100x40 rgb mean=0.00 max=0 alpha_max=0 avgIM=96 avgTIF=96
+tiff_strip_planar_lzw	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_strip_planar_raw	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_strip_planar_raw_with_overviews	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_strip_raw	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_strip_ycbcr_jpeg_1x1_sampling	ok	ok	DIFF pixels	300x225 rgb mean=52.05 max=188 alpha_max=0 avgIM=119 avgTIF=91
+tiff_strip_ycbcr_jpeg_2x2_sampling	ok	ok	DIFF pixels	480x360 rgb mean=93.18 max=255 alpha_max=0 avgIM=36 avgTIF=115
+tiff_tiled_cmyk_jpeg	ok	ok	DIFF pixels	100x100 rgb mean=210.61 max=225 alpha_max=0 avgIM=255 avgTIF=44
+tiff_tiled_jpeg_oob_read	ok	ok	DIFF pixels	480x360 rgb mean=0.72 max=21 alpha_max=0 avgIM=115 avgTIF=115
+tiff_tiled_planar_16bit_RGB	ok	FAIL: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: tiled separate planes not supported	only one loads	
+tiff_tiled_planar_16bit_RGBa	ok	FAIL: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: tiled separate planes not supported	only one loads	
+tiff_tiled_planar_lzw	ok	FAIL: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: tiled separate planes not supported	only one loads	
+tiff_tiled_planar_raw	ok	FAIL: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: tiled separate planes not supported	only one loads	
+tiff_tiled_raw	ok	ok	same	278x374 rgb mean=0.00 max=0 alpha_max=0 avgIM=162 avgTIF=162
+tiff_tiled_ycbcr_jpeg_1x1_sampling	ok	ok	same	300x225 rgb mean=0.42 max=5 alpha_max=0 avgIM=91 avgTIF=91
+tiff_tiled_ycbcr_jpeg_2x2_sampling	ok	ok	DIFF pixels	480x360 rgb mean=0.72 max=21 alpha_max=0 avgIM=115 avgTIF=115
+tiff_wrong_bits_per_sample	ok	ok	same	52x53 rgb mean=0.00 max=0 alpha_max=0 avgIM=137 avgTIF=137
+tiff_wrong_bits_per_sample_2	ok	ok	same	16x16 rgb mean=0.00 max=0 alpha_max=0 avgIM=34 avgTIF=34
+tiff_wrong_bits_per_sample_3	ok	ok	same	512x256 rgb mean=0.00 max=0 alpha_max=0 avgIM=18 avgTIF=18
+total-pages-zero	ok	ok	same	1728x2156 rgb mean=0.00 max=0 alpha_max=0 avgIM=250 avgTIF=250
+uint16_1_4660	ok	ok	same	10x10 rgb mean=0.00 max=0 alpha_max=0 avgIM=18 avgTIF=18
+nef_as	ok	ok	same	160x120 rgb mean=0.00 max=0 alpha_max=0 avgIM=121 avgTIF=121
+cr2_as	ok	lenient-only: DECODE-FAIL vips error: OperationError - Getpoint (vips_getpoint) failed. tiff2vips: TIFF directory is missing required "ImageLength" field tiff2vips: source in	DIFF pixels	1152x1728 rgb mean=22.40 max=194 alpha_max=0 avgIM=166 avgTIF=166
+dng_as	ok	ok	same	160x120 rgb mean=0.00 max=0 alpha_max=0 avgIM=94 avgTIF=94

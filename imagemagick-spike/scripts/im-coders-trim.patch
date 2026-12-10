@@ -1,0 +1,336 @@
+diff --git a/coders/coders-list.h b/coders/coders-list.h
+index cdf06c68a..b1ef40fd2 100644
+--- a/coders/coders-list.h
++++ b/coders/coders-list.h
+@@ -16,188 +16,188 @@
+ 
+ #include "coders/coders-private.h"
+ 
+-AddMagickCoder(AAI)
+-AddMagickCoder(ART)
+-AddMagickCoder(ASHLAR)
+-AddMagickCoder(AVS)
+-AddMagickCoder(BAYER)
+-AddMagickCoder(BGR)
++/* trimmed: AddMagickCoder(AAI) */
++/* trimmed: AddMagickCoder(ART) */
++/* trimmed: AddMagickCoder(ASHLAR) */
++/* trimmed: AddMagickCoder(AVS) */
++/* trimmed: AddMagickCoder(BAYER) */
++/* trimmed: AddMagickCoder(BGR) */
+ AddMagickCoder(BMP)
+-AddMagickCoder(BRAILLE)
+-AddMagickCoder(CALS)
+-AddMagickCoder(CAPTION)
+-AddMagickCoder(CIN)
+-AddMagickCoder(CIP)
++/* trimmed: AddMagickCoder(BRAILLE) */
++/* trimmed: AddMagickCoder(CALS) */
++/* trimmed: AddMagickCoder(CAPTION) */
++/* trimmed: AddMagickCoder(CIN) */
++/* trimmed: AddMagickCoder(CIP) */
+ #if defined(MAGICKCORE_WINGDI32_DELEGATE)
+-  AddMagickCoder(CLIPBOARD)
+-#endif
+-AddMagickCoder(CLIP)
+-AddMagickCoder(CMYK)
+-AddMagickCoder(CUBE)
+-AddMagickCoder(CUT)
+-AddMagickCoder(DCM)
+-AddMagickCoder(DDS)
+-AddMagickCoder(DEBUG)
+-AddMagickCoder(DIB)
++/* trimmed:   AddMagickCoder(CLIPBOARD) */
++#endif
++/* trimmed: AddMagickCoder(CLIP) */
++/* trimmed: AddMagickCoder(CMYK) */
++/* trimmed: AddMagickCoder(CUBE) */
++/* trimmed: AddMagickCoder(CUT) */
++/* trimmed: AddMagickCoder(DCM) */
++/* trimmed: AddMagickCoder(DDS) */
++/* trimmed: AddMagickCoder(DEBUG) */
++/* trimmed: AddMagickCoder(DIB) */
+ #if defined(MAGICKCORE_DJVU_DELEGATE)
+-  AddMagickCoder(DJVU)
++/* trimmed:   AddMagickCoder(DJVU) */
+ #endif
+-AddMagickCoder(DNG)
++/* trimmed: AddMagickCoder(DNG) */
+ #if defined(MAGICKCORE_GVC_DELEGATE)
+-  AddMagickCoder(DOT)
++/* trimmed:   AddMagickCoder(DOT) */
+ #endif
+ #if defined(MAGICKCORE_DPS_DELEGATE)
+-  AddMagickCoder(DPS)
++/* trimmed:   AddMagickCoder(DPS) */
+ #endif
+-AddMagickCoder(DPX)
++/* trimmed: AddMagickCoder(DPX) */
+ #if defined(MAGICKCORE_WINGDI32_DELEGATE)
+-  AddMagickCoder(EMF)
++/* trimmed:   AddMagickCoder(EMF) */
+ #endif
+ #if defined(MAGICKCORE_TIFF_DELEGATE)
+-  AddMagickCoder(EPT)
++/* trimmed:   AddMagickCoder(EPT) */
+ #endif
+ #if defined(MAGICKCORE_OPENEXR_DELEGATE)
+-  AddMagickCoder(EXR)
++/* trimmed:   AddMagickCoder(EXR) */
+ #endif
+-AddMagickCoder(FARBFELD)
+-AddMagickCoder(FAX)
+-AddMagickCoder(FITS)
+-AddMagickCoder(FL32)
++/* trimmed: AddMagickCoder(FARBFELD) */
++/* trimmed: AddMagickCoder(FAX) */
++/* trimmed: AddMagickCoder(FITS) */
++/* trimmed: AddMagickCoder(FL32) */
+ #if defined(MAGICKCORE_FLIF_DELEGATE)
+-  AddMagickCoder(FLIF)
++/* trimmed:   AddMagickCoder(FLIF) */
+ #endif
+ #if defined(MAGICKCORE_FPX_DELEGATE)
+-  AddMagickCoder(FPX)
+-#endif
+-AddMagickCoder(FTXT)
+-AddMagickCoder(GIF)
+-AddMagickCoder(GRADIENT)
+-AddMagickCoder(GRAY)
+-AddMagickCoder(HALD)
+-AddMagickCoder(HDR)
++/* trimmed:   AddMagickCoder(FPX) */
++#endif
++/* trimmed: AddMagickCoder(FTXT) */
++/* trimmed: AddMagickCoder(GIF) */
++/* trimmed: AddMagickCoder(GRADIENT) */
++/* trimmed: AddMagickCoder(GRAY) */
++/* trimmed: AddMagickCoder(HALD) */
++/* trimmed: AddMagickCoder(HDR) */
+ #if defined(MAGICKCORE_HEIC_DELEGATE)
+-  AddMagickCoder(HEIC)
+-#endif
+-AddMagickCoder(HISTOGRAM)
+-AddMagickCoder(HRZ)
+-AddMagickCoder(HTML)
+-AddMagickCoder(ICON)
+-AddMagickCoder(INFO)
+-AddMagickCoder(INLINE)
+-AddMagickCoder(IPL)
++/* trimmed:   AddMagickCoder(HEIC) */
++#endif
++/* trimmed: AddMagickCoder(HISTOGRAM) */
++/* trimmed: AddMagickCoder(HRZ) */
++/* trimmed: AddMagickCoder(HTML) */
++/* trimmed: AddMagickCoder(ICON) */
++/* trimmed: AddMagickCoder(INFO) */
++/* trimmed: AddMagickCoder(INLINE) */
++/* trimmed: AddMagickCoder(IPL) */
+ #if defined(MAGICKCORE_JBIG_DELEGATE)
+-  AddMagickCoder(JBIG)
++/* trimmed:   AddMagickCoder(JBIG) */
+ #endif
+-AddMagickCoder(JNX)
++/* trimmed: AddMagickCoder(JNX) */
+ #if defined(MAGICKCORE_JP2_DELEGATE) || defined(MAGICKCORE_LIBOPENJP2_DELEGATE)
+-  AddMagickCoder(JP2)
++/* trimmed:   AddMagickCoder(JP2) */
+ #endif
+ #if defined(MAGICKCORE_JPEG_DELEGATE)
+-  AddMagickCoder(JPEG)
++/* trimmed:   AddMagickCoder(JPEG) */
+ #endif
+-AddMagickCoder(JSON)
++/* trimmed: AddMagickCoder(JSON) */
+ #if defined(MAGICKCORE_JXL_DELEGATE)
+-  AddMagickCoder(JXL)
+-#endif
+-AddMagickCoder(LABEL)
+-AddMagickCoder(MAC)
+-AddMagickCoder(MAGICK)
+-AddMagickCoder(MAP)
+-AddMagickCoder(MASK)
+-AddMagickCoder(MAT)
+-AddMagickCoder(MATTE)
+-AddMagickCoder(META)
+-AddMagickCoder(MIFF)
+-AddMagickCoder(MONO)
+-AddMagickCoder(MPC)
+-AddMagickCoder(MPR)
+-AddMagickCoder(MSL)
+-AddMagickCoder(MTV)
+-AddMagickCoder(MVG)
+-AddMagickCoder(NULL)
+-AddMagickCoder(ORA)
+-AddMagickCoder(OTB)
+-AddMagickCoder(PALM)
+-AddMagickCoder(PANGO)
+-AddMagickCoder(PATTERN)
+-AddMagickCoder(PCD)
+-AddMagickCoder(PCL)
+-AddMagickCoder(PCX)
+-AddMagickCoder(PDB)
+-AddMagickCoder(PDF)
+-AddMagickCoder(PES)
+-AddMagickCoder(PGX)
+-AddMagickCoder(PICT)
+-AddMagickCoder(PIX)
+-AddMagickCoder(PLASMA)
++/* trimmed:   AddMagickCoder(JXL) */
++#endif
++/* trimmed: AddMagickCoder(LABEL) */
++/* trimmed: AddMagickCoder(MAC) */
++/* trimmed: AddMagickCoder(MAGICK) */
++/* trimmed: AddMagickCoder(MAP) */
++/* trimmed: AddMagickCoder(MASK) */
++/* trimmed: AddMagickCoder(MAT) */
++/* trimmed: AddMagickCoder(MATTE) */
++/* trimmed: AddMagickCoder(META) */
++/* trimmed: AddMagickCoder(MIFF) */
++/* trimmed: AddMagickCoder(MONO) */
++/* trimmed: AddMagickCoder(MPC) */
++/* trimmed: AddMagickCoder(MPR) */
++/* trimmed: AddMagickCoder(MSL) */
++/* trimmed: AddMagickCoder(MTV) */
++/* trimmed: AddMagickCoder(MVG) */
++/* trimmed: AddMagickCoder(NULL) */
++/* trimmed: AddMagickCoder(ORA) */
++/* trimmed: AddMagickCoder(OTB) */
++/* trimmed: AddMagickCoder(PALM) */
++/* trimmed: AddMagickCoder(PANGO) */
++/* trimmed: AddMagickCoder(PATTERN) */
++/* trimmed: AddMagickCoder(PCD) */
++/* trimmed: AddMagickCoder(PCL) */
++/* trimmed: AddMagickCoder(PCX) */
++/* trimmed: AddMagickCoder(PDB) */
++/* trimmed: AddMagickCoder(PDF) */
++/* trimmed: AddMagickCoder(PES) */
++/* trimmed: AddMagickCoder(PGX) */
++/* trimmed: AddMagickCoder(PICT) */
++/* trimmed: AddMagickCoder(PIX) */
++/* trimmed: AddMagickCoder(PLASMA) */
+ #if defined(MAGICKCORE_PNG_DELEGATE)
+-  AddMagickCoder(PNG)
++/* trimmed:   AddMagickCoder(PNG) */
+ #endif
+-AddMagickCoder(PNM)
+-AddMagickCoder(PS2)
+-AddMagickCoder(PS3)
+-AddMagickCoder(PS)
++/* trimmed: AddMagickCoder(PNM) */
++/* trimmed: AddMagickCoder(PS2) */
++/* trimmed: AddMagickCoder(PS3) */
++/* trimmed: AddMagickCoder(PS) */
+ AddMagickCoder(PSD)
+-AddMagickCoder(PWP)
+-AddMagickCoder(QOI)
+-AddMagickCoder(RAW)
+-AddMagickCoder(RGB)
+-AddMagickCoder(RGF)
+-AddMagickCoder(RLA)
+-AddMagickCoder(RLE)
+-AddMagickCoder(SCR)
+-AddMagickCoder(SCREENSHOT)
+-AddMagickCoder(SCT)
+-AddMagickCoder(SF3)
+-AddMagickCoder(SFW)
+-AddMagickCoder(SGI)
+-AddMagickCoder(SIXEL)
+-AddMagickCoder(STEGANO)
+-AddMagickCoder(STRIMG)
+-AddMagickCoder(SUN)
+-AddMagickCoder(SVG)
+-AddMagickCoder(TGA)
+-AddMagickCoder(THUMBNAIL)
++/* trimmed: AddMagickCoder(PWP) */
++/* trimmed: AddMagickCoder(QOI) */
++/* trimmed: AddMagickCoder(RAW) */
++/* trimmed: AddMagickCoder(RGB) */
++/* trimmed: AddMagickCoder(RGF) */
++/* trimmed: AddMagickCoder(RLA) */
++/* trimmed: AddMagickCoder(RLE) */
++/* trimmed: AddMagickCoder(SCR) */
++/* trimmed: AddMagickCoder(SCREENSHOT) */
++/* trimmed: AddMagickCoder(SCT) */
++/* trimmed: AddMagickCoder(SF3) */
++/* trimmed: AddMagickCoder(SFW) */
++/* trimmed: AddMagickCoder(SGI) */
++/* trimmed: AddMagickCoder(SIXEL) */
++/* trimmed: AddMagickCoder(STEGANO) */
++/* trimmed: AddMagickCoder(STRIMG) */
++/* trimmed: AddMagickCoder(SUN) */
++/* trimmed: AddMagickCoder(SVG) */
++/* trimmed: AddMagickCoder(TGA) */
++/* trimmed: AddMagickCoder(THUMBNAIL) */
+ #if defined(MAGICKCORE_TIFF_DELEGATE)
+   AddMagickCoder(TIFF)
+ #endif
+-AddMagickCoder(TILE)
+-AddMagickCoder(TIM)
+-AddMagickCoder(TIM2)
++/* trimmed: AddMagickCoder(TILE) */
++/* trimmed: AddMagickCoder(TIM) */
++/* trimmed: AddMagickCoder(TIM2) */
+ #if defined(MAGICKCORE_FREETYPE_DELEGATE)
+-  AddMagickCoder(TTF)
++/* trimmed:   AddMagickCoder(TTF) */
+ #endif
+-AddMagickCoder(TXT)
++/* trimmed: AddMagickCoder(TXT) */
+ #if defined(MAGICKCORE_UHDR_DELEGATE)
+-  AddMagickCoder(UHDR)
+-#endif
+-AddMagickCoder(UIL)
+-AddMagickCoder(URL)
+-AddMagickCoder(UYVY)
+-AddMagickCoder(VICAR)
+-AddMagickCoder(VID)
+-AddMagickCoder(VIDEO)
+-AddMagickCoder(VIFF)
+-AddMagickCoder(VIPS)
+-AddMagickCoder(WBMP)
++/* trimmed:   AddMagickCoder(UHDR) */
++#endif
++/* trimmed: AddMagickCoder(UIL) */
++/* trimmed: AddMagickCoder(URL) */
++/* trimmed: AddMagickCoder(UYVY) */
++/* trimmed: AddMagickCoder(VICAR) */
++/* trimmed: AddMagickCoder(VID) */
++/* trimmed: AddMagickCoder(VIDEO) */
++/* trimmed: AddMagickCoder(VIFF) */
++/* trimmed: AddMagickCoder(VIPS) */
++/* trimmed: AddMagickCoder(WBMP) */
+ #if defined(MAGICKCORE_WEBP_DELEGATE)
+-  AddMagickCoder(WEBP)
++/* trimmed:   AddMagickCoder(WEBP) */
+ #endif
+ #if defined(MAGICKCORE_WMF_DELEGATE) || defined(MAGICKCORE_WMFLITE_DELEGATE)
+-  AddMagickCoder(WMF)
++/* trimmed:   AddMagickCoder(WMF) */
+ #endif
+-AddMagickCoder(WPG)
+-AddMagickCoder(XBM)
++/* trimmed: AddMagickCoder(WPG) */
++/* trimmed: AddMagickCoder(XBM) */
+ #if defined(MAGICKCORE_X11_DELEGATE)
+-  AddMagickCoder(X)
++/* trimmed:   AddMagickCoder(X) */
+ #endif
+-AddMagickCoder(XC)
+-AddMagickCoder(XCF)
+-AddMagickCoder(XPM)
+-AddMagickCoder(XPS)
++/* trimmed: AddMagickCoder(XC) */
++/* trimmed: AddMagickCoder(XCF) */
++/* trimmed: AddMagickCoder(XPM) */
++/* trimmed: AddMagickCoder(XPS) */
+ #if defined(MAGICKCORE_X11_DELEGATE)
+-  AddMagickCoder(XWD)
++/* trimmed:   AddMagickCoder(XWD) */
+ #endif
+-AddMagickCoder(YAML)
+-AddMagickCoder(YCBCR)
+-AddMagickCoder(YUV)
++/* trimmed: AddMagickCoder(YAML) */
++/* trimmed: AddMagickCoder(YCBCR) */
++/* trimmed: AddMagickCoder(YUV) */

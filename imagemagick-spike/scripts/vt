@@ -1,0 +1,9 @@
+#!/bin/bash
+# Run a binary from the lab libvips variant (TIFF enabled; magick module = minimal static IM).
+# VT_PREFIX overrides the variant prefix. Usage: vt vips|vipsheader|/path/to/bin args...
+P=${VT_PREFIX:-/workspace/work/lab/prefix-vips-tiff}
+E=/workspace/work/lab/.pixi/envs/default
+export LD_LIBRARY_PATH=$P/lib:$E/lib VIPSHOME=$P
+export MAGICK_CONFIGURE_PATH=${MAGICK_CONFIGURE_PATH:-/workspace/work/repos/base-images/server}
+bin=$1; shift; [ -x "$bin" ] || bin=$P/bin/$bin
+exec "$bin" "$@"

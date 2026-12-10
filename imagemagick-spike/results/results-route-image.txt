@@ -1,0 +1,260 @@
+base.jpg	file=jpegload	buffer=jpegload_buffer
+  file: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+base.png	file=pngload	buffer=pngload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.bmp	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.bmp3	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.cin	file=dcrawload	buffer=magickload_buffer
+  file: FAIL dcrawload: unable to read: Unsupported file format or not RAW file
+  buffer: 640x480 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.dds	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.dpx	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.fits	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=1 fmt=ushort interp=grey16 pages=3 icc=0 orient=1
+  buffer: 640x480 bands=1 fmt=ushort interp=grey16 pages=3 icc=0 orient=1
+sample.gif	file=gifload	buffer=gifload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.hdr	file=radload	buffer=radload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=scrgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=scrgb pages=1 icc=0 orient=1
+sample.ico	file=NONE	buffer=NONE
+  file: FAIL   buffer: FAIL VipsForeignLoad: buffer is not in a known format
+sample.jng	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.miff	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.mng	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.otb	file=NONE	buffer=NONE
+  file: FAIL   buffer: FAIL VipsForeignLoad: buffer is not in a known format
+sample.palm	file=NONE	buffer=NONE
+  file: FAIL   buffer: FAIL VipsForeignLoad: buffer is not in a known format
+sample.pam	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.pcd	file=NONE	buffer=magickload_buffer
+  file: FAIL   buffer: 768x512 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.pcx	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.pict	file=magickload	buffer=magickload_buffer
+  file: FAIL magickload: Magick: ImproperImageHeader `sample.pict' @ error/tga.c/ReadTGAImage/221 (null)
+  buffer: FAIL magickload_buffer: Magick: ImproperImageHeader `' @ error/tga.c/ReadTGAImage/221 (null)
+sample.pnm	file=ppmload	buffer=ppmload_buffer
+  file: 640x480 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.psd	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=2 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=2 icc=0 orient=1
+sample.rgf	file=NONE	buffer=NONE
+  file: FAIL   buffer: FAIL VipsForeignLoad: buffer is not in a known format
+sample.sgi	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.sun	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.tga	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.tiff	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+sample.viff	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: FAIL magickload_buffer: Magick: ImproperImageHeader `' @ error/tga.c/ReadTGAImage/235 (null)
+sample.wbmp	file=NONE	buffer=NONE
+  file: FAIL   buffer: FAIL VipsForeignLoad: buffer is not in a known format
+sample.xbm	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+sample.xpm	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/arw_as.jpg	file=magickload	buffer=magickload_buffer
+  file: FAIL magickload: Magick: TIFF directory is missing required "ImageLength" field. `MissingRequired' @ error/tiff.c/TIFFErrors/571 (null)
+  buffer: FAIL magickload_buffer: Magick: TIFF directory is missing required "ImageLength" field. `MissingRequired' @ error/tiff.c/TIFFErrors/571 (null)
+renamed/bmp_as.png	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/cr2_as.tiff	file=magickload	buffer=magickload_buffer
+  file: 1728x1152 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=8
+  buffer: 1728x1152 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=8
+renamed/dng_as.tif	file=magickload	buffer=magickload_buffer
+  file: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/dpx_as.tif	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+renamed/fits_as.png	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=1 fmt=ushort interp=grey16 pages=3 icc=0 orient=1
+  buffer: 640x480 bands=1 fmt=ushort interp=grey16 pages=3 icc=0 orient=1
+renamed/jpeg_as.tif	file=jpegload	buffer=jpegload_buffer
+  file: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/miff_as.png	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+renamed/nef_as.tif	file=magickload	buffer=magickload_buffer
+  file: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/pcx_as.jpg	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/pict_as.jpg	file=magickload	buffer=magickload_buffer
+  file: FAIL magickload: Magick: ImproperImageHeader `renamed/pict_as.jpg' @ error/tga.c/ReadTGAImage/221 (null)
+  buffer: FAIL magickload_buffer: Magick: ImproperImageHeader `' @ error/tga.c/ReadTGAImage/221 (null)
+renamed/png_as.tiff	file=pngload	buffer=pngload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/psd_as.jpg	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=2 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=2 icc=0 orient=1
+renamed/sgi_as.heic	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+renamed/tga_as.jpg	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+renamed/tiff_as.jpg	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+renamed/tiff_as.png	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+renamed/xpm_as.jpg	file=magickload	buffer=magickload_buffer
+  file: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 640x480 bands=4 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/avif/10bit-HDR-P3-nclx.avif	file=heifload	buffer=heifload_buffer
+  file: 3681x5594 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 3681x5594 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/avif/8bit-sRGB.avif	file=heifload	buffer=heifload_buffer
+  file: 1617x1080 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 1617x1080 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/avif/security-limit.avif	file=heifload	buffer=heifload_buffer
+  file: FAIL /workspace/work/samples/ext/test-assets/formats/avif/8bit-sRGB.avif: bad seek to 862456
+/workspace/work/samples/ext/test-assets/formats/avif/8bit-sRGB.avif: bad seek to 862429
+/workspace/work/samples/ext/test-assets/formats/avif/8bit-sRGB.avif: bad seek to 862425
+source: bad seek to 862456
+source: bad seek to 862429
+source: bad seek to 862425
+heif: Memory allocation error: Security limit exceeded: iloc box contains 1001 items, which exceeds the security limit of 1000 items. (6.1000)
+  buffer: FAIL heif: Memory allocation error: Security limit exceeded: iloc box contains 1001 items, which exceeds the security limit of 1000 items. (6.1000)
+/workspace/work/samples/ext/test-assets/formats/heic/10bit-HDR-Rec2020-HLG.hif	file=heifload	buffer=heifload_buffer
+  file: 6048x4032 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+  buffer: 6048x4032 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/heic/IMG_2682.heic	file=heifload	buffer=heifload_buffer
+  file: 4032x3024 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 4032x3024 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/jpeg/el_torcal_rocks.jpeg	file=jpegload	buffer=jpegload_buffer
+  file: 512x341 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 512x341 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/jpg/8bit-HDR-P3-gainmap-iso.jpg	file=uhdrload	buffer=uhdrload_buffer
+  file: 5712x4284 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 5712x4284 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/jpg/8bit-HDR-P3-gainmap.jpg	file=uhdrload	buffer=uhdrload_buffer
+  file: 2048x1365 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 2048x1365 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/jpg/el_torcal_rocks.jpg	file=jpegload	buffer=jpegload_buffer
+  file: 512x341 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 512x341 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/jxl/16bit-HDR-P3-nclx.jxl	file=jxlload	buffer=jxlload_buffer
+  file: 5667x3685 bands=3 fmt=ushort interp=rgb16 pages=1 icc=1 orient=1
+  buffer: 5667x3685 bands=3 fmt=ushort interp=rgb16 pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/jxl/16bit-HDR-Rec2020-PQ.jxl	file=jxlload	buffer=jxlload_buffer
+  file: 2048x1365 bands=3 fmt=ushort interp=rgb16 pages=1 icc=1 orient=1
+  buffer: 2048x1365 bands=3 fmt=ushort interp=rgb16 pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/jxl/8bit-sRGB.jxl	file=jxlload	buffer=jxlload_buffer
+  file: 1440x1080 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 1440x1080 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/motionphoto/pixel-6-pro.jpg	file=uhdrload	buffer=uhdrload_buffer
+  file: 4080x3072 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 4080x3072 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/motionphoto/pixel-8a.jpg	file=uhdrload	buffer=uhdrload_buffer
+  file: 3472x4624 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 3472x4624 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-5.jpg	file=jpegload	buffer=jpegload_buffer
+  file: 4128x3096 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 4128x3096 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.heic	file=heifload	buffer=heifload_buffer
+  file: 3000x4000 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 3000x4000 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.jpg	file=jpegload	buffer=jpegload_buffer
+  file: 4000x3000 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=6
+  buffer: 4000x3000 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=6
+/workspace/work/samples/ext/test-assets/formats/png/density_plot.png	file=pngload	buffer=pngload_buffer
+  file: 800x800 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+  buffer: 800x800 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Apple/iPhone_15_Pro/Apple_iPhone15_pro_jpegxl_linear_no_opcodes.dng	file=dcrawload	buffer=magickload_buffer
+  file: 8064x6048 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=6
+  buffer: 4032x3024 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=6
+/workspace/work/samples/ext/test-assets/formats/raw/Canon/EOS_30D.CR2	file=dcrawload	buffer=magickload_buffer
+  file: 3522x2348 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=8
+  buffer: 1728x1152 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=8
+/workspace/work/samples/ext/test-assets/formats/raw/Canon/EOS_70D.CR2	file=dcrawload	buffer=magickload_buffer
+  file: 5496x3670 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 5472x3648 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Canon/PowerShot_G12.CR2	file=dcrawload	buffer=magickload_buffer
+  file: 3684x2760 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 1600x1200 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Fujifilm/X100V_compressed.RAF	file=dcrawload	buffer=magickload_buffer
+  file: 6246x4170 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=6
+  buffer: 6246x4170 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=6
+/workspace/work/samples/ext/test-assets/formats/raw/Nikon/D700/philadelphia.nef	file=dcrawload	buffer=magickload_buffer
+  file: 4284x2844 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Nikon/D80/glarus.nef	file=dcrawload	buffer=magickload_buffer
+  file: 3900x2613 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Panasonic/DMC-GH4/4_3.rw2	file=dcrawload	buffer=magickload_buffer
+  file: 4624x3472 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 4624x3472 bands=3 fmt=ushort interp=rgb16 pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Ricoh/GR3/Ricoh_GR3-450.DNG	file=dcrawload	buffer=magickload_buffer
+  file: 6020x4024 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 160x120 bands=3 fmt=uchar interp=srgb pages=1 icc=0 orient=1
+/workspace/work/samples/ext/test-assets/formats/raw/Samsung/Galaxy_S24/Samsung_Galaxy_S24_12_MB_T_16bit_jpegxl.dng	file=dcrawload	buffer=magickload_buffer
+  file: 4000x3000 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: FAIL /workspace/work/samples/ext/test-assets/formats/heic/10bit-HDR-Rec2020-HLG.hif: bad seek to 2676431
+/workspace/work/samples/ext/test-assets/formats/heic/10bit-HDR-Rec2020-HLG.hif: bad seek to 2676410
+/workspace/work/samples/ext/test-assets/formats/heic/10bit-HDR-Rec2020-HLG.hif: bad seek to 2676400
+source: bad seek to 2676431
+source: bad seek to 2676410
+source: bad seek to 2676400
+/workspace/work/samples/ext/test-assets/formats/heic/IMG_2682.heic: bad seek to 880735
+/workspace/work/samples/ext/test-assets/formats/heic/IMG_2682.heic: bad seek to 880708
+/workspace/work/samples/ext/test-assets/formats/heic/IMG_2682.heic: bad seek to 880704
+source: bad seek to 880735
+source: bad seek to 880708
+source: bad seek to 880704
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.heic: bad seek to 3678984
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.heic: bad seek to 3678956
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.heic: bad seek to 3678954
+/workspace/work/samples/ext/test-assets/formats/motionphoto/samsung-one-ui-6.heic: bad seek to 3678953
+source: bad seek to 3678984
+source: bad seek to 3678956
+source: bad seek to 3678954
+source: bad seek to 3678953
+magickload_buffer: Magick: CompressNotSupported `' @ error/tiff.c/ReadTIFFImage/1498 (null)
+/workspace/work/samples/ext/test-assets/formats/raw/Sony/ILCE-6300/12bit-compressed-(3_2).arw	file=dcrawload	buffer=magickload_buffer
+  file: 6024x4024 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: FAIL magickload_buffer: Magick: TIFF directory is missing required "ImageLength" field. `MissingRequired' @ error/tiff.c/TIFFErrors/571 (null)
+/workspace/work/samples/ext/test-assets/formats/raw/Sony/ILCE-7M2/14bit-uncompressed-(3_2).arw	file=dcrawload	buffer=magickload_buffer
+  file: 6024x4024 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: FAIL magickload_buffer: Magick: TIFF directory is missing required "ImageLength" field. `MissingRequired' @ error/tiff.c/TIFFErrors/571 (null)
+/workspace/work/samples/ext/test-assets/formats/webp/denali.webp	file=webpload	buffer=webpload_buffer
+  file: 600x315 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
+  buffer: 600x315 bands=3 fmt=uchar interp=srgb pages=1 icc=1 orient=1
