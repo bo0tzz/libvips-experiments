@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
-source build/env.sh
 
 lib=$DIST/lib/libvips-bundle.so
 fail() {
@@ -26,8 +25,8 @@ stray=$(grep -v -E '^(vips_|g_)' <<< "$exported" || true)
 [ -z "$stray" ] || fail "exports symbols outside the API: $(head -n 5 <<< "$stray" | tr '\n' ' ')"
 ! grep -qx g_param_spec_types <<< "$exported" || fail "exports g_param_spec_types"
 
-smoke=$ROOT/work/smoke-$TARGET
-"$CC" -O1 -o "$smoke" "$ROOT/extras/check/smoke.c" -I"$DIST/include" -I"$DIST/include/glib-2.0" \
+smoke=work/smoke-$TARGET
+"$CC" -O1 -o "$smoke" extras/check/smoke.c -I"$DIST/include" -I"$DIST/include/glib-2.0" \
   -L"$DIST/lib" -lvips-bundle -Wl,-rpath,"$DIST/lib"
 "$smoke"
 

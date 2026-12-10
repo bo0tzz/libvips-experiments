@@ -4,10 +4,10 @@
 #MISE   "libjpeg-turbo:build", "libpng:build", "libwebp:build", "libjxl:build", "libheif:build",
 #MISE   "libultrahdr:build", "libraw:build",
 #MISE ]
-#MISE sources=["build/packages/libvips/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE sources=["build/packages/libvips/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libvips.a"]
 set -euo pipefail
-source build/env.sh
+source build/functions.sh
 
 fetch libvips
 meson_install -Dauto_features=disabled -Dmodules=disabled -Dintrospection=disabled -Dcplusplus=false \

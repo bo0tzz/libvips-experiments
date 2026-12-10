@@ -11,6 +11,24 @@ rust = "1.99.1"
 
 [env]
 TARGET = "{{ get_env(name='TARGET', default='x86_64-unknown-linux-gnu') }}"
+_.file = "build/targets/{{ env.TARGET }}/env"
+
+PREFIX = "{{ config_root }}/work/prefix/{{ env.TARGET }}"
+DIST = "{{ config_root }}/work/dist/{{ env.TARGET }}"
+
+# zig, through the scripts in build/toolchain.
+CC = "{{ config_root }}/build/toolchain/cc"
+CXX = "{{ config_root }}/build/toolchain/c++"
+AR = "{{ config_root }}/build/toolchain/ar"
+RANLIB = "{{ config_root }}/build/toolchain/ranlib"
+CFLAGS = "-ffunction-sections -fdata-sections"
+CXXFLAGS = "-ffunction-sections -fdata-sections"
+CPPFLAGS = "-I{{ env.PREFIX }}/include"
+LDFLAGS = "-L{{ env.PREFIX }}/lib"
+# Only the prefix is searched, never the host.
+PKG_CONFIG = "{{ config_root }}/build/toolchain/pkg-config"
+PKG_CONFIG_LIBDIR = "{{ env.PREFIX }}/lib/pkgconfig"
+PKG_CONFIG_PATH = false
 
 [task_config]
 includes = ["build/packages"]
@@ -19,16 +37,9 @@ includes = ["build/packages"]
 task.output = "summary"
 task.logs = true
 
-[tasks.bundle]
-description = "Link the libraries into work/dist/$TARGET: one shared library, its headers and the list of sources"
-depends = ["libvips:build"]
-sources = ["build/bundle.sh", "build/exports.map"]
-outputs = ["work/dist/{{env.TARGET}}/lib/libvips-bundle.so"]
-run = "build/bundle.sh"
-
 [tasks.check]
 description = "Build the bundle and check it: glibc baseline, nothing but glibc at runtime, only vips_* and g_* exported"
-depends = ["bundle"]
+depends = ["bundle:build"]
 run = "extras/check/check.sh"
 output = "prefix"
 
