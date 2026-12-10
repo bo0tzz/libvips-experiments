@@ -1,0 +1,152 @@
+diff --git a/.cargo/config.toml b/.cargo/config.toml
+new file mode 100644
+index 0000000000..e3851d65f2
+--- /dev/null
++++ b/.cargo/config.toml
+@@ -0,0 +1,3 @@
++# At the repository root so that Renovate reads it; cargo finds it from native/ as well.
++[registries.immich]
++index = "sparse+http://127.0.0.1:8650/index/"
+diff --git a/native/Cargo.toml b/native/Cargo.toml
+index 287f689527..270cc3bea7 100644
+--- a/native/Cargo.toml
++++ b/native/Cargo.toml
+@@ -59,7 +59,9 @@ rav1d = { version = "1.1.1", git = "https://github.com/memorysafety/rav1d", rev
+ # For the DNG gain table map, which no release has yet, and dnglab/dnglab#1012 and #1011.
+ rawler = { git = "https://github.com/mertalev/dnglab", rev = "7ae27fac22293c907d46c7925edaed9b313986fd", default-features = false }
+ rayon = { version = "1.11", default-features = false }
+-rs-vips = { version = "0.7", default-features = false }
++rs-vips = { version = "0.7", default-features = false, features = ["bundle"] }
++# libvips and everything it needs as one shared library, fetched prebuilt for the target.
++vips-bundle = { version = "=0.2.0", registry = "immich", default-features = false }
+ yuv = { version = "0.8", default-features = false, features = [
+     "avx",
+     "rdm",
+@@ -80,7 +82,7 @@ strip = true
+ opt-level = 3
+ 
+ [patch.crates-io]
+-# Links libvips through pkg-config until mrdkprj/rs-vips#6 is released.
+-rs-vips = { git = "https://github.com/mertalev/rs-vips", rev = "9bfc47697b704957fce3514e49acdfa60e312cd2" }
++# The bundle feature links the library that vips-bundle provides.
++rs-vips = { path = "../../rs-vips" }
+ # rawler's jxl, so that one jxl-rs is built.
+ jxl = { git = "https://github.com/libjxl/jxl-rs", rev = "ec28da9a904112d1838a0a838a054c61e8d9cea2" }
+diff --git a/native/README.md b/native/README.md
+index 72f5f514a5..dfc0e02330 100644
+--- a/native/README.md
++++ b/native/README.md
+@@ -13,7 +13,7 @@ fetches the pinned toolchain itself. The server loads it as a Node addon, which
+ - `native_core`: Flutter package with the build hook and the ffigen bindings
+   (`NOTICES` carries the licenses of the crates compiled into the core, update it with the dependencies)
+ 
+-The `server` group links libvips 8.19, which the build finds through pkg-config; set `PKG_CONFIG_PATH` when it
+-is not installed in a default location.
++The `server` group links libvips from the `vips-bundle` crate, which cargo fetches prebuilt for the target. To try a
++bundle built locally, point `VIPS_BUNDLE_DIR` at it.
+ 
+ `mise run build`, `test`, `lint`, and `fmt`. The header and the Dart bindings come from `mise run //mobile:codegen:native`.
+diff --git a/native/crates/native_core/Cargo.toml b/native/crates/native_core/Cargo.toml
+index 7af583a1c0..7b06ebbad3 100644
+--- a/native/crates/native_core/Cargo.toml
++++ b/native/crates/native_core/Cargo.toml
+@@ -19,6 +19,7 @@ server = [
+     "dep:napi-derive",
+     "dep:rawler",
+     "dep:rs-vips",
++    "dep:vips-bundle",
+     "codecs/napi",
+     "jxl",
+ ]
+@@ -30,6 +31,7 @@ napi = { workspace = true, optional = true }
+ napi-derive = { workspace = true, optional = true }
+ rawler = { workspace = true, optional = true }
+ rs-vips = { workspace = true, optional = true }
++vips-bundle = { workspace = true, optional = true }
+ 
+ [dev-dependencies]
+ jxl = { workspace = true }
+diff --git a/native/crates/native_core/build.rs b/native/crates/native_core/build.rs
+deleted file mode 100644
+index e36df6d733..0000000000
+--- a/native/crates/native_core/build.rs
++++ /dev/null
+@@ -1,20 +0,0 @@
+-use std::env;
+-use std::process::Command;
+-
+-// rs-vips names the libraries to link but not where they are.
+-fn main() {
+-    println!("cargo:rerun-if-env-changed=PKG_CONFIG_PATH");
+-    if env::var_os("CARGO_FEATURE_IMAGE").is_none() {
+-        return;
+-    }
+-    let output = Command::new("pkg-config")
+-        .args(["--libs-only-L", "vips >= 8.19"])
+-        .output()
+-        .expect("pkg-config is needed to find libvips");
+-    assert!(output.status.success(), "libvips 8.19 or later is needed");
+-    for path in String::from_utf8_lossy(&output.stdout).split_whitespace() {
+-        if let Some(path) = path.strip_prefix("-L") {
+-            println!("cargo:rustc-link-search=native={path}");
+-        }
+-    }
+-}
+diff --git a/native/crates/native_core_node/Cargo.toml b/native/crates/native_core_node/Cargo.toml
+index e1dc51ff35..dc51db7206 100644
+--- a/native/crates/native_core_node/Cargo.toml
++++ b/native/crates/native_core_node/Cargo.toml
+@@ -12,6 +12,7 @@ crate-type = ["cdylib"]
+ native_core = { path = "../native_core", features = ["server"] }
+ napi = { workspace = true }
+ napi-derive = { workspace = true }
++vips-bundle = { workspace = true }
+ 
+ [build-dependencies]
+ napi-build = { workspace = true }
+diff --git a/native/crates/native_core_node/build.rs b/native/crates/native_core_node/build.rs
+index 0f1b01002b..e8f59ac020 100644
+--- a/native/crates/native_core_node/build.rs
++++ b/native/crates/native_core_node/build.rs
+@@ -1,3 +1,16 @@
++use std::path::Path;
++use std::{env, fs};
++
+ fn main() {
+     napi_build::setup();
++
++    // The addon loads libvips from its own directory, so the library ships in dist/ next to it.
++    let library = env::var("DEP_VIPS_BUNDLE_LIBRARY").expect("vips-bundle exports its library");
++    let shipped = Path::new("dist").join(Path::new(&library).file_name().unwrap());
++    println!("cargo:rerun-if-changed={library}");
++    println!("cargo:rerun-if-changed={}", shipped.display());
++    fs::create_dir_all("dist").unwrap();
++    fs::copy(&library, &shipped).unwrap();
++    let origin = if env::var("CARGO_CFG_TARGET_OS").unwrap() == "macos" { "@loader_path" } else { "$ORIGIN" };
++    println!("cargo:rustc-link-arg-cdylib=-Wl,-rpath,{origin}");
+ }
+diff --git a/native/mise.dev.toml b/native/mise.dev.toml
+deleted file mode 100644
+index f1d5e30b4f..0000000000
+--- a/native/mise.dev.toml
++++ /dev/null
+@@ -1,19 +0,0 @@
+-[settings]
+-minimum_release_age_excludes = ["conda:libvips"]
+-
+-[tools]
+-"conda:libvips" = "8.19.0"
+-"conda:pkg-config" = "0.29.2"
+-"conda:zlib" = "1.3.2"
+-"conda:expat" = "2.11.0"
+-"conda:libxml2-devel" = "2.15.4"
+-"conda:libintl-devel" = { version = "0.25.1", os = ["macos"] } # glib links libintl on macOS
+-
+-[env]
+-PKG_CONFIG_PATH = { value = "{{ tools.libvips.path }}/lib/pkgconfig:{{ tools.libvips.path }}/share/pkgconfig:{{ tools.zlib.path }}/lib/pkgconfig:{{ tools.expat.path }}/lib/pkgconfig:{{ tools['libxml2-devel'].path }}/lib/pkgconfig", tools = true }
+-LIBRARY_PATH = { value = "{% if tools['libintl-devel'] is defined %}{{ tools['libintl-devel'].path }}/lib{% endif %}", tools = true }
+-# conda's libraries load through the rpath
+-CARGO_TARGET_AARCH64_APPLE_DARWIN_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_X86_64_APPLE_DARWIN_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }

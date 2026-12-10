@@ -1,0 +1,7 @@
+{
+  "name": "pcre2",
+  "repository": "PCRE2Project/pcre2",
+  "version": "10.46",
+  "revision": "b2bd4254b379b9d7dc9a3dda060a7e27009ccdff",
+  "submodules": ["deps/sljit"]
+}

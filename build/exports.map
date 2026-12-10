@@ -1,0 +1,8 @@
+{
+  global:
+    vips_*;
+    g_*;
+  local:
+    g_param_spec_types;
+    *;
+};

@@ -1,0 +1,6 @@
+[package]
+name = "vips-bundle"
+version = "@VERSION@"
+edition = "2024"
+description = "Puts the prebuilt libvips bundle for the target on the link and run path"
+links = "vips_bundle"

@@ -1,0 +1,28 @@
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -145,7 +145,7 @@
+ endif()
+ 
+ # side effects
+-if(CMAKE_CROSSCOMPILING AND UHDR_ENABLE_INSTALL)
++if(FALSE)
+   set(UHDR_ENABLE_INSTALL FALSE) # disable install and uninstall targets during cross compilation.
+   message(STATUS "Install and uninstall targets - Disabled")
+ endif()
+@@ -297,8 +297,6 @@
+     add_compile_options(-mtune=generic)
+   elseif(ARCH STREQUAL "amd64")
+     add_compile_options(-m64)
+-    add_compile_options(-march=x86-64)
+-    add_compile_options(-mtune=generic)
+   elseif(ARCH STREQUAL "arm")
+     add_compile_options(-march=armv7-a)
+     add_compile_options(-marm)
+@@ -308,7 +306,6 @@
+     add_compile_options(-mfpu=neon-vfpv3)
+     add_compile_options(-fno-lax-vector-conversions)
+   elseif(ARCH STREQUAL "aarch64")
+-    add_compile_options(-march=armv8-a)
+     add_compile_options(-fno-lax-vector-conversions)
+   elseif(ARCH STREQUAL "riscv64")
+     add_compile_options(-march=rv64gc)

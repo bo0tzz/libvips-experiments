@@ -1,0 +1,7 @@
+{
+  "name": "glib",
+  "repository": "GNOME/glib",
+  "version": "2.86.3",
+  "revision": "7a54787e16ceb20cecda8ad6caab05b24a61e414",
+  "submodules": ["subprojects/gvdb"]
+}

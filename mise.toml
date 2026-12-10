@@ -1,0 +1,22 @@
+[tools]
+zig = "0.17.1"
+cmake = "4.4.3"
+ninja = "1.13.2"
+python = "3.14.7"
+"pipx:meson" = "1.10.0"
+"conda:nasm" = "2.16.03"
+"conda:pkg-config" = "0.29.2"
+jq = "1.8.2"
+rust = "1.99.1"
+
+[tasks.build]
+description = "Build the bundle for a target, e.g. mise run build x86_64-unknown-linux-gnu"
+run = "build/build.sh"
+
+[tasks.crates]
+description = "Write the cargo crates for a bundle version, e.g. mise run crates 0.1.0"
+run = "crate/make-crates.sh"
+
+[tasks.registry]
+description = "Publish the crates into a local registry and serve it on 127.0.0.1:8650"
+run = "registry/local.sh"

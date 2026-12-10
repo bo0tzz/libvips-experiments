@@ -1,0 +1,29 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 7c58a8a..2956cdf 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -14,5 +14,9 @@ exclude = ["generator"]
+ num-traits = "0.2"
+ num-derive = "0.4.2"
+ 
++[features]
++# Link the libvips-bundle shared library that the vips-bundle crate puts on the search path.
++bundle = []
++
+ [build-dependencies]
+ pkg-config = "0.3"
+diff --git a/build.rs b/build.rs
+index 78a7874..2c7ac30 100644
+--- a/build.rs
++++ b/build.rs
+@@ -1,6 +1,10 @@
+ // (c) Copyright 2019-2025 OLX
+ // (c) Copyright 2025 mrdkprj
+ fn main() {
++    if std::env::var_os("CARGO_FEATURE_BUNDLE").is_some() {
++        println!("cargo:rustc-link-lib=dylib=vips-bundle");
++        return;
++    }
+     #[cfg(target_os = "windows")]
+     {
+         println!("cargo:rustc-link-lib=dylib=libvips");
