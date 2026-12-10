@@ -1,0 +1,60 @@
+# Sketch only, never run. Release job for the bundle repository (not Immich).
+# Index: the `index` branch, served by GitHub Pages (with .nojekyll), ideally behind a custom domain.
+# Crates: assets of the release tagged v<version>, named <crate>.crate, so no '+' in asset names.
+# config.json: {"dl": "https://github.com/<org>/<bundle-repo>/releases/download/v{version}/{crate}.crate"}
+name: release
+on:
+  push:
+    tags: ['v*']            # e.g. v0.7.0+vips.8.19.0 (GitHub keeps the '+' in tags)
+concurrency:
+  group: registry-index     # one index writer at a time; git's fast-forward check is the backstop
+  cancel-in-progress: false
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { target: x86_64-unknown-linux-gnu,  runner: ubuntu-24.04 }
+          - { target: aarch64-unknown-linux-gnu, runner: ubuntu-24.04-arm }
+          - { target: aarch64-apple-darwin,      runner: macos-15 }
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: ./build-bundle.sh ${{ matrix.target }}           # libvips + deps -> lib/ include/
+      - run: ./make-crate.sh ${{ matrix.target }} "${GITHUB_REF_NAME#v}"
+      # --no-verify: the per-target build script refuses other targets; verify by linking a test instead
+      - run: cargo package --no-verify --manifest-path crates/vips-bundle-${{ matrix.target }}/Cargo.toml
+      - uses: actions/upload-artifact@v5
+        with: { name: crate-${{ matrix.target }}, path: 'crates/*/target/package/*.crate' }
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions: { contents: write, pages: write, id-token: write }
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: index, path: index }
+      - uses: actions/download-artifact@v5
+        with: { path: dist, merge-multiple: true }
+      - name: refuse a version that already exists, also with other build metadata
+        run: ./check-version-unused.sh index "${GITHUB_REF_NAME#v}"
+      - name: upload per-target crates first, so the index never points at a missing file
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag
+          for f in dist/*.crate; do n=$(crate-name "$f"); cp "$f" "up/$n.crate"; done
+          gh release upload "$GITHUB_REF_NAME" up/*.crate
+      - name: add per-target index entries, push (retry from a fresh checkout if rejected)
+        run: ./add-to-index.sh index dist/vips-bundle-*.crate     # margo add, or write the JSON line
+      - name: package the front crate and add it
+        # cargo package resolves the front crate's deps even with --no-verify, and Pages may serve
+        # the old index for a while, so resolve against the local checkout through source
+        # replacement. (Overriding the registry's index URL instead would bake the local URL into
+        # the crate as registry-index; replacement keeps the public one. Tested in the spike.)
+        run: |
+          python3 -m http.server -d index 8080 & sleep 1
+          cargo package \
+            --config 'source.pub.registry="sparse+https://<index-url>/"' \
+            --config 'source.pub.replace-with="staging"' \
+            --config 'source.staging.registry="sparse+http://127.0.0.1:8080/"' --no-verify --manifest-path crates/vips-bundle/Cargo.toml
+          gh release upload "$GITHUB_REF_NAME" crates/vips-bundle/target/package/vips-bundle.crate
+          ./add-to-index.sh index crates/vips-bundle/target/package/*.crate
+      # Pages from the branch redeploys on push. Mark the release immutable; never replace assets.

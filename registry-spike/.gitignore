@@ -1,0 +1,7 @@
+.tools/
+.cargo-homes/
+logs/
+crates*/
+local-bundle/
+registry/
+target/

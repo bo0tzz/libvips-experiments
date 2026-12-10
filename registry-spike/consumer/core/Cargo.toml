@@ -1,0 +1,11 @@
+[package]
+name = "core"
+version.workspace = true
+edition.workspace = true
+
+[features]
+# Like native_core's `server` group: the only thing that needs libvips.
+server = ["dep:vips-bundle"]
+
+[dependencies]
+vips-bundle = { workspace = true, optional = true }

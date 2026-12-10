@@ -1,0 +1,11 @@
+[package]
+name = "mobile"
+version.workspace = true
+edition.workspace = true
+
+# Like native_core_ffi: never turns `server` on.
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+core = { path = "../core" }

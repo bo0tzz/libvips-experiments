@@ -1,0 +1,3 @@
+{"name":"vips-bundle-aarch64-apple-darwin","vers":"0.7.0+vips.8.19.0","deps":[],"cksum":"b55dd7d51f821224faa9b5e312057ddb729a78ac991f72a707a89b53dd02079b","features":{},"yanked":false,"links":"vips_bundle_aarch64_apple_darwin","v":2}
+{"name":"vips-bundle-aarch64-apple-darwin","vers":"0.7.1+vips.8.19.1","deps":[],"cksum":"6839c1d096c624e51d96f900a634e2b5924ee8c8e5055fae0c5b9f06e47eef1c","features":{},"yanked":false,"links":"vips_bundle_aarch64_apple_darwin","v":2}
+{"name":"vips-bundle-aarch64-apple-darwin","vers":"0.8.0+vips.8.19.1","deps":[],"cksum":"958b36f10fd80853d20c137d7a82c74b681b7fb59de3200ebf40ba6df7fe27d5","features":{},"yanked":false,"links":"vips_bundle_aarch64_apple_darwin","v":2}

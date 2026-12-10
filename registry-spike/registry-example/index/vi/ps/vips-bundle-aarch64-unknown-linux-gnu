@@ -1,0 +1,3 @@
+{"name":"vips-bundle-aarch64-unknown-linux-gnu","vers":"0.7.0+vips.8.19.0","deps":[],"cksum":"f296d0ed1555a4530a737b75d67f0ceb520baf30ffa9026726e1bdacd7e079f3","features":{},"yanked":false,"links":"vips_bundle_aarch64_unknown_linux_gnu","v":2}
+{"name":"vips-bundle-aarch64-unknown-linux-gnu","vers":"0.7.1+vips.8.19.1","deps":[],"cksum":"ef414980fbeaf102c29587e3c838bb5487a06a12c8f033d8b8416d50f4d30d41","features":{},"yanked":false,"links":"vips_bundle_aarch64_unknown_linux_gnu","v":2}
+{"name":"vips-bundle-aarch64-unknown-linux-gnu","vers":"0.8.0+vips.8.19.1","deps":[],"cksum":"463a335b15a075119c60987f202d92884a1c07201421c9f28bb92c819ea5304a","features":{},"yanked":false,"links":"vips_bundle_aarch64_unknown_linux_gnu","v":2}
