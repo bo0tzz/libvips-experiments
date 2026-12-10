@@ -9,14 +9,33 @@ python = "3.14.7"
 jq = "1.8.2"
 rust = "1.99.1"
 
-[tasks.build]
-description = "Build the bundle for a target, e.g. mise run build x86_64-unknown-linux-gnu"
-run = "build/build.sh"
+[env]
+TARGET = "{{ get_env(name='TARGET', default='x86_64-unknown-linux-gnu') }}"
+
+[task_config]
+includes = ["build/packages"]
+
+[settings]
+task.output = "summary"
+task.logs = true
+
+[tasks.bundle]
+description = "Link the libraries into work/dist/$TARGET: one shared library, its headers and the list of sources"
+depends = ["libvips:build"]
+run = "build/bundle.sh"
+
+[tasks.check]
+description = "Build the bundle and check it: glibc baseline, nothing but glibc at runtime, only vips_* and g_* exported"
+depends = ["bundle"]
+run = "extras/check/check.sh"
+output = "prefix"
 
 [tasks.crates]
-description = "Write the cargo crates for a bundle version, e.g. mise run crates 0.1.0"
-run = "crate/make-crates.sh"
+description = "Write the cargo crates for a bundle version into work/crates, e.g. mise run crates 0.1.0"
+run = "extras/crates/crates.sh"
+output = "prefix"
 
 [tasks.registry]
-description = "Publish the crates into a local registry and serve it on 127.0.0.1:8650"
-run = "registry/local.sh"
+description = "Publish work/crates into a registry under work/registry and serve it on 127.0.0.1:8650"
+run = "extras/registry/registry.sh"
+raw = true

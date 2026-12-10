@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# zig as the C or C++ compiler for $ZIG_TARGET, depending on whether this is called as cc or c++.
+args=("$@")
+# Given both -E and -c, gcc and clang preprocess, but zig compiles. meson's preprocessor check passes both.
+if [[ " $* " == *" -E "* ]]; then
+  args=()
+  for arg; do
+    [ "$arg" = -c ] || args+=("$arg")
+  done
+fi
+# zig turns on UBSan traps unless the build is optimised.
+exec zig "$(basename "$0")" -target "$ZIG_TARGET" -fPIC -fno-sanitize=all "${args[@]}"

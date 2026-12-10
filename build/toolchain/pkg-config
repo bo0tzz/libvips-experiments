@@ -1,0 +1,4 @@
+#!/bin/sh
+# Every library here is a static archive, so every lookup needs the private dependencies as well.
+# pkg-config.bin is the real program in conda's package; its `pkg-config` is a script that also searches the host.
+exec pkg-config.bin --static "$@"

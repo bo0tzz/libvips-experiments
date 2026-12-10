@@ -1,0 +1,3 @@
+#!/bin/sh
+# zig's ar or ranlib, depending on the name this is called as.
+exec zig "$(basename "$0")" "$@"
