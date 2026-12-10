@@ -1,0 +1,115 @@
+CMake Deprecation Warning at CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- The C compiler identification is Clang 22.1.8
+-- The CXX compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/aarch64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /workspace/work/tc/aarch64/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS - Success
+-- Performing Test HWY_EMSCRIPTEN
+-- Performing Test HWY_EMSCRIPTEN - Failed
+-- Performing Test HWY_RISCV
+-- Performing Test HWY_RISCV - Failed
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for sys/auxv.h
+-- Looking for sys/auxv.h - found
+-- Looking for asm/hwcap.h
+-- Looking for asm/hwcap.h - found
+-- Configuring done (1.6s)
+-- Generating done (0.0s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+
+
+-- Build files have been written to: /workspace/work/src/aarch64/highway/_build
+[1/14] Building CXX object CMakeFiles/hwy.dir/hwy/perf_counters.cc.o
+[2/14] Building CXX object CMakeFiles/hwy.dir/hwy/print.cc.o
+[3/14] Building CXX object CMakeFiles/hwy.dir/hwy/aligned_allocator.cc.o
+[4/14] Building CXX object CMakeFiles/hwy.dir/hwy/abort.cc.o
+[5/14] Building CXX object CMakeFiles/hwy.dir/hwy/nanobenchmark.cc.o
+[6/14] Building CXX object CMakeFiles/hwy.dir/hwy/profiler.cc.o
+[7/14] Building CXX object CMakeFiles/hwy_test.dir/hwy/tests/test_util.cc.o
+[8/14] Building CXX object CMakeFiles/hwy.dir/hwy/timer.cc.o
+[9/14] Building CXX object CMakeFiles/hwy.dir/hwy/targets.cc.o
+[10/14] Building CXX object CMakeFiles/hwy.dir/hwy/per_target.cc.o
+[11/14] Linking CXX static library libhwy.a
+[12/14] Linking CXX static library libhwy_test.a
+[13/14] Building CXX object CMakeFiles/hwy_list_targets.dir/hwy/tests/list_targets.cc.o
+[14/14] Linking CXX executable hwy_list_targets
+Compiler: Clang 2201
+Target attributes: +sve,+sve2,+sve2-aes
+Config: emu128:0 scalar:0 static:0 all_attain:0 is_test:0
+Have: constexpr_lanes:0 runtime_dispatch:1 auxv:1 scalable:1 tuple:1 f16 type:1/ops1 bf16 type:1/ops0
+Registers:32 Native: fma:1 mask:1 dotBF16:0 interleaveWhole:1
+Compiled HWY_TARGETS:   SVE2_128 SVE_256 SVE2 SVE NEON_BF16 NEON NEON_WITHOUT_AES
+HWY_ATTAINABLE_TARGETS: SVE2_128 SVE_256 SVE2 SVE NEON_BF16 NEON NEON_WITHOUT_AES EMU128
+HWY_BASELINE_TARGETS:   NEON_WITHOUT_AES EMU128
+HWY_STATIC_TARGET:      NEON_WITHOUT_AES
+HWY_BROKEN_TARGETS:     AVX10_2
+HWY_DISABLED_TARGETS:  
+CPU supports:           SVE2 SVE NEON_BF16 NEON NEON_WITHOUT_AES EMU128 SCALAR
+CPU: ?
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/aarch64/lib/libhwy.a
+-- Installing: /workspace/work/out/aarch64/include/hwy/abort.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/aligned_allocator.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/auto_tune.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/base.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/bit_set.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/cache_control.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/detect_compiler_arch.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/detect_targets.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/foreach_target.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/highway_export.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/highway.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/nanobenchmark.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/arm_neon-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/arm_sve-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/emu128-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/generic_ops-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/inside-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/loongarch_lsx-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/loongarch_lasx-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/ppc_vsx-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/rvv-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/scalar-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/set_macros-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/shared-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/wasm_128-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/x86_128-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/x86_256-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/x86_512-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/ops/x86_avx3-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/per_target.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/print-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/print.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/profiler.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/robust_statistics.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/targets.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/timer-inl.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/timer.h
+-- Installing: /workspace/work/out/aarch64/include/hwy/x86_cpuid.h
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libhwy.pc
+-- Installing: /workspace/work/out/aarch64/lib/cmake/hwy/hwy-config-version.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/hwy/hwy-config.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/hwy/hwy-config-release.cmake

@@ -1,0 +1,60 @@
+=== aarch64 highway
+OK aarch64 highway 13s
+=== aarch64 jpegli
+OK aarch64 jpegli 29s
+=== aarch64 jpegli
+OK aarch64 jpegli 25s
+=== aarch64 vips
+OK aarch64 vips 27s
+=== aarch64 jxl
+OK aarch64 jxl 139s
+=== aarch64 magick
+OK aarch64 magick 138s
+=== aarch64 dav1d
+OK aarch64 dav1d 12s
+=== aarch64 aom
+OK aarch64 aom 110s
+=== aarch64 vips
+OK aarch64 vips 63s
+=== aarch64 freetype
+OK aarch64 freetype 9s
+=== aarch64 fontconfig
+OK aarch64 fontconfig 10s
+=== aarch64 harfbuzz
+OK aarch64 harfbuzz 94s
+=== aarch64 pixman
+OK aarch64 pixman 16s
+=== aarch64 cairo
+OK aarch64 cairo 20s
+=== aarch64 fribidi
+OK aarch64 fribidi 4s
+=== aarch64 pango
+OK aarch64 pango 13s
+=== aarch64 xml2
+OK aarch64 xml2 13s
+=== aarch64 rsvg
+FAIL aarch64 rsvg 44s (logs/aarch64/rsvg.log)
+error: failed to build archive at `/workspace/work/src/aarch64/rsvg/_build/target/aarch64-unknown-linux-gnu/release/build/cairo-sys-rs/e54cba761c1d835e/out/libcairo_sys-e54cba761c1d835e.rlib`: No space left on device (os error 28)
+error: could not compile `cairo-sys-rs` (lib) due to 1 previous error
+error: failed to write to `/workspace/work/src/aarch64/rsvg/_build/target/aarch64-unknown-linux-gnu/release/build/glib/a3bec6d5f66e5f3c/out/rmetaM9tMsM/full.rmeta`: No space left on device (os error 28)
+error: could not compile `glib` (lib) due to 1 previous error
+error: failed to write /workspace/tmp/rustc1aQNP3/lib.rmeta: No space left on device (os error 28)
+Error: CliError { error: Some(3 jobs failed), exit_code: 101 }
+command: ['/workspace/home/.cargo/bin/cargo', 'cbuild', '--locked', '--prefix', '/workspace/work/out/aarch64', '--libdir', '/workspace/work/out/aarch64/lib', '--library-type', 'staticlib', '--manifest-path', '/workspace/work/src/aarch64/rsvg/Cargo.toml', '--target-dir', '/workspace/work/src/aarch64/rsvg/_build/target', '--release', '--target', 'aarch64-unknown-linux-gnu', '-p', 'librsvg-c']
+Traceback (most recent call last):
+  File "/workspace/work/src/aarch64/rsvg/meson/cargo_wrapper.py", line 190, in <module>
+    subprocess.run(cargo_cmd, env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/home/.local/share/mise/installs/python/3.13.18/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/workspace/home/.cargo/bin/cargo', 'cbuild', '--locked', '--prefix', '/workspace/work/out/aarch64', '--libdir', '/workspace/work/out/aarch64/lib', '--library-type', 'staticlib', '--manifest-path', '/workspace/work/src/aarch64/rsvg/Cargo.toml', '--target-dir', '/workspace/work/src/aarch64/rsvg/_build/target', '--release', '--target', 'aarch64-unknown-linux-gnu', '-p', 'librsvg-c']' returned non-zero exit status 1.
+while executing ['/workspace/work/src/aarch64/rsvg/meson/cargo_wrapper.py', '--cargo', '/workspace/home/.cargo/bin/cargo', '--manifest-path', '/workspace/work/src/aarch64/rsvg/Cargo.toml', '--project-build-root', '/workspace/work/src/aarch64/rsvg/_build', '--prefix', '/workspace/work/out/aarch64', '--libdir', 'lib', '--release', '--target', 'aarch64-unknown-linux-gnu', '--command=cbuild', '--current-build-dir', 'rsvg', '--current-source-dir', '/workspace/work/src/aarch64/rsvg/rsvg', '--packages', 'librsvg-c', '--extension', 'a']
+FAILED: [code=1] rsvg/librsvg_2.a 
+/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/bin/meson --internal exe --unpickle /workspace/work/src/aarch64/rsvg/_build/meson-private/meson_exe_cargo_wrapper.py_bfd7ec28d87fcf7ff698c2008119028357371ed2.dat
+ninja: build stopped: subcommand failed.
+Could not rebuild /workspace/work/src/aarch64/rsvg/_build
+=== aarch64 rsvg
+OK aarch64 rsvg 102s
+=== aarch64 vips
+OK aarch64 vips 62s

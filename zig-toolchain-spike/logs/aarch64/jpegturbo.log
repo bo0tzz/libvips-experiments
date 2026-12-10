@@ -1,0 +1,204 @@
+-- The C compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/aarch64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- CMAKE_BUILD_TYPE = Release
+-- VERSION = 3.1.3, BUILD = 20261210
+-- 64-bit build (arm64)
+-- CMAKE_INSTALL_PREFIX = /workspace/work/out/aarch64
+-- CMAKE_INSTALL_BINDIR = bin (/workspace/work/out/aarch64/bin)
+-- CMAKE_INSTALL_DATAROOTDIR = share (/workspace/work/out/aarch64/share)
+-- CMAKE_INSTALL_DOCDIR = share/doc/libjpeg-turbo (/workspace/work/out/aarch64/share/doc/libjpeg-turbo)
+-- CMAKE_INSTALL_INCLUDEDIR = include (/workspace/work/out/aarch64/include)
+-- CMAKE_INSTALL_LIBDIR = lib (/workspace/work/out/aarch64/lib)
+-- CMAKE_INSTALL_MANDIR = share/man (/workspace/work/out/aarch64/share/man)
+-- Shared libraries disabled (ENABLE_SHARED = 0)
+-- Static libraries enabled (ENABLE_STATIC = 1)
+-- Arithmetic decoding support enabled (WITH_ARITH_DEC = 1)
+-- Arithmetic encoding support enabled (WITH_ARITH_ENC = 1)
+-- TurboJPEG API library disabled (WITH_TURBOJPEG = 0)
+-- TurboJPEG Java wrapper disabled (WITH_JAVA = 0)
+-- Command-line tools disabled (WITH_TOOLS = 0)
+-- Regression tests disabled (WITH_TESTS = 0)
+-- Emulating libjpeg API/ABI v6.2 (WITH_JPEG7 = 0, WITH_JPEG8 = 0)
+-- libjpeg API shared library version = 62.4.0
+-- Compiler flags = -O2 -O3 -DNDEBUG
+-- Linker flags = -L/workspace/work/out/aarch64/lib 
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of size_t
+-- Check size of size_t - done
+-- Check size of unsigned long
+-- Check size of unsigned long - done
+-- Performing Test HAVE_BUILTIN_CTZL
+-- Performing Test HAVE_BUILTIN_CTZL - Success
+-- Performing Test HIDDEN_WORKS
+-- Performing Test HIDDEN_WORKS - Success
+-- HIDDEN = __attribute__((visibility("hidden")))
+-- Performing Test INLINE_WORKS
+-- Performing Test INLINE_WORKS - Success
+-- INLINE = __inline__ __attribute__((always_inline)) (FORCE_INLINE = 1)
+-- Performing Test HAVE_THREAD_LOCAL
+-- Performing Test HAVE_THREAD_LOCAL - Success
+-- THREAD_LOCAL = __thread
+-- Performing Test HAVE_VERSION_SCRIPT
+-- Performing Test HAVE_VERSION_SCRIPT - Success
+-- Linker supports GNU-style version scripts
+-- CMAKE_EXECUTABLE_SUFFIX = 
+-- Performing Test HAVE_VLD1_S16_X3
+-- Performing Test HAVE_VLD1_S16_X3 - Success
+-- Performing Test HAVE_VLD1_U16_X2
+-- Performing Test HAVE_VLD1_U16_X2 - Success
+-- Performing Test HAVE_VLD1Q_U8_X4
+-- Performing Test HAVE_VLD1Q_U8_X4 - Success
+-- Use full Neon SIMD intrinsics implementation (NEON_INTRINSICS = ON)
+-- SIMD extensions: arm64 (WITH_SIMD = 1)
+-- RPM architecture = aarch64, DEB architecture = arm64
+-- Configuring done (2.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/work/src/aarch64/jpegturbo/_build
+[1/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcapistd-16.c.o
+[2/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcapistd-12.c.o
+[3/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcapistd-8.c.o
+[4/117] Building C object CMakeFiles/jpeg-static.dir/src/jcinit.c.o
+[5/117] Building C object CMakeFiles/jpeg-static.dir/src/jcapimin.c.o
+[6/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcdiffct-12.c.o
+[7/117] Building C object CMakeFiles/jpeg-static.dir/src/jcicc.c.o
+[8/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcdiffct-16.c.o
+[9/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jccoefct-12.c.o
+[10/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jccoefct-8.c.o
+[11/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcmainct-8.c.o
+[12/117] Building C object CMakeFiles/jpeg-static.dir/src/jclhuff.c.o
+[13/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jclossls-12.c.o
+[14/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcdctmgr-8.c.o
+[15/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcmainct-16.c.o
+[16/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcdctmgr-12.c.o
+[17/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcmainct-12.c.o
+[18/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jclossls-8.c.o
+[19/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcdiffct-8.c.o
+[20/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jclossls-16.c.o
+[21/117] Building C object CMakeFiles/jpeg-static.dir/src/jcomapi.c.o
+[22/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jccolor-16.c.o
+[23/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcprepct-16.c.o
+[24/117] Building C object CMakeFiles/jpeg-static.dir/src/jdapimin.c.o
+[25/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcprepct-8.c.o
+[26/117] Building C object CMakeFiles/jpeg-static.dir/src/jctrans.c.o
+[27/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcprepct-12.c.o
+[28/117] Building C object CMakeFiles/jpeg-static.dir/src/jdatadst.c.o
+[29/117] Building C object CMakeFiles/jpeg-static.dir/src/jcmaster.c.o
+[30/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdapistd-16.c.o
+[31/117] Building C object CMakeFiles/jpeg-static.dir/src/jdatasrc.c.o
+[32/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jccolor-12.c.o
+[33/117] Building C object CMakeFiles/jpeg-static.dir/src/jcmarker.c.o
+[34/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jccolor-8.c.o
+[35/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdapistd-12.c.o
+[36/117] Building C object CMakeFiles/jpeg-static.dir/src/jcparam.c.o
+[37/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcsample-12.c.o
+[38/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcsample-8.c.o
+[39/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdapistd-8.c.o
+[40/117] Building C object CMakeFiles/jpeg-static.dir/src/jcphuff.c.o
+[41/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jddctmgr-8.c.o
+[42/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jddctmgr-12.c.o
+[43/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jcsample-16.c.o
+[44/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jddiffct-8.c.o
+[45/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jddiffct-16.c.o
+[46/117] Building C object CMakeFiles/jpeg-static.dir/src/jdicc.c.o
+[47/117] Building C object CMakeFiles/jpeg-static.dir/src/jdlhuff.c.o
+[48/117] Building C object CMakeFiles/jpeg-static.dir/src/jdinput.c.o
+[49/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jddiffct-12.c.o
+[50/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdlossls-12.c.o
+[51/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdlossls-8.c.o
+[52/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdlossls-16.c.o
+[53/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdmainct-8.c.o
+[54/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdmainct-12.c.o
+[55/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdpostct-12.c.o
+[56/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdmainct-16.c.o
+[57/117] Building C object CMakeFiles/jpeg-static.dir/src/jdmaster.c.o
+[58/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdpostct-16.c.o
+[59/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdcoefct-12.c.o
+[60/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdcoefct-8.c.o
+[61/117] Building C object CMakeFiles/jpeg-static.dir/src/jerror.c.o
+[62/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdpostct-8.c.o
+[63/117] Building C object CMakeFiles/jpeg-static.dir/src/jdtrans.c.o
+[64/117] Building C object CMakeFiles/jpeg-static.dir/src/jfdctflt.c.o
+[65/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jfdctfst-12.c.o
+[66/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jfdctfst-8.c.o
+[67/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jfdctint-12.c.o
+[68/117] Building C object CMakeFiles/jpeg-static.dir/src/jdphuff.c.o
+[69/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdcolor-16.c.o
+[70/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jfdctint-8.c.o
+[71/117] Building C object CMakeFiles/jpeg-static.dir/src/jdhuff.c.o
+[72/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdsample-12.c.o
+[73/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctflt-8.c.o
+[74/117] Building C object CMakeFiles/jpeg-static.dir/src/jpeg_nbits.c.o
+[75/117] Building C object CMakeFiles/jpeg-static.dir/src/jmemnobs.c.o
+[76/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdsample-16.c.o
+[77/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctflt-12.c.o
+[78/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdcolor-12.c.o
+[79/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctfst-12.c.o
+[80/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctred-8.c.o
+[81/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctfst-8.c.o
+[82/117] Building C object CMakeFiles/jpeg-static.dir/src/jdmarker.c.o
+[83/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdsample-8.c.o
+[84/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jutils-8.c.o
+[85/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctred-12.c.o
+[86/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jutils-16.c.o
+[87/117] Building C object CMakeFiles/jpeg-static.dir/src/jaricom.c.o
+[88/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jutils-12.c.o
+[89/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdmerge-8.c.o
+[90/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdmerge-12.c.o
+[91/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jdcolor-8.c.o
+[92/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jquant1-8.c.o
+[93/117] Building C object CMakeFiles/jpeg-static.dir/src/jmemmgr.c.o
+[94/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jquant1-12.c.o
+[95/117] Building C object CMakeFiles/jpeg-static.dir/src/jdarith.c.o
+[96/117] Building C object CMakeFiles/jpeg-static.dir/src/jcarith.c.o
+[97/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jquant2-8.c.o
+[98/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jquant2-12.c.o
+[99/117] Building C object simd/CMakeFiles/simd.dir/arm/aarch64/jsimd.c.o
+[100/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctint-8.c.o
+[101/117] Building C object CMakeFiles/jpeg-static.dir/src/wrapper/jidctint-12.c.o
+[102/117] Building C object simd/CMakeFiles/simd.dir/arm/jquanti-neon.c.o
+[103/117] Building C object simd/CMakeFiles/simd.dir/arm/jcsample-neon.c.o
+[104/117] Building C object simd/CMakeFiles/simd.dir/arm/jfdctfst-neon.c.o
+[105/117] Building C object simd/CMakeFiles/simd.dir/arm/jcphuff-neon.c.o
+[106/117] Building C object simd/CMakeFiles/simd.dir/arm/jidctred-neon.c.o
+[107/117] Building C object simd/CMakeFiles/simd.dir/arm/jidctint-neon.c.o
+[108/117] Building C object simd/CMakeFiles/simd.dir/arm/jdsample-neon.c.o
+[109/117] Building C object simd/CMakeFiles/simd.dir/arm/jidctfst-neon.c.o
+[110/117] Building C object simd/CMakeFiles/simd.dir/arm/jcgray-neon.c.o
+[111/117] Building C object simd/CMakeFiles/simd.dir/arm/jfdctint-neon.c.o
+[112/117] Building C object simd/CMakeFiles/simd.dir/arm/aarch64/jchuff-neon.c.o
+[113/117] Building C object simd/CMakeFiles/simd.dir/arm/jdmerge-neon.c.o
+[114/117] Building C object simd/CMakeFiles/simd.dir/arm/jdcolor-neon.c.o
+[115/117] Building C object simd/CMakeFiles/simd.dir/arm/jccolor-neon.c.o
+[116/117] Building C object CMakeFiles/jpeg-static.dir/src/jchuff.c.o
+[117/117] Linking C static library libjpeg.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/aarch64/lib/libjpeg.a
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/README.ijg
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/README.md
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/example.c
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/tjcomp.c
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/tjdecomp.c
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/tjtran.c
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/libjpeg.txt
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/structure.txt
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/usage.txt
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/wizard.txt
+-- Installing: /workspace/work/out/aarch64/share/doc/libjpeg-turbo/LICENSE.md
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libjpeg.pc
+-- Installing: /workspace/work/out/aarch64/lib/cmake/libjpeg-turbo/libjpeg-turboConfig.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/libjpeg-turbo/libjpeg-turboConfigVersion.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/libjpeg-turbo/libjpeg-turboTargets.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/libjpeg-turbo/libjpeg-turboTargets-release.cmake
+-- Installing: /workspace/work/out/aarch64/include/jconfig.h
+-- Installing: /workspace/work/out/aarch64/include/jerror.h
+-- Installing: /workspace/work/out/aarch64/include/jmorecfg.h
+-- Installing: /workspace/work/out/aarch64/include/jpeglib.h

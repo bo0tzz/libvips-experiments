@@ -1,0 +1,361 @@
+-- Using CMake version 4.2.1 (/workspace/home/.local/share/mise/installs/cmake/4.2.1/cmake-4.2.1-linux-x86_64/bin/cmake)
+-- The C compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/x86_64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Could NOT find BZip2 (missing: BZIP2_LIBRARIES BZIP2_INCLUDE_DIR) 
+-- Found ZLIB: /workspace/work/out/x86_64/lib/libz.a (found version "1.3.1")
+-- Could NOT find Readline (missing: READLINE_LIBRARY READLINE_INCLUDE_DIR) 
+-- Could NOT find Editline (missing: EDITLINE_LIBRARY EDITLINE_INCLUDE_DIR) 
+-- Looking for assert.h
+-- Looking for assert.h - found
+-- Looking for dirent.h
+-- Looking for dirent.h - found
+-- Looking for sys/stat.h
+-- Looking for sys/stat.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+-- Looking for windows.h
+-- Looking for windows.h - not found
+-- Detecting platform feature test macros
+-- Detecting platform feature test macros - _GNU_SOURCE
+-- Looking for mkostemp
+-- Looking for mkostemp - found
+-- Looking for memfd_create
+-- Looking for memfd_create - found
+-- Looking for secure_getenv
+-- Looking for secure_getenv - found
+-- Performing Test HAVE_REALPATH
+-- Performing Test HAVE_REALPATH - Success
+-- Performing Test HAVE_ATTRIBUTE_UNINITIALIZED
+-- Performing Test HAVE_ATTRIBUTE_UNINITIALIZED - Success
+-- Performing Test HAVE_VISIBILITY
+-- Performing Test HAVE_VISIBILITY - Success
+-- Performing Test HAVE_BUILTIN_ASSUME
+-- Performing Test HAVE_BUILTIN_ASSUME - Failed
+-- Performing Test HAVE_BUILTIN_MUL_OVERFLOW
+-- Performing Test HAVE_BUILTIN_MUL_OVERFLOW - Success
+-- Performing Test HAVE_BUILTIN_UNREACHABLE
+-- Performing Test HAVE_BUILTIN_UNREACHABLE - Success
+-- Detecting linker version script support
+-- Detecting linker version script support - no (linker overwrites unknown scripts)
+-- Performing Test INTEL_CET_ENABLED
+-- Performing Test INTEL_CET_ENABLED - Failed
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- 
+-- 
+-- PCRE2-10.47 configuration summary:
+-- 
+--   Install prefix .................... : /workspace/work/out/x86_64
+--   C compiler ........................ : /workspace/work/tc/x86_64/bin/cc
+--   C compiler flags .................. : -O2 -O3 -DNDEBUG
+-- 
+--   Build type ........................ : Release
+--   Build 8 bit pcre2 library ......... : ON
+--   Build 16 bit pcre2 library ........ : OFF
+--   Build 32 bit pcre2 library ........ : OFF
+--   Include debugging code ............ : IfDebugBuild
+--   Enable JIT compiling support ...... : ON
+--   Use SELinux allocator in JIT ...... : OFF
+--   Enable Unicode support ............ : ON
+--   Newline char/sequence ............. : LF
+--   \R matches only ANYCRLF ........... : OFF
+--   \C is disabled .................... : OFF
+--   EBCDIC coding ..................... : OFF
+--   EBCDIC code for NL ................ : n/a
+--   EBCDIC coding ignoring compiler ... : OFF
+--   Rebuild char tables ............... : OFF
+--   Internal link size ................ : 2
+--   Maximum variable lookbehind ....... : 255
+--   Nested parentheses limit .......... : 250
+--   Heap limit ........................ : 20000000
+--   Match limit ....................... : 10000000
+--   Match depth limit ................. : MATCH_LIMIT
+--   Build shared libs ................. : OFF
+--       with symbol versioning ........ : n/a
+--   Build static libs ................. : ON
+--       with PIC enabled .............. : OFF
+--   Build pcre2grep ................... : OFF
+--   Enable JIT in pcre2grep ........... : ON
+--   Enable callouts in pcre2grep ...... : ON
+--   Enable callout fork in pcre2grep .. : ON
+--   Initial buffer size for pcre2grep . : 20480
+--   Maximum buffer size for pcre2grep . : 1048576
+--   Build tests (implies pcre2test .... : OFF
+--                and pcre2grep)
+--   Link pcre2grep with libz .......... : ON
+--   Link pcre2grep with libbz2 ........ : Library not found
+--   Link pcre2test with libeditline ... : Library not found
+--   Link pcre2test with libreadline ... : Library not found
+--   Enable Valgrind support ........... : OFF
+--   Use %zu and %td ................... : AUTO
+-- 
+-- Configuring done (1.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/work/src/x86_64/pcre2/_build
+[1/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_chartables.c.o
+[2/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_error.c.o
+[3/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_chkdint.c.o
+[4/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_find_bracket.c.o
+[5/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_config.c.o
+[6/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_match_data.c.o
+[7/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_newline.c.o
+[8/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_match_next.c.o
+[9/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_ord2utf.c.o
+[10/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_extuni.c.o
+[11/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_maketables.c.o
+[12/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_context.c.o
+[13/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_string_utils.c.o
+[14/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_pattern_info.c.o
+[15/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_tables.c.o
+[16/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_serialize.c.o
+[17/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_compile_cgroup.c.o
+[18/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_valid_utf.c.o
+[19/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_script_run.c.o
+[20/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_ucd.c.o
+[21/34] Building C object CMakeFiles/pcre2-posix-static.dir/src/pcre2posix.c.o
+[22/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_substring.c.o
+[23/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_auto_possess.c.o
+[24/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_xclass.c.o
+[25/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_study.c.o
+[26/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_compile_class.c.o
+[27/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_substitute.c.o
+[28/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_convert.c.o
+[29/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_dfa_match.c.o
+[30/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_compile.c.o
+[31/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_match.c.o
+[32/34] Building C object CMakeFiles/pcre2-8-static.dir/src/pcre2_jit_compile.c.o
+[33/34] Linking C static library libpcre2-8.a
+[34/34] Linking C static library libpcre2-posix.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/x86_64/lib/libpcre2-8.a
+-- Installing: /workspace/work/out/x86_64/lib/libpcre2-posix.a
+-- Installing: /workspace/work/out/x86_64/lib/cmake/pcre2/pcre2-targets.cmake
+-- Installing: /workspace/work/out/x86_64/lib/cmake/pcre2/pcre2-targets-release.cmake
+-- Installing: /workspace/work/out/x86_64/lib/pkgconfig/libpcre2-posix.pc
+-- Installing: /workspace/work/out/x86_64/lib/pkgconfig/libpcre2-8.pc
+-- Installing: /workspace/work/out/x86_64/bin/pcre2-config
+-- Installing: /workspace/work/out/x86_64/include/pcre2.h
+-- Installing: /workspace/work/out/x86_64/include/pcre2posix.h
+-- Installing: /workspace/work/out/x86_64/lib/cmake/pcre2/pcre2-config.cmake
+-- Installing: /workspace/work/out/x86_64/lib/cmake/pcre2/pcre2-config-version.cmake
+-- Installing: /workspace/work/out/x86_64/share/man/man1/pcre2-config.1
+-- Installing: /workspace/work/out/x86_64/share/man/man1/pcre2grep.1
+-- Installing: /workspace/work/out/x86_64/share/man/man1/pcre2test.1
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_callout_enumerate.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_code_copy.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_code_copy_with_tables.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_code_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_compile.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_compile_context_copy.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_compile_context_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_compile_context_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_config.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_convert_context_copy.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_convert_context_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_convert_context_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_converted_pattern_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_dfa_match.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_general_context_copy.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_general_context_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_general_context_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_error_message.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_mark.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_match_data_heapframes_size.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_match_data_size.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_ovector_count.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_ovector_pointer.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_get_startchar.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_compile.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_free_unused_memory.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_match.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_stack_assign.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_stack_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_jit_stack_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_maketables.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_maketables_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_context_copy.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_context_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_context_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_data_create.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_data_create_from_pattern.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_match_data_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_next_match.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_pattern_convert.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_pattern_info.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_serialize_decode.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_serialize_encode.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_serialize_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_serialize_get_number_of_codes.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_bsr.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_callout.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_character_tables.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_compile_extra_options.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_compile_recursion_guard.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_depth_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_glob_escape.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_glob_separator.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_heap_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_match_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_max_pattern_compiled_length.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_max_pattern_length.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_max_varlookbehind.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_newline.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_offset_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_optimize.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_parens_nest_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_recursion_limit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_recursion_memory_management.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_substitute_callout.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_set_substitute_case_callout.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substitute.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_copy_byname.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_copy_bynumber.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_get_byname.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_get_bynumber.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_length_byname.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_length_bynumber.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_list_free.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_list_get.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_nametable_scan.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2_substring_number_from_name.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2api.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2build.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2callout.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2compat.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2convert.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2demo.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2jit.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2limits.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2matching.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2partial.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2pattern.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2perform.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2posix.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2sample.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2serialize.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2syntax.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/pcre2unicode.3
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/AUTHORS.md
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/COPYING
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/ChangeLog
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/LICENCE.md
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/NEWS
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/README
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/SECURITY.md
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/pcre2-config.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/pcre2.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/pcre2grep.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/pcre2test.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/NON-AUTOTOOLS-BUILD.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/README.txt
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/index.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2-config.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_callout_enumerate.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_code_copy.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_code_copy_with_tables.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_code_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_compile.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_compile_context_copy.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_compile_context_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_compile_context_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_config.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_convert_context_copy.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_convert_context_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_convert_context_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_converted_pattern_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_dfa_match.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_general_context_copy.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_general_context_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_general_context_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_error_message.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_mark.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_match_data_heapframes_size.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_match_data_size.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_ovector_count.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_ovector_pointer.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_get_startchar.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_compile.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_free_unused_memory.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_match.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_stack_assign.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_stack_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_jit_stack_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_maketables.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_maketables_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_context_copy.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_context_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_context_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_data_create.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_data_create_from_pattern.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_match_data_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_next_match.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_pattern_convert.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_pattern_info.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_serialize_decode.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_serialize_encode.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_serialize_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_serialize_get_number_of_codes.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_bsr.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_callout.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_character_tables.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_compile_extra_options.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_compile_recursion_guard.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_depth_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_glob_escape.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_glob_separator.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_heap_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_match_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_max_pattern_compiled_length.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_max_pattern_length.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_max_varlookbehind.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_newline.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_offset_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_optimize.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_parens_nest_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_recursion_limit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_recursion_memory_management.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_substitute_callout.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_set_substitute_case_callout.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substitute.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_copy_byname.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_copy_bynumber.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_get_byname.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_get_bynumber.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_length_byname.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_length_bynumber.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_list_free.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_list_get.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_nametable_scan.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2_substring_number_from_name.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2api.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2build.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2callout.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2compat.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2convert.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2demo.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2grep.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2jit.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2limits.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2matching.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2partial.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2pattern.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2perform.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2posix.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2sample.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2serialize.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2syntax.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2test.html
+-- Installing: /workspace/work/out/x86_64/share/doc/pcre2/html/pcre2unicode.html

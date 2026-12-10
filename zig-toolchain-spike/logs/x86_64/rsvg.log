@@ -1,0 +1,316 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/x86_64/rsvg
+Build dir: /workspace/work/src/x86_64/rsvg/_build
+Build type: cross build
+Project name: librsvg
+Project version: 2.60.3
+C compiler for the host machine: /workspace/work/tc/x86_64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/x86_64/bin/cc ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Program cargo found: YES 1.92.0 1.92.0 (/workspace/home/.cargo/bin/cargo)
+Program meson/cargo_wrapper.py found: YES (/workspace/work/src/x86_64/rsvg/meson/cargo_wrapper.py)
+Program cargo-cbuild found: YES 0.10.28 0.10.28 (/workspace/home/.local/share/mise/installs/github-lu-zero-cargo-c/0.10.28/cargo-cbuild)
+Program rustc found: YES 1.92.0 1.92.0 (/workspace/home/.cargo/bin/rustc)
+Program meson/makedef.py found: YES (/workspace/work/src/x86_64/rsvg/meson/makedef.py)
+Program python3 found: YES (/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/meson/bin/python)
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Run-time dependency cairo found: YES 1.18.4
+Run-time dependency cairo-gobject found: YES 1.18.4
+Run-time dependency cairo-png found: YES 1.18.4
+Dependency dav1d skipped: feature avif disabled
+Run-time dependency freetype2 found: YES 26.4.20
+Dependency gdk-pixbuf-2.0 skipped: feature pixbuf disabled
+Run-time dependency gio-2.0 found: YES 2.86.3
+Run-time dependency glib-2.0 found: YES 2.86.3
+Run-time dependency harfbuzz found: YES 12.2.0
+Run-time dependency libxml-2.0 found: YES 2.14.6
+Run-time dependency pango found: YES 1.57.1
+Run-time dependency pangocairo found: YES 1.57.1
+Run-time dependency pangoft2 found: YES 1.57.1
+Run-time dependency gmodule-2.0 found: YES 2.86.3
+Program rst2man rst2man.py skipped: feature docs disabled
+Program gi-docgen found: NO
+Dependency gobject-introspection-1.0 skipped: feature introspection disabled
+Dependency vapigen skipped: feature vala disabled
+Run-time dependency appleframeworks found: NO (tried framework)
+Library m found: YES
+Fetching value of define "_MSC_VER" : (undefined) 
+Program meson/query-rustc.py found: YES (/workspace/work/src/x86_64/rsvg/meson/query-rustc.py)
+Program pkg-config found: YES
+Checking if define "__MINGW32__" exists: NO 
+Configuring rsvg-features.h using configuration
+Configuring rsvg-version.h using configuration
+Program llvm-nm found: NO
+Program nm found: YES (/usr/bin/nm)
+Configuring librsvg-2.0.def with command
+Compiler for C supports link arguments -Wl,-dead_strip: YES 
+Compiler for C supports link arguments -Wl,--gc-sections: YES 
+Compiler for C supports link arguments -Wl,-Bsymbolic-functions: NO 
+Compiler for C supports link arguments -Wl,--version-script,/workspace/work/src/x86_64/rsvg/_build/rsvg/librsvg-2.0.def: YES 
+Compiler for C supports function attribute unused: YES 
+Configuring _rsvg_dummy.c with command
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Build targets in project: 3
+
+librsvg 2.60.3
+
+  User defined options
+    Cross files    : /workspace/work/tc/x86_64/meson-cross.ini
+    avif           : disabled
+    b_staticpic    : true
+    buildtype      : release
+    default_library: static
+    docs           : disabled
+    introspection  : disabled
+    libdir         : lib
+    pixbuf         : disabled
+    pixbuf-loader  : disabled
+    prefix         : /workspace/work/out/x86_64
+    tests          : false
+    triplet        : x86_64-unknown-linux-gnu
+    vala           : disabled
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/x86_64/rsvg/_build'
+[0/2] Generating rsvg/librsvg-2 with a custom command (wrapped by meson to set env)
+warning: unused workspace dependency `afl`
+  --> Cargo.toml:36:1
+   |
+36 | afl = "*"
+   | ^^^
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `afl`
+warning: unused field `categories` in `workspace.package`
+  --> Cargo.toml:12:1
+   |
+12 | categories = ["graphics", "multimedia::images", "rendering::data-formats"]
+   | ^^^^^^^^^^
+   |
+   = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.categories`
+warning: unused field `keywords` in `workspace.package`
+  --> Cargo.toml:13:1
+   |
+13 | keywords = ["svg", "cairo"]
+   | ^^^^^^^^
+   |
+help: consider removing the field `workspace.package.keywords`
+warning: workspace (manifest) generated 3 warnings
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/sys/Cargo.toml:6:12
+  |
+6 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7 | license = "MIT"
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind-sys` (manifest) generated 1 warning
+warning: `package.homepage` is redundant with `package.repository`
+ --> librsvg-rebind/librsvg-rebind/Cargo.toml:5:12
+  |
+5 | homepage = "https://gitlab.gnome.org/GNOME/librsvg"
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+8 | repository = "https://gitlab.gnome.org/GNOME/librsvg"
+  |              ----------------------------------------
+  |
+  = note: `cargo::redundant_homepage` is set to `warn` by default
+help: consider removing `package.homepage`
+warning: `librsvg-rebind` (manifest) generated 1 warning
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.22
+   Compiling quote v1.0.42
+   Compiling winnow v0.7.14
+   Compiling toml_datetime v0.7.3
+   Compiling target-lexicon v0.13.3
+   Compiling smallvec v1.15.1
+   Compiling serde_spanned v1.0.3
+   Compiling heck v0.5.0
+   Compiling cfg-expr v0.20.4
+   Compiling syn v2.0.111
+   Compiling pkg-config v0.3.32
+   Compiling version-compare v0.2.1
+   Compiling libc v0.2.177
+   Compiling zerocopy v0.8.30
+   Compiling toml_parser v1.0.4
+   Compiling cfg-if v1.0.4
+   Compiling toml v0.9.8
+   Compiling system-deps v7.0.7
+   Compiling getrandom v0.2.16
+   Compiling rand_core v0.6.4
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling autocfg v1.5.0
+   Compiling rand v0.8.5
+   Compiling synstructure v0.13.2
+   Compiling stable_deref_trait v1.2.1
+   Compiling num-traits v0.2.19
+   Compiling glib-sys v0.20.10
+   Compiling siphasher v1.0.1
+   Compiling phf_shared v0.11.3
+   Compiling phf_generator v0.11.3
+   Compiling gobject-sys v0.20.10
+   Compiling memchr v2.7.6
+   Compiling equivalent v1.0.2
+   Compiling zerofrom-derive v0.1.6
+   Compiling yoke-derive v0.8.1
+   Compiling zerovec-derive v0.11.2
+   Compiling displaydoc v0.2.5
+   Compiling zerofrom v0.1.6
+   Compiling hashbrown v0.17.1
+   Compiling yoke v0.8.1
+   Compiling futures-core v0.3.31
+   Compiling zerovec v0.11.5
+   Compiling bitflags v2.13.2
+   Compiling indexmap v2.14.2
+   Compiling futures-macro v0.3.31
+   Compiling tinystr v0.8.2
+   Compiling gio-sys v0.20.10
+   Compiling serde_core v1.0.228
+   Compiling futures-task v0.3.31
+   Compiling toml_edit v0.23.7
+   Compiling writeable v0.6.2
+   Compiling pin-project-lite v0.2.16
+   Compiling pin-utils v0.1.0
+   Compiling slab v0.4.11
+   Compiling litemap v0.8.1
+   Compiling icu_locale_core v2.1.1
+   Compiling futures-util v0.3.31
+   Compiling potential_utf v0.1.4
+   Compiling proc-macro-crate v3.4.0
+   Compiling zerotrie v0.2.3
+   Compiling bytemuck v1.24.0
+   Compiling icu_properties_data v2.1.1
+   Compiling crossbeam-utils v0.8.21
+   Compiling parking_lot_core v0.9.12
+   Compiling siphasher v0.3.11
+   Compiling serde v1.0.228
+   Compiling icu_normalizer_data v2.1.1
+   Compiling new_debug_unreachable v1.0.6
+   Compiling phf_shared v0.10.0
+   Compiling icu_provider v2.1.1
+   Compiling glib-macros v0.20.12
+   Compiling icu_collections v2.1.1
+   Compiling futures-executor v0.3.31
+   Compiling futures-channel v0.3.31
+   Compiling phf_macros v0.11.3
+   Compiling serde_derive v1.0.228
+   Compiling cairo-sys-rs v0.20.10
+   Compiling pango-sys v0.20.10
+   Compiling crossbeam-epoch v0.9.21
+   Compiling scopeguard v1.2.0
+   Compiling crc32fast v1.5.0
+   Compiling simd-adler32 v0.3.7
+   Compiling lock_api v0.4.14
+   Compiling glib v0.20.12
+   Compiling phf v0.11.3
+   Compiling phf_generator v0.10.0
+   Compiling phf_codegen v0.11.3
+   Compiling string_cache_codegen v0.5.4
+   Compiling adler2 v2.0.1
+   Compiling gio v0.20.12
+   Compiling precomputed-hash v0.1.1
+   Compiling mac v0.1.1
+   Compiling paste v1.0.15
+   Compiling futf v0.1.5
+   Compiling aho-corasick v1.1.4
+   Compiling markup5ever v0.12.1
+   Compiling miniz_oxide v0.8.9
+   Compiling icu_normalizer v2.1.1
+   Compiling parking_lot v0.12.5
+   Compiling phf_codegen v0.10.0
+   Compiling icu_properties v2.1.1
+   Compiling safe_arch v0.7.4
+   Compiling matrixmultiply v0.3.10
+   Compiling pangocairo-sys v0.20.10
+   Compiling utf-8 v0.7.6
+   Compiling regex-syntax v0.8.8
+   Compiling dtoa v1.0.10
+   Compiling log v0.4.28
+   Compiling futures-io v0.3.31
+   Compiling rayon-core v1.13.0
+   Compiling regex-automata v0.4.13
+   Compiling dtoa-short v0.3.5
+   Compiling tendril v0.4.3
+   Compiling wide v0.7.33
+   Compiling idna_adapter v1.2.1
+   Compiling flate2 v1.1.5
+   Compiling selectors v0.25.0
+   Compiling string_cache v0.8.9
+   Compiling crossbeam-deque v0.8.6
+   Compiling fdeflate v0.3.7
+   Compiling cssparser-macros v0.6.1
+   Compiling num-complex v0.4.6
+   Compiling num-integer v0.1.46
+   Compiling approx v0.5.1
+   Compiling pxfm v0.1.26
+   Compiling percent-encoding v2.3.2
+   Compiling rawpointer v0.2.1
+   Compiling itoa v1.0.15
+   Compiling zune-core v0.5.0
+   Compiling utf8_iter v1.0.4
+   Compiling either v1.15.0
+   Compiling byteorder v1.5.0
+   Compiling idna v1.1.0
+   Compiling fxhash v0.2.1
+   Compiling zune-jpeg v0.5.5
+   Compiling moxcms v0.7.10
+   Compiling cssparser v0.31.2
+   Compiling pango v0.20.12
+   Compiling form_urlencoded v1.2.2
+   Compiling num-rational v0.4.2
+   Compiling simba v0.9.1
+   Compiling png v0.18.0
+   Compiling phf v0.10.1
+   Compiling regex v1.12.2
+   Compiling cairo-rs v0.20.12
+   Compiling nalgebra-macros v0.2.2
+   Compiling derive_more v0.99.20
+   Compiling servo_arc v0.3.0
+   Compiling librsvg v2.60.3 (/workspace/work/src/x86_64/rsvg/rsvg)
+   Compiling byteorder-lite v0.1.0
+   Compiling lazy_static v1.5.0
+   Compiling typenum v1.20.1
+   Compiling tinyvec_macros v0.1.1
+   Compiling tinyvec v1.10.0
+   Compiling image v0.25.9
+   Compiling locale_config v0.3.0
+   Compiling nalgebra v0.33.2
+   Compiling pangocairo v0.20.10
+   Compiling librsvg-c v2.60.3 (/workspace/work/src/x86_64/rsvg/librsvg-c)
+   Compiling rayon v1.12.0
+   Compiling xml5ever v0.18.1
+   Compiling url v2.5.7
+   Compiling itertools v0.13.0
+   Compiling rgb v0.8.52
+   Compiling float-cmp v0.9.0
+   Compiling encoding_rs v0.8.35
+   Compiling language-tags v0.3.2
+   Compiling cast v0.3.0
+   Compiling rctree v0.6.0
+   Compiling data-url v0.3.2
+note: link against the following native artifacts when linking against this static library. The order and any duplication can be significant on some platforms.
+
+    Finished `release` profile [optimized] target(s) in 1m 29s
+    Building pkg-config files
+command: ['/workspace/home/.cargo/bin/cargo', 'cbuild', '--locked', '--prefix', '/workspace/work/out/x86_64', '--libdir', '/workspace/work/out/x86_64/lib', '--library-type', 'staticlib', '--manifest-path', '/workspace/work/src/x86_64/rsvg/Cargo.toml', '--target-dir', '/workspace/work/src/x86_64/rsvg/_build/target', '--release', '--target', 'x86_64-unknown-linux-gnu', '-p', 'librsvg-c']
+[2/2] Generating rsvg/rsvg-2-static with a custom command
+Installing rsvg/librsvg-2.a to /workspace/work/out/x86_64/lib
+Installing /workspace/work/src/x86_64/rsvg/include/librsvg/rsvg.h to /workspace/work/out/x86_64/include/librsvg-2.0/librsvg
+Installing /workspace/work/src/x86_64/rsvg/include/librsvg/rsvg-cairo.h to /workspace/work/out/x86_64/include/librsvg-2.0/librsvg
+Installing /workspace/work/src/x86_64/rsvg/include/librsvg/rsvg-pixbuf.h to /workspace/work/out/x86_64/include/librsvg-2.0/librsvg
+Installing /workspace/work/src/x86_64/rsvg/_build/include/librsvg/rsvg-features.h to /workspace/work/out/x86_64/include/librsvg-2.0/librsvg
+Installing /workspace/work/src/x86_64/rsvg/_build/include/librsvg/rsvg-version.h to /workspace/work/out/x86_64/include/librsvg-2.0/librsvg
+Installing /workspace/work/src/x86_64/rsvg/_build/meson-private/librsvg-2.0.pc to /workspace/work/out/x86_64/lib/pkgconfig

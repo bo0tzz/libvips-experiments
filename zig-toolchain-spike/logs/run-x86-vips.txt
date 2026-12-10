@@ -1,0 +1,8 @@
+=== x86_64 expat
+OK x86_64 expat 5s
+=== x86_64 png
+OK x86_64 png 1s
+=== x86_64 jpegturbo
+OK x86_64 jpegturbo 4s
+=== x86_64 vips
+OK x86_64 vips 29s

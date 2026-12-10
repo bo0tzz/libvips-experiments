@@ -1,0 +1,284 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/x86_64/pango
+Build dir: /workspace/work/src/x86_64/pango/_build
+Build type: cross build
+Project name: pango
+Project version: 1.57.1
+C compiler for the host machine: /workspace/work/tc/x86_64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/x86_64/bin/cc ld.zigcc 0.17.1
+C++ compiler for the host machine: /workspace/work/tc/x86_64/bin/c++ (clang 22.1.8 "clang version 22.1.8")
+C++ linker for the host machine: /workspace/work/tc/x86_64/bin/c++ ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+C++ compiler for the build machine: c++ (gcc 14.2.0 "c++ (Debian 14.2.0-19) 14.2.0")
+C++ linker for the build machine: c++ ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Compiler for C supports arguments -Wno-c++11-extensions: YES 
+Compiler for C supports arguments -Wno-missing-include-dirs: YES 
+Compiler for C supports arguments -Wno-typedef-redefinition: YES 
+Compiler for C supports arguments -Wduplicated-branches: NO 
+Compiler for C supports arguments -Wduplicated-cond: NO 
+Compiler for C supports arguments -Wformat=2: YES 
+Compiler for C supports arguments -Wformat-nonliteral: YES 
+Compiler for C supports arguments -Wformat-security: YES 
+Compiler for C supports arguments -Wignored-qualifiers: YES 
+Compiler for C supports arguments -Wimplicit-function-declaration: YES 
+Compiler for C supports arguments -Wlogical-op: NO 
+Compiler for C supports arguments -Wmisleading-indentation: YES 
+Compiler for C supports arguments -Wmissing-format-attribute: YES 
+Compiler for C supports arguments -Wmissing-include-dirs: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES 
+Compiler for C supports arguments -Wnested-externs: YES 
+Compiler for C supports arguments -Wold-style-definition: YES 
+Compiler for C supports arguments -Wpointer-arith: YES 
+Compiler for C supports arguments -Wshadow: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Wswitch-default: YES 
+Compiler for C supports arguments -Wswitch-enum: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Wuninitialized: YES 
+Compiler for C supports arguments -Wunused: YES 
+Compiler for C supports arguments -Werror=address: YES 
+Compiler for C supports arguments -Werror=empty-body: YES 
+Compiler for C supports arguments -Werror=implicit: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES 
+Compiler for C supports arguments -Werror=init-self: YES 
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES 
+Compiler for C supports arguments -Werror=main: YES 
+Compiler for C supports arguments -Werror=missing-braces: YES 
+Compiler for C supports arguments -Werror=missing-declarations: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Werror=nonnull: YES 
+Compiler for C supports arguments -Werror=pointer-to-int-cast: YES 
+Compiler for C supports arguments -Werror=redundant-decls: YES 
+Compiler for C supports arguments -Werror=return-type: YES 
+Compiler for C supports arguments -Werror=sequence-point: YES 
+Compiler for C supports arguments -Werror=trigraphs: YES 
+Compiler for C supports arguments -Werror=vla: YES 
+Compiler for C supports arguments -Werror=write-strings: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -Wpointer-arith: YES (cached)
+Compiler for C supports arguments -Wmissing-declarations: YES 
+Compiler for C supports arguments -Wformat=2: YES (cached)
+Compiler for C supports arguments -Wformat-nonliteral: YES (cached)
+Compiler for C supports arguments -Wformat-security: YES (cached)
+Compiler for C supports arguments -Wunused: YES (cached)
+Compiler for C supports arguments -Wcast-align: YES 
+Compiler for C supports arguments -Wmissing-noreturn: YES (cached)
+Compiler for C supports arguments -Wmissing-format-attribute: YES (cached)
+Compiler for C supports arguments -Wmissing-include-dirs: YES (cached)
+Compiler for C supports arguments -Wlogical-op: NO (cached)
+Compiler for C supports arguments -Wno-uninitialized: YES 
+Compiler for C supports arguments -Wno-shadow: YES 
+Compiler for C supports arguments -Werror=implicit-fallthrough: YES (cached)
+Compiler for C supports arguments -Werror=nonnull: YES (cached)
+Compiler for C supports arguments -Werror=init-self: YES (cached)
+Compiler for C supports arguments -Werror=main: YES (cached)
+Compiler for C supports arguments -Werror=missing-braces: YES (cached)
+Compiler for C supports arguments -Werror=sequence-point: YES (cached)
+Compiler for C supports arguments -Werror=return-type: YES (cached)
+Compiler for C supports arguments -Werror=trigraphs: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=address: YES (cached)
+Compiler for C supports arguments -Werror=int-to-pointer-cast: YES (cached)
+Compiler for C supports arguments -Werror=empty-body: YES (cached)
+Compiler for C supports arguments -Werror=write-strings: YES (cached)
+Compiler for C supports arguments -Werror=unused-but-set-variable: YES 
+Compiler for C supports arguments -Wundef: YES (cached)
+Compiler for C supports arguments -Werror=redundant-decls: YES (cached)
+Compiler for C supports link arguments -Wl,-Bsymbolic: YES 
+Compiler for C supports link arguments -Wl,-z,relro: YES 
+Compiler for C supports link arguments -Wl,-z,now: YES 
+Message: Disabling cast checks
+Library m found: YES
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Run-time dependency glib-2.0 found: YES 2.86.3
+Run-time dependency gobject-2.0 found: YES 2.86.3
+Run-time dependency gio-2.0 found: YES 2.86.3
+Found CMake: NO
+Run-time dependency gobject-introspection-1.0 found: NO (tried pkgconfig and cmake)
+Run-time dependency fribidi found: YES 1.0.16
+Run-time dependency libthai found: NO (tried pkgconfig and cmake)
+Run-time dependency harfbuzz found: YES 12.2.0
+Run-time dependency fontconfig found: YES 2.17.1
+Run-time dependency freetype2 found: YES 26.4.20
+Run-time dependency xft found: NO (tried pkgconfig and cmake)
+Run-time dependency cairo found: YES 1.18.4
+Run-time dependency cairo-ft found: YES 1.18.4
+Checking if "Cairo is built with FreeType and FontConfig support" with dependency cairo-ft links: YES 
+Run-time dependency cairo-win32 found: NO (tried pkgconfig and cmake)
+Run-time dependency cairo-quartz found: NO (tried pkgconfig and cmake)
+Run-time dependency cairo-png found: YES 1.18.4
+Run-time dependency cairo-ps found: NO (tried pkgconfig and cmake)
+Run-time dependency cairo-pdf found: NO (tried pkgconfig and cmake)
+Run-time dependency cairo-xlib found: NO (tried pkgconfig and cmake)
+Program g-ir-scanner skipped: feature introspection disabled
+Dependency sysprof-capture-4 skipped: feature sysprof disabled
+Configuring config.h using configuration
+Configuring pango-features.h using configuration
+Found pkg-config: YES (/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins/pkg-config) 0.29.2
+Build-time dependency glib-2.0 found: YES 2.86.3
+Program /workspace/work/out/x86_64/bin/glib-mkenums found: YES (/workspace/work/out/x86_64/bin/glib-mkenums)
+Dependency glib-2.0 found: YES 2.86.3 (cached)
+Program /workspace/work/out/x86_64/bin/glib-mkenums found: YES (/workspace/work/out/x86_64/bin/glib-mkenums)
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Program gi-docgen found: NO
+Program rst2man rst2man.py found: NO
+Program rst2html5 rst2html5.py found: NO
+Build targets in project: 5
+
+pango 1.57.1
+
+  Font backends
+    Fontconfig     : true
+    DirectWrite    : false
+    CoreText       : false
+
+  Features
+    Cairo          : true
+    Thai           : false
+    Sysprof        : false
+
+  Toolchain
+    Compiler       : clang
+    Linker         : ld.zigcc
+
+  Build
+    Debugging      : false
+    Optimization   : 3
+    Introspection  : false
+    Documentation  : false
+    Man pages      : false
+    Tests          : false
+    Examples       : false
+
+  Directories
+    prefix         : /workspace/work/out/x86_64
+    includedir     : /workspace/work/out/x86_64/include
+    libdir         : /workspace/work/out/x86_64/lib
+    datadir        : /workspace/work/out/x86_64/share
+
+  User defined options
+    Cross files    : /workspace/work/tc/x86_64/meson-cross.ini
+    b_staticpic    : true
+    build-examples : false
+    build-testsuite: false
+    buildtype      : release
+    default_library: static
+    documentation  : false
+    fontconfig     : enabled
+    introspection  : disabled
+    libdir         : lib
+    prefix         : /workspace/work/out/x86_64
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/x86_64/pango/_build'
+[1/55] Generating GObject enum file pango/pango-enum-types.h (wrapped by meson to capture output)
+[2/55] Compiling C object pango/libpango-1.0.a.p/modules.c.o
+[3/55] Compiling C object pango/libpango-1.0.a.p/pango-coverage.c.o
+[4/55] Compiling C object pango/libpango-1.0.a.p/pango-engine.c.o
+[5/55] Compiling C object pango/libpango-1.0.a.p/pango-context.c.o
+[6/55] Compiling C object pango/libpango-1.0.a.p/pango-fontset-simple.c.o
+[7/55] Compiling C object pango/libpango-1.0.a.p/pango-bidi-type.c.o
+[8/55] Compiling C object pango/libpango-1.0.a.p/pango-color.c.o
+[9/55] Compiling C object pango/libpango-1.0.a.p/pango-fontset.c.o
+[10/55] Compiling C object pango/libpango-1.0.a.p/glyphstring.c.o
+[11/55] Compiling C object pango/libpango-1.0.a.p/pango-item.c.o
+[12/55] Compiling C object pango/libpango-1.0.a.p/pango-emoji.c.o
+[13/55] Compiling C object pango/libpango-1.0.a.p/pango-language.c.o
+[14/55] Generating GObject enum file pango/pango-enum-types.c (wrapped by meson to capture output)
+[15/55] Compiling C object pango/libpango-1.0.a.p/pango-gravity.c.o
+[16/55] Compiling C object pango/libpango-1.0.a.p/pango-glyph-item.c.o
+[17/55] Compiling C object pango/libpango-1.0.a.p/pango-tabs.c.o
+[18/55] Compiling C object pango/libpango-1.0.a.p/pango-script.c.o
+[19/55] Compiling C object pango/libpango-1.0.a.p/reorder-items.c.o
+[20/55] Compiling C object pango/libpango-1.0.a.p/pango-attributes.c.o
+[21/55] Compiling C object pango/libpango-1.0.a.p/pango-renderer.c.o
+[22/55] Compiling C object pango/libpangoft2-1.0.a.p/pango-trace.c.o
+[23/55] Compiling C object pango/libpango-1.0.a.p/meson-generated_.._pango-enum-types.c.o
+[24/55] Compiling C object pango/libpango-1.0.a.p/itemize.c.o
+[25/55] Compiling C object pango/libpangoft2-1.0.a.p/pangofc-decoder.c.o
+[26/55] Compiling C object pango/libpango-1.0.a.p/json_gtkjsonprinter.c.o
+[27/55] Compiling C object pango/libpango-1.0.a.p/pango-matrix.c.o
+[28/55] Compiling C object pango/libpangoft2-1.0.a.p/pango-ot-tag.c.o
+[29/55] Compiling C object pango/libpango-1.0.a.p/shape.c.o
+[30/55] Compiling C object pango/libpangoft2-1.0.a.p/pango-ot-info.c.o
+[31/55] Compiling C object pango/libpango-1.0.a.p/pango-utils.c.o
+[32/55] Compiling C object pango/libpango-1.0.a.p/json_gtkjsonparser.c.o
+[33/55] Compiling C object pango/libpango-1.0.a.p/ellipsize.c.o
+[34/55] Compiling C object pango/libpangoft2-1.0.a.p/pango-ot-buffer.c.o
+[35/55] Compiling C object pango/libpango-1.0.a.p/serializer.c.o
+[36/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-context.c.o
+[37/55] Compiling C object pango/libpangoft2-1.0.a.p/pango-ot-ruleset.c.o
+[38/55] Compiling C object pango/libpangoft2-1.0.a.p/pangoft2-fontmap.c.o
+[39/55] Compiling C object pango/libpangoft2-1.0.a.p/pangofc-font.c.o
+[40/55] Compiling C object pango/libpangoft2-1.0.a.p/pangoft2.c.o
+[41/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-fontmap.c.o
+[42/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-fcfont.c.o
+[43/55] Compiling C object pango/libpangoft2-1.0.a.p/pangoft2-render.c.o
+[44/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-fcfontmap.c.o
+[45/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-font.c.o
+[46/55] Compiling C object pango/libpangocairo-1.0.a.p/pangocairo-render.c.o
+[47/55] Linking static target pango/libpangocairo-1.0.a
+[48/55] Compiling C object pango/libpango-1.0.a.p/pango-markup.c.o
+[49/55] Compiling C object pango/libpango-1.0.a.p/break.c.o
+[50/55] Compiling C object pango/libpango-1.0.a.p/pango-layout.c.o
+[51/55] Compiling C object pango/libpango-1.0.a.p/pango-fontmap.c.o
+[52/55] Compiling C object pango/libpango-1.0.a.p/fonts.c.o
+[53/55] Linking static target pango/libpango-1.0.a
+[54/55] Compiling C object pango/libpangoft2-1.0.a.p/pangofc-fontmap.c.o
+../pango/pangofc-fontmap.c:3438:17: warning: cast from 'gchar *' (aka 'char *') to 'int *' increases required alignment from 1 to 4 [-Wcast-align]
+ 3438 |               *sizes = (int *) size_array->data;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~
+1 warning generated.
+[55/55] Linking static target pango/libpangoft2-1.0.a
+Installing pango/pango-enum-types.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing pango/libpango-1.0.a to /workspace/work/out/x86_64/lib
+Installing pango/libpangoft2-1.0.a to /workspace/work/out/x86_64/lib
+Installing pango/libpangocairo-1.0.a to /workspace/work/out/x86_64/lib
+Installing /workspace/work/src/x86_64/pango/pango/pango.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-attributes.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-bidi-type.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-break.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-color.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-context.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-coverage.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-direction.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-engine.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-font.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-fontmap.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-fontset.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-fontset-simple.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-glyph.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-glyph-item.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-gravity.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-item.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-language.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-layout.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-matrix.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-markup.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-modules.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-renderer.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-script.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-tabs.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-types.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-utils.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-version-macros.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pangoft2.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pangofc-font.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pangofc-fontmap.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pangofc-decoder.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pango-ot.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/pango/pangocairo.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/_build/pango/pango-features.h to /workspace/work/out/x86_64/include/pango-1.0/pango
+Installing /workspace/work/src/x86_64/pango/_build/meson-private/pango.pc to /workspace/work/out/x86_64/lib/pkgconfig
+Installing /workspace/work/src/x86_64/pango/_build/meson-private/pangoft2.pc to /workspace/work/out/x86_64/lib/pkgconfig
+Installing /workspace/work/src/x86_64/pango/_build/meson-private/pangoot.pc to /workspace/work/out/x86_64/lib/pkgconfig
+Installing /workspace/work/src/x86_64/pango/_build/meson-private/pangofc.pc to /workspace/work/out/x86_64/lib/pkgconfig
+Installing /workspace/work/src/x86_64/pango/_build/meson-private/pangocairo.pc to /workspace/work/out/x86_64/lib/pkgconfig

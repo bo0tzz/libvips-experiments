@@ -1,0 +1,244 @@
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... aarch64-unknown-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for aarch64-linux-gnu-strip... /workspace/work/tc/aarch64/bin/strip
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '1000' is supported by ustar format... yes
+checking whether GID '1000' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+checking whether to enable maintainer-specific portions of Makefiles... yes
+checking whether make supports the include directive... yes (GNU style)
+checking for aarch64-linux-gnu-gcc... /workspace/work/tc/aarch64/bin/cc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether /workspace/work/tc/aarch64/bin/cc accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to enable C11 features... none needed
+checking whether /workspace/work/tc/aarch64/bin/cc understands -c and -o together... yes
+checking dependency style of /workspace/work/tc/aarch64/bin/cc... none
+checking for aarch64-linux-gnu-ar... /workspace/work/tc/aarch64/bin/ar
+checking the archiver (/workspace/work/tc/aarch64/bin/ar) interface... ar
+checking whether make sets $(MAKE)... (cached) yes
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by /workspace/work/tc/aarch64/bin/cc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... no
+checking for aarch64-linux-gnu-dumpbin... no
+checking for aarch64-linux-gnu-link... no
+checking for dumpbin... no
+checking for link... link -dump
+configure: WARNING: using cross tools not prefixed with host triplet
+checking the name lister (nm) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to aarch64-unknown-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... :
+checking for aarch64-linux-gnu-objdump... no
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for aarch64-linux-gnu-dlltool... no
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for aarch64-linux-gnu-ranlib... /workspace/work/tc/aarch64/bin/ranlib
+checking for aarch64-linux-gnu-ar... (cached) /workspace/work/tc/aarch64/bin/ar
+checking for archiver @FILE support... @
+checking for aarch64-linux-gnu-strip... (cached) /workspace/work/tc/aarch64/bin/strip
+checking command to parse nm output from /workspace/work/tc/aarch64/bin/cc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for aarch64-linux-gnu-mt... no
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for sys/param.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if /workspace/work/tc/aarch64/bin/cc supports -fno-rtti -fno-exceptions... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/cc PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/cc static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/cc linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... zig: error: version '.2.28' in target triple 'aarch64-unknown-linux-gnu.2.28' is invalid
+GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... no
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking whether C compiler accepts -Wall... yes
+checking whether C compiler accepts -Wextra... yes
+checking whether C compiler accepts -fexceptions... yes
+checking whether C compiler accepts -fno-strict-aliasing... yes
+checking whether C compiler accepts -Wmissing-prototypes... yes
+checking whether C compiler accepts -Wstrict-prototypes... yes
+checking whether C compiler accepts -pedantic... yes
+checking whether C compiler accepts -Wduplicated-cond... no
+checking whether C compiler accepts -Wduplicated-branches... no
+checking whether C compiler accepts -Wlogical-op... no
+checking whether C compiler accepts -Wrestrict... no
+checking whether C compiler accepts -Wnull-dereference... yes
+checking whether C compiler accepts -Wjump-misses-init... yes
+checking whether C compiler accepts -Wdouble-promotion... yes
+checking whether C compiler accepts -Wshadow... yes
+checking whether C compiler accepts -Wformat=2... yes
+checking whether C compiler accepts -Wno-pedantic-ms-format... no
+checking whether C compiler accepts -Wmisleading-indentation... yes
+checking whether the compiler supports GNU C++... yes
+checking whether /workspace/work/tc/aarch64/bin/c++ accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to enable C++11 features... none needed
+checking dependency style of /workspace/work/tc/aarch64/bin/c++... none
+checking how to run the C++ preprocessor... /workspace/work/tc/aarch64/bin/c++ -E
+checking for ld used by /workspace/work/tc/aarch64/bin/c++... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/c++ PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/c++ static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether C++ compiler accepts -Wall... yes
+checking whether C++ compiler accepts -Wextra... yes
+checking whether C++ compiler accepts -fexceptions... yes
+checking whether C++ compiler accepts -fno-strict-aliasing... yes
+checking whether the linker accepts -fno-strict-aliasing... yes
+checking whether compiler supports visibility... yes
+checking whether byte ordering is bigendian... no
+checking for an ANSI C-conforming const... yes
+checking for cos in -lm... yes
+checking for arc4random_buf (BSD, libbsd or glibc 2.36+)... no
+checking for arc4random (BSD, macOS, libbsd or glibc 2.36+)... no
+checking for getrandom (Linux 3.17+, glibc 2.25+)... yes
+checking for syscall SYS_getrandom (Linux 3.17+)... yes
+checking for fcntl.h... yes
+checking for unistd.h... (cached) yes
+checking for off_t... yes
+checking for getpagesize... yes
+checking for working mmap... yes
+checking for shared library name prefix... lib
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating Makefile
+config.status: creating expat.pc
+config.status: creating cmake/expat-config.cmake
+config.status: creating cmake/autotools/expat.cmake
+config.status: creating cmake/autotools/expat-config-version.cmake
+config.status: creating cmake/autotools/expat-noconfig.cmake
+config.status: creating doc/Makefile
+config.status: creating examples/Makefile
+config.status: creating lib/Makefile
+config.status: creating tests/Makefile
+config.status: creating tests/benchmark/Makefile
+config.status: creating xmlwf/Makefile
+config.status: creating run.sh
+config.status: creating expat_config.h
+config.status: executing depfiles commands
+config.status: executing libtool commands
+configure:
+
+Automake flags (can be overridden by user flags):
+  AM_CPPFLAGS: 
+    AM_CFLAGS: -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden
+  AM_CXXFLAGS: -Wall -Wextra -fexceptions -fno-strict-aliasing
+   AM_LDFLAGS: -fno-strict-aliasing
+
+User flags (override Automake flags on conflict):
+     CPPFLAGS: -I/workspace/work/out/aarch64/include
+       CFLAGS: -O2
+     CXXFLAGS: -O2
+      LDFLAGS: -L/workspace/work/out/aarch64/lib
+make  all-recursive
+make[1]: Entering directory '/workspace/work/src/aarch64/expat'
+Making all in lib
+make[2]: Entering directory '/workspace/work/src/aarch64/expat/lib'
+/bin/bash ../libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..   -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c -o xmlparse.lo xmlparse.c
+/bin/bash ../libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..   -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c -o xmltok.lo xmltok.c
+/bin/bash ../libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..   -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c -o xmlrole.lo xmlrole.c
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c xmlrole.c  -fPIC -DPIC -o xmlrole.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c xmlparse.c  -fPIC -DPIC -o xmlparse.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I/workspace/work/out/aarch64/include -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -c xmltok.c  -fPIC -DPIC -o xmltok.o
+/bin/bash ../libtool  --tag=CC   --mode=link /workspace/work/tc/aarch64/bin/cc -Wall -Wextra -fexceptions -fno-strict-aliasing -Wmissing-prototypes -Wstrict-prototypes -pedantic -Wnull-dereference -Wjump-misses-init -Wdouble-promotion -Wshadow -Wformat=2 -Wmisleading-indentation -fvisibility=hidden -O2 -fno-strict-aliasing -lm -no-undefined -version-info 12:1:11 -L/workspace/work/out/aarch64/lib -o libexpat.la -rpath /workspace/work/out/aarch64/lib xmlparse.lo xmltok.lo xmlrole.lo  
+libtool: link: /workspace/work/tc/aarch64/bin/ar cr .libs/libexpat.a  xmlparse.o xmltok.o xmlrole.o
+libtool: link: /workspace/work/tc/aarch64/bin/ranlib .libs/libexpat.a
+libtool: link: ( cd ".libs" && rm -f "libexpat.la" && ln -s "../libexpat.la" "libexpat.la" )
+make[2]: Leaving directory '/workspace/work/src/aarch64/expat/lib'
+make[2]: Entering directory '/workspace/work/src/aarch64/expat'
+make[2]: Leaving directory '/workspace/work/src/aarch64/expat'
+make[1]: Leaving directory '/workspace/work/src/aarch64/expat'
+Making install in lib
+make[1]: Entering directory '/workspace/work/src/aarch64/expat/lib'
+make[2]: Entering directory '/workspace/work/src/aarch64/expat/lib'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib'
+ /bin/bash ../libtool   --mode=install /usr/bin/install -c   libexpat.la '/workspace/work/out/aarch64/lib'
+libtool: install: /usr/bin/install -c .libs/libexpat.lai /workspace/work/out/aarch64/lib/libexpat.la
+libtool: install: /usr/bin/install -c .libs/libexpat.a /workspace/work/out/aarch64/lib/libexpat.a
+libtool: install: chmod 644 /workspace/work/out/aarch64/lib/libexpat.a
+libtool: install: /workspace/work/tc/aarch64/bin/ranlib /workspace/work/out/aarch64/lib/libexpat.a
+libtool: finish: PATH="/workspace/home/.local/share/mise/installs/zig/0.17.1/bin:/workspace/home/.local/share/mise/installs/cmake/4.2.1/cmake-4.2.1-linux-x86_64/bin:/workspace/home/.local/share/mise/installs/ninja/1.13.2:/workspace/home/.local/share/mise/installs/python/3.13/bin:/workspace/home/.local/share/mise/installs/uv/0.9.17/.mise-bins:/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/bin:/workspace/home/.cargo/bin:/workspace/home/.local/share/mise/installs/conda-nasm/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-m4/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-autoconf/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-automake/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-libtool/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-qemu-execve-aarch64/11.0.3/.mise-bins:/workspace/home/.local/share/mise/installs/conda-sysroot-linux-aarch64/2.28/.mise-bins:/workspace/home/.local/share/mise/shims:/workspace/home/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /workspace/work/out/aarch64/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /workspace/work/out/aarch64/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/share/doc/expat'
+ /usr/bin/install -c -m 644 ../AUTHORS ../Changes '/workspace/work/out/aarch64/share/doc/expat'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/include'
+ /usr/bin/install -c -m 644 ../expat_config.h expat.h expat_external.h '/workspace/work/out/aarch64/include'
+make  install-data-hook
+make[3]: Entering directory '/workspace/work/src/aarch64/expat/lib'
+cd "/workspace/work/out/aarch64/share/doc/expat" && mv -f Changes changelog
+make[3]: Leaving directory '/workspace/work/src/aarch64/expat/lib'
+make[2]: Leaving directory '/workspace/work/src/aarch64/expat/lib'
+make[1]: Leaving directory '/workspace/work/src/aarch64/expat/lib'
+make[1]: Entering directory '/workspace/work/src/aarch64/expat'
+make[2]: Entering directory '/workspace/work/src/aarch64/expat'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib/cmake/expat-2.7.3'
+ /usr/bin/install -c -m 644 cmake/autotools/expat.cmake cmake/autotools/expat-config-version.cmake cmake/autotools/expat-noconfig.cmake cmake/expat-config.cmake '/workspace/work/out/aarch64/lib/cmake/expat-2.7.3'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib/pkgconfig'
+ /usr/bin/install -c -m 644 expat.pc '/workspace/work/out/aarch64/lib/pkgconfig'
+make[2]: Leaving directory '/workspace/work/src/aarch64/expat'
+make[1]: Leaving directory '/workspace/work/src/aarch64/expat'

@@ -1,0 +1,154 @@
+-- Using CMake version 4.2.1
+-- ZLIB_HEADER_VERSION: 1.3.1
+-- ZLIBNG_HEADER_VERSION: 2.3.3
+-- The C compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/aarch64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+CMake Deprecation Warning at CMakeLists.txt:54 (message):
+  ZLIB_ENABLE_TESTS is deprecated.  Please use BUILD_TESTING instead.
+
+
+-- Arch not recognized, falling back to cmake arch: 'aarch64'
+-- Basearch of 'aarch64' has been detected as: 'arm'
+-- Using CMake toolchain: /workspace/work/tc/aarch64/toolchain.cmake
+-- Performing Test FNO_LTO_AVAILABLE
+-- Performing Test FNO_LTO_AVAILABLE - Success
+-- Looking for arm_acle.h
+-- Looking for arm_acle.h - found
+-- Looking for sys/auxv.h
+-- Looking for sys/auxv.h - found
+-- Looking for sys/sdt.h
+-- Looking for sys/sdt.h - not found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+-- Looking for linux/auxvec.h
+-- Looking for linux/auxvec.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of off64_t
+-- Check size of off64_t - done
+-- Looking for fseeko
+-- Looking for fseeko - found
+-- Looking for strerror
+-- Looking for strerror - found
+-- Looking for __cpuid_count
+-- Looking for __cpuid_count - not found
+-- Performing Test HAVE_CPUID_MS
+-- Performing Test HAVE_CPUID_MS - Failed
+-- Performing Test HAVE_NO_INTERPOSITION
+-- Performing Test HAVE_NO_INTERPOSITION - Success
+-- Performing Test HAVE_ATTRIBUTE_VISIBILITY_HIDDEN
+-- Performing Test HAVE_ATTRIBUTE_VISIBILITY_HIDDEN - Success
+-- Performing Test HAVE_ATTRIBUTE_VISIBILITY_INTERNAL
+-- Performing Test HAVE_ATTRIBUTE_VISIBILITY_INTERNAL - Success
+-- Performing Test HAVE_ATTRIBUTE_ALIGNED
+-- Performing Test HAVE_ATTRIBUTE_ALIGNED - Success
+-- Performing Test HAVE_BUILTIN_ASSUME_ALIGNED
+-- Performing Test HAVE_BUILTIN_ASSUME_ALIGNED - Success
+-- Performing Test HAVE_BUILTIN_CTZ
+-- Performing Test HAVE_BUILTIN_CTZ - Success
+-- Performing Test HAVE_BUILTIN_CTZLL
+-- Performing Test HAVE_BUILTIN_CTZLL - Success
+-- Performing Test HAVE_PTRDIFF_T
+-- Performing Test HAVE_PTRDIFF_T - Success
+-- Performing Test ARM_AUXV_HAS_CRC32
+-- Performing Test ARM_AUXV_HAS_CRC32 - Success
+-- Performing Test HAVE_MARCH_ARMV8_CRC
+-- Performing Test HAVE_MARCH_ARMV8_CRC - Failed
+-- Performing Test HAVE_MARCH_ARMV8_CRC_SIMD
+-- Performing Test HAVE_MARCH_ARMV8_CRC_SIMD - Failed
+-- Performing Test HAVE_WA_MARCH_ARMV8_CRC
+-- Performing Test HAVE_WA_MARCH_ARMV8_CRC - Success
+-- Performing Test HAVE_ARMV8_INLINE_ASM
+-- Performing Test HAVE_ARMV8_INLINE_ASM - Failed
+-- Performing Test HAVE_ARMV8_INTRIN
+-- Performing Test HAVE_ARMV8_INTRIN - Failed
+-- Performing Test NEON_AVAILABLE
+-- Performing Test NEON_AVAILABLE - Failed
+-- Architecture-specific source files: arch/arm/arm_features.c
+-- The following features have been enabled:
+
+ * CMAKE_BUILD_TYPE, Build type: Release (selected)
+ * WITH_GZFILEOP, Compile with support for gzFile related functions
+ * ZLIB_COMPAT, Compile with zlib compatible API
+ * ZLIB_ALIASES, Compile with zlib compatible CMake targets
+ * WITH_SANITIZER, Enable sanitizer testing support
+ * WITH_OPTIM, Build with optimisation
+ * WITH_NEW_STRATEGIES, Use new strategies
+ * WITH_CRC32_CHORBA, Use optimized CRC32 algorithm Chorba
+ * WITH_RUNTIME_CPU_DETECTION, Build with runtime CPU detection
+
+-- The following features have been disabled:
+
+ * ZLIB_SYMBOL_PREFIX, Publicly exported symbols DO NOT have a custom prefix
+ * BUILD_TESTING, Build test binaries
+ * WITH_GTEST, Build tests using Gtest framework
+ * WITH_FUZZERS, Build test/fuzz
+ * WITH_BENCHMARKS, Build benchmarks using Google Benchmark framework
+ * WITH_BENCHMARK_APPS, Build application benchmarks (currently libpng)
+ * WITH_ALL_FALLBACKS, Build all generic fallback functions
+ * WITH_NATIVE_INSTRUCTIONS, Instruct the compiler to use the full instruction set on this host (gcc/clang -march=native)
+ * WITH_MAINTAINER_WARNINGS, Build with project maintainer warnings
+ * WITH_CODE_COVERAGE, Enable code coverage reporting
+ * WITH_INFLATE_STRICT, Build with strict inflate distance checking
+ * WITH_INFLATE_ALLOW_INVALID_DIST, Build with zero fill for inflate invalid distances
+ * WITH_ARMV6, Build with ARMv6 SIMD
+ * WITH_ARMV8, Build with ARMv8 CRC32 intrinsics
+ * WITH_NEON, Build with NEON intrinsics
+ * INSTALL_UTILS, Copy minigzip and minideflate during install
+
+-- Configuring done (3.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/work/src/aarch64/zlib/_build
+[1/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/slide_hash_c.c.o
+[2/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_fold_c.c.o
+[3/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_fold_c.c.o
+[4/35] Building C object CMakeFiles/zlib-ng.dir/compress.c.o
+[5/35] Building C object CMakeFiles/zlib-ng.dir/adler32.c.o
+[6/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/adler32_c.c.o
+[7/35] Building C object CMakeFiles/zlib-ng.dir/crc32_braid_comb.c.o
+[8/35] Building C object CMakeFiles/zlib-ng.dir/deflate_huff.c.o
+[9/35] Building C object CMakeFiles/zlib-ng.dir/crc32.c.o
+[10/35] Building C object CMakeFiles/zlib-ng.dir/functable.c.o
+[11/35] Building C object CMakeFiles/zlib-ng.dir/deflate_quick.c.o
+[12/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_braid_c.c.o
+[13/35] Building C object CMakeFiles/zlib-ng.dir/insert_string.c.o
+[14/35] Building C object CMakeFiles/zlib-ng.dir/deflate_slow.c.o
+[15/35] Building C object CMakeFiles/zlib-ng.dir/inftrees.c.o
+[16/35] Building C object CMakeFiles/zlib-ng.dir/deflate_rle.c.o
+[17/35] Building C object CMakeFiles/zlib-ng.dir/deflate_medium.c.o
+[18/35] Building C object CMakeFiles/zlib-ng.dir/deflate_fast.c.o
+[19/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/compare256_c.c.o
+[20/35] Building C object CMakeFiles/zlib-ng.dir/insert_string_roll.c.o
+[21/35] Building C object CMakeFiles/zlib-ng.dir/cpu_features.c.o
+[22/35] Building C object CMakeFiles/zlib-ng.dir/uncompr.c.o
+[23/35] Building C object CMakeFiles/zlib-ng.dir/deflate_stored.c.o
+[24/35] Building C object CMakeFiles/zlib-ng.dir/zutil.c.o
+[25/35] Building C object CMakeFiles/zlib-ng.dir/arch/arm/arm_features.c.o
+[26/35] Building C object CMakeFiles/zlib-ng.dir/gzlib.c.o
+[27/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/chunkset_c.c.o
+[28/35] Building C object CMakeFiles/zlib-ng.dir/gzread.c.o
+[29/35] Building C object CMakeFiles/zlib-ng.dir/gzwrite.c.o
+[30/35] Building C object CMakeFiles/zlib-ng.dir/infback.c.o
+[31/35] Building C object CMakeFiles/zlib-ng.dir/deflate.c.o
+[32/35] Building C object CMakeFiles/zlib-ng.dir/trees.c.o
+[33/35] Building C object CMakeFiles/zlib-ng.dir/inflate.c.o
+[34/35] Building C object CMakeFiles/zlib-ng.dir/arch/generic/crc32_chorba_c.c.o
+[35/35] Linking C static library libz.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/aarch64/lib/libz.a
+-- Installing: /workspace/work/out/aarch64/include/zlib.h
+-- Installing: /workspace/work/out/aarch64/include/zlib_name_mangling.h
+-- Installing: /workspace/work/out/aarch64/include/zconf.h
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/zlib.pc
+-- Installing: /workspace/work/out/aarch64/lib/cmake/ZLIB/ZLIB-targets.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/ZLIB/ZLIB-targets-release.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/ZLIB/zlib-config.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/ZLIB/zlib-config-version.cmake

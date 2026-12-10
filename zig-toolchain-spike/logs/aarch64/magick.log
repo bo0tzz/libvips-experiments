@@ -1,0 +1,966 @@
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... aarch64-unknown-linux-gnu
+checking target system type... aarch64-unknown-linux-gnu
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for aarch64-linux-gnu-strip... /workspace/work/tc/aarch64/bin/strip
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking whether UID '1000' is supported by ustar format... yes
+checking whether GID '1000' is supported by ustar format... yes
+checking how to create a ustar tar archive... gnutar
+Configuring ImageMagick 7.1.2-21
+checking whether build environment is sane... yes
+checking whether make supports the include directive... yes (GNU style)
+checking for aarch64-linux-gnu-gcc... /workspace/work/tc/aarch64/bin/cc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether /workspace/work/tc/aarch64/bin/cc accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to enable C11 features... none needed
+checking whether /workspace/work/tc/aarch64/bin/cc understands -c and -o together... yes
+checking dependency style of /workspace/work/tc/aarch64/bin/cc... none
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for wchar.h... yes
+checking for minix/config.h... no
+checking for sys/param.h... yes
+checking whether it is safe to define __EXTENSIONS__... yes
+checking whether _XOPEN_SOURCE should be defined... no
+checking for aarch64-linux-gnu-ar... /workspace/work/tc/aarch64/bin/ar
+checking the archiver (/workspace/work/tc/aarch64/bin/ar) interface... ar
+checking for aarch64-linux-gnu-gcc... (cached) /workspace/work/tc/aarch64/bin/cc
+checking whether the compiler supports GNU C... (cached) yes
+checking whether /workspace/work/tc/aarch64/bin/cc accepts -g... (cached) yes
+checking for /workspace/work/tc/aarch64/bin/cc option to enable C11 features... (cached) none needed
+checking whether /workspace/work/tc/aarch64/bin/cc understands -c and -o together... (cached) yes
+checking dependency style of /workspace/work/tc/aarch64/bin/cc... (cached) none
+checking whether the compiler supports GNU C++... yes
+checking whether /workspace/work/tc/aarch64/bin/c++ accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to enable C++11 features... none needed
+checking dependency style of /workspace/work/tc/aarch64/bin/c++... none
+checking how to run the C preprocessor... /workspace/work/tc/aarch64/bin/cc -E
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for fgrep... /usr/bin/grep -F
+checking how to print strings... printf
+checking for ld used by /workspace/work/tc/aarch64/bin/cc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for C compiler vendor... clang
+checking CFLAGS for most reasonable warnings... -Wall
+checking whether make sets $(MAKE)... (cached) yes
+checking whether ln -s works... yes
+checking for a sed that does not truncate output... (cached) /usr/bin/sed
+checking for gawk... (cached) mawk
+checking if malloc debugging is wanted... no
+checking for __attribute__... yes
+checking for gcc architecture flag... 
+checking for gcc architecture flag... unknown
+checking for aarch64-linux-gnu-pkg-config... no
+checking for pkg-config... /workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins/pkg-config
+configure: WARNING: using cross tools not prefixed with host triplet
+checking pkg-config is at least version 0.20... yes
+checking for C compiler vendor... (cached) clang
+checking if LD -Wl,--version-script works... no
+checking for linker lazyload option... none
+checking for egrep -e... (cached) /usr/bin/grep -E
+checking whether /workspace/work/tc/aarch64/bin/cc is Clang... yes
+checking whether pthreads work with "-pthread" and "-lpthread"... yes
+checking whether Clang needs flag to prevent "argument unused" warning when linking with -pthread... no
+checking for joinable pthread attribute... PTHREAD_CREATE_JOINABLE
+checking whether more special flags are required for pthreads... no
+checking for PTHREAD_PRIO_INHERIT... yes
+checking for /workspace/work/tc/aarch64/bin/cc options needed to detect all undeclared functions... none needed
+checking whether _OPENMP is declared... no
+checking for OpenCL library... disabled
+checking for /workspace/work/tc/aarch64/bin/cc option to enable large file support... none needed
+checking for declarations of fseeko and ftello... yes
+checking Linux compatible sendfile()... yes
+checking for BSD- or MS-compatible name lister (nm)... no
+checking for aarch64-linux-gnu-dumpbin... no
+checking for aarch64-linux-gnu-link... no
+checking for dumpbin... no
+checking for link... link -dump
+checking the name lister (nm) interface... BSD nm
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to aarch64-unknown-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... :
+checking for aarch64-linux-gnu-objdump... no
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for aarch64-linux-gnu-dlltool... no
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for aarch64-linux-gnu-ranlib... /workspace/work/tc/aarch64/bin/ranlib
+checking for aarch64-linux-gnu-ar... (cached) /workspace/work/tc/aarch64/bin/ar
+checking for archiver @FILE support... @
+checking for aarch64-linux-gnu-strip... (cached) /workspace/work/tc/aarch64/bin/strip
+checking command to parse nm output from /workspace/work/tc/aarch64/bin/cc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for aarch64-linux-gnu-mt... no
+checking for mt... no
+checking if : is a manifest tool... no
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if /workspace/work/tc/aarch64/bin/cc supports -fno-rtti -fno-exceptions... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/cc PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/cc static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/cc linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... zig: error: version '.2.28' in target triple 'aarch64-unknown-linux-gnu.2.28' is invalid
+GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for shl_load... no
+checking for shl_load in -ldld... no
+checking for dlopen... yes
+checking whether a program can dlopen itself... cross
+checking whether stripping libraries is possible... no
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... /workspace/work/tc/aarch64/bin/c++ -E
+checking for ld used by /workspace/work/tc/aarch64/bin/c++... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/c++ PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/c++ static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking which variant of security policy to enforce... open
+checking whether to enable assertions... yes
+checking for dirent.h that defines DIR... yes
+checking for library containing opendir... none required
+checking for arm/limits.h... no
+checking for arpa/inet.h... yes
+checking for complex.h... yes
+checking for errno.h... yes
+checking for fcntl.h... yes
+checking for float.h... yes
+checking for inttypes.h... (cached) yes
+checking for limits.h... yes
+checking for linux/unistd.h... yes
+checking for locale.h... yes
+checking for machine/param.h... no
+checking for mach-o/dyld.h... no
+checking for malloc.h... yes
+checking for netdb.h... yes
+checking for netinet/in.h... yes
+checking for OS.h... no
+checking for process.h... no
+checking for sun_prefetch.h... no
+checking for stdarg.h... yes
+checking for stddef.h... yes
+checking for stdint.h... (cached) yes
+checking for strings.h... (cached) yes
+checking for sys/ipc.h... yes
+checking for sys/loadavg.h... no
+checking for sys/mman.h... yes
+checking for sys/resource.h... yes
+checking for sys/sendfile.h... yes
+checking for sys/socket.h... yes
+checking for sys/syslimits.h... no
+checking for sys/time.h... yes
+checking for sys/times.h... yes
+checking for sys/uio.h... yes
+checking for unistd.h... (cached) yes
+checking for sys/wait.h... yes
+checking for utime.h... yes
+checking for wchar.h... (cached) yes
+checking for xlocale.h... no
+checking for _Bool... yes
+checking for stdbool.h that conforms to C99 or later... yes
+checking for working volatile... yes
+checking whether stat file-mode macros are broken... no
+checking whether struct tm is in sys/time.h or time.h... time.h
+checking for struct tm.tm_zone... yes
+checking whether #! works in shell scripts... yes
+checking whether char is unsigned... yes
+checking for an ANSI C-conforming const... yes
+checking for inline... inline
+checking for C/C++ restrict keyword... __restrict__
+checking for working volatile... (cached) yes
+checking whether byte ordering is bigendian... no
+checking for int8_t... yes
+checking for int16_t... yes
+checking for int32_t... yes
+checking for int64_t... yes
+checking for unsigned long long int... yes
+checking for long long int... yes
+checking for intmax_t... yes
+checking for intptr_t... yes
+checking for mbstate_t... yes
+checking for mode_t... yes
+checking for off_t... yes
+checking for pid_t... yes
+checking for size_t... yes
+checking for ssize_t... yes
+checking for uid_t... yes
+checking for gid_t... yes
+checking for uint8_t... yes
+checking for uint16_t... yes
+checking for uint32_t... yes
+checking for uint64_t... yes
+checking for uintmax_t... yes
+checking for uintptr_t... yes
+checking size of float_t... 4
+checking size of double_t... 8
+checking size of float... 4
+checking size of double... 8
+checking size of long double... 16
+checking size of unsigned long long... 8
+checking size of size_t... 8
+checking size of void *... 8
+checking whether our compiler supports __func__... yes
+checking for getpagesize... yes
+checking for working mmap... yes
+checking for working strtod... no
+checking for pow... yes
+checking whether strerror_r is declared... yes
+checking whether strerror_r returns char *... yes
+checking for sqrt in -lm... yes
+checking for library containing gethostbyname... none required
+checking for library containing socket... none required
+checking for library containing clock_gettime... none required
+checking whether clock_gettime supports CLOCK_REALTIME... yes
+checking whether pread is declared... yes
+checking whether pwrite is declared... yes
+checking whether strlcpy is declared... no
+checking whether vsnprintf is declared... yes
+checking for X11 configure files... 
+checking for X... disabled
+-------------------------------------------------------------
+checking for libzip >= 1.0.0... no
+
+-------------------------------------------------------------
+checking for zlib >= 1.0.0... yes
+
+-------------------------------------------------------------
+checking for raqm... no
+
+checking for Windows GDI32 support... 
+checking for windows.h... no
+checking for winuser.h... no
+checking for wingdi.h... no
+checking if Windows GDI32 support is complete... no
+-------------------------------------------------------------
+checking for MagickCache >= 0.9.3... no
+
+-------------------------------------------------------------
+checking for JBIG... 
+checking for jbig.h... no
+checking for jbg_dec_init in -ljbig... no
+checking if JBIG package is complete... no
+-------------------------------------------------------------
+checking for JPEG... 
+checking for libjpeg >= 2.0.0... yes
+checking for jconfig.h... yes
+checking for jerror.h... yes
+checking for jmorecfg.h... yes
+checking for jpeglib.h... yes
+checking for jpeg_read_header in -ljpeg... yes
+checking if JPEG package is complete... yes
+checking for jpeg12_read_scanlines... no
+checking for jpeg12_write_scanlines... no
+checking for jpeg16_read_scanlines... no
+checking for jpeg16_write_scanlines... no
+checking for jpeg_enable_lossless... no
+checking for jpeg_simple_lossless... no
+-------------------------------------------------------------
+checking for lcms2 >= 2.0.0... yes
+
+checking for lcms2/lcms2.h... no
+-------------------------------------------------------------
+checking for libpng >= 1.0.0... yes
+
+checking if WMF package is complete... no
+checking for acosh... yes
+checking for _aligned_malloc... no
+checking for aligned_malloc... no
+checking for asinh... yes
+checking for atanh... yes
+checking for atoll... yes
+checking for atexit... yes
+checking for cabs... yes
+checking for carg... yes
+checking for cimag... yes
+checking for creal... yes
+checking for clock... yes
+checking for clock_getres... yes
+checking for clock_gettime... yes
+checking for ctime_r... yes
+checking for directio... no
+checking for erf... yes
+checking for _exit... yes
+checking for execvp... yes
+checking for fchmod... yes
+checking for floor... yes
+checking for fork... yes
+checking for ftime... yes
+checking for ftruncate... yes
+checking for getc_unlocked... yes
+checking for getcwd... yes
+checking for getentropy... yes
+checking for getexecname... no
+checking for getdtablesize... yes
+checking for getloadavg... yes
+checking for getpagesize... (cached) yes
+checking for getpid... yes
+checking for getpwnam_r... yes
+checking for getrlimit... yes
+checking for getrusage... yes
+checking for gettimeofday... yes
+checking for gmtime_r... yes
+checking for isnan... yes
+checking for j0... yes
+checking for j1... yes
+checking for lltostr... no
+checking for localtime_r... yes
+checking for lstat... yes
+checking for memmove... yes
+checking for memset... yes
+checking for mkdir... yes
+checking for mkstemp... yes
+checking for mmap... yes
+checking for munmap... yes
+checking for nanosleep... yes
+checking for newlocale... yes
+checking for _NSGetExecutablePath... no
+checking for pclose... yes
+checking for _pclose... no
+checking for poll... yes
+checking for popen... yes
+checking for _popen... no
+checking for posix_fadvise... yes
+checking for posix_fallocate... yes
+checking for posix_madvise... yes
+checking for posix_memalign... yes
+checking for posix_spawnp... yes
+checking for pow... (cached) yes
+checking for pread... yes
+checking for putenv... yes
+checking for pwrite... yes
+checking for qsort_r... yes
+checking for raise... yes
+checking for rand_r... yes
+checking for readlink... yes
+checking for realpath... yes
+checking for select... yes
+checking for seekdir... yes
+checking for sendfile... yes
+checking for setlocale... yes
+checking for socket... yes
+checking for sqrt... yes
+checking for setvbuf... yes
+checking for stat... yes
+checking for strcasestr... yes
+checking for strchr... yes
+checking for strrchr... yes
+checking for strcspn... yes
+checking for strdup... yes
+checking for strpbrk... yes
+checking for strspn... yes
+checking for strstr... yes
+checking for strtod... (cached) no
+checking for strtod_l... yes
+checking for strtol... yes
+checking for strtoul... yes
+checking for symlink... yes
+checking for sysconf... yes
+checking for sigemptyset... yes
+checking for sigaction... yes
+checking for spawnvp... no
+checking for strerror... yes
+checking for strlcat... no
+checking for strlcpy... no
+checking for strcasecmp... yes
+checking for strncasecmp... yes
+checking for system... yes
+checking for telldir... yes
+checking for tempnam... yes
+checking for times... yes
+checking for ulltostr... no
+checking for uselocale... yes
+checking for usleep... yes
+checking for utime... yes
+checking for utimensat... yes
+checking for vfprintf... yes
+checking for vfprintf_l... no
+checking for vsprintf... yes
+checking for vsnprintf... yes
+checking for vsnprintf_l... no
+checking for waitpid... yes
+checking for _wfopen... no
+checking for _wstat... no
+-------------------------------------------------------------
+checking for ImageMagick delegate programs... 
+checking for bpgdec... bpgdec
+checking for bpgenc... bpgenc
+checking for blender... blender
+checking for xdg-open... no
+checking for brave-browser... no
+checking for microsoft-edge... no
+checking for google-chrome... no
+checking for firefox... no
+checking for konqueror... no
+checking for lynx... no
+checking for xclip... no
+checking for darktable-cli... darktable-cli
+checking for libreoffice... libreoffice
+checking for dvips... dvips
+checking for magick... magick
+checking for magick... magick
+checking for xterm... xterm
+checking for dot... dot
+checking for hp2xx... hp2xx
+checking for html2ps... html2ps
+checking for ilbmtoppm... ilbmtoppm
+checking for ppmtoilbm... ppmtoilbm
+checking for JxrDecApp... JxrDecApp
+checking for JxrEncApp... JxrEncApp
+checking for lepton... lepton
+checking for lp... no
+checking for lpr... lpr
+checking for gimp... gimp
+checking for magick... magick
+checking for ffmpeg... ffmpeg
+checking for ffmpeg... ffmpeg
+checking for mkdir... /usr/bin/mkdir
+checking for mrsidgeodecode... mrsidgeodecode
+checking for mv... /usr/bin/mv
+checking for open... open
+checking for pcl6... pcl6
+checking for gsx... no
+checking for gsc... no
+checking for gs... no
+checking for rm... /usr/bin/rm
+checking for rsvg-convert... rsvg-convert
+checking for inkscape... inkscape
+checking for tesseract... tesseract
+checking for potrace... potrace
+checking for fig2dev... fig2dev
+checking for dwebp... dwebp
+checking for cwebp... cwebp
+checking for curl... /usr/bin/curl
+checking for gxps... gxps
+checking for Apple fonts directory... not found!
+checking for Dejavu fonts directory... not found!
+checking for Ghostscript fonts directory... not found!
+checking for URW-base35 OTF fonts directory... not found!
+checking for URW-base35 Type1 fonts directory... not found!
+checking for Windows fonts directory... not found!
+checking for gnutar... no
+checking for gtar... no
+checking for tar... tar
+checking for perl... perl
+checking for rpmbuild... no
+checking for rpm... no
+checking for 7za... no
+checking for zip... no
+-------------------------------------------------------------
+Update ImageMagick configuration
+checking that generated files are newer than configure... done
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating app-image/AppRun
+config.status: creating common.shi
+config.status: creating config/policy.xml
+config.status: creating config/configure.xml
+config.status: creating config/delegates.xml
+config.status: creating config/ImageMagick.rdf
+config.status: creating config/MagickCore.dox
+config.status: creating config/MagickWand.dox
+config.status: creating config/Magick++.dox
+config.status: creating config/type-apple.xml
+config.status: creating config/type-dejavu.xml
+config.status: creating config/type-ghostscript.xml
+config.status: creating config/type-urw-base35.xml
+config.status: creating config/type-urw-base35-type1.xml
+config.status: creating config/type-windows.xml
+config.status: creating config/type.xml
+config.status: creating ImageMagick.spec
+config.status: creating Magick++/bin/Magick++-config
+config.status: creating MagickCore/ImageMagick.pc
+config.status: creating Magick++/lib/Magick++.pc
+config.status: creating MagickCore/MagickCore-config
+config.status: creating MagickCore/MagickCore.pc
+config.status: creating MagickCore/version.h
+config.status: creating Makefile
+config.status: creating magick.sh
+config.status: creating PerlMagick/check.sh
+config.status: creating PerlMagick/default/Magick.pm
+config.status: creating PerlMagick/Makefile.PL
+config.status: creating PerlMagick/default/Makefile.PL
+config.status: creating PerlMagick/quantum/Makefile.PL
+config.status: creating PerlMagick/quantum/quantum.pm
+config.status: creating PerlMagick/quantum/quantum.xs
+config.status: creating PerlMagick/quantum/typemap
+config.status: creating utilities/animate.1
+config.status: creating utilities/compare.1
+config.status: creating utilities/composite.1
+config.status: creating utilities/conjure.1
+config.status: creating utilities/convert.1
+config.status: creating utilities/display.1
+config.status: creating utilities/identify.1
+config.status: creating utilities/ImageMagick.1
+config.status: creating utilities/import.1
+config.status: creating utilities/magick.1
+config.status: creating utilities/magick-script.1
+config.status: creating utilities/mogrify.1
+config.status: creating utilities/montage.1
+config.status: creating utilities/stream.1
+config.status: creating MagickWand/MagickWand-config
+config.status: creating MagickWand/MagickWand.pc
+config.status: creating config/config.h
+config.status: executing MagickCore/magick-baseconfig.h commands
+config.status: creating MagickCore/magick-baseconfig.h - prefix MAGICKCORE for config/config.h defines
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing default commands
+config.status: executing magick.sh.in commands
+config.status: executing MagickCore-config.in commands
+config.status: executing MagickWand-config.in commands
+config.status: executing Magick++-config.in commands
+config.status: executing PerlMagick/check.sh.in commands
+configure:
+==============================================================================
+ImageMagick 7.1.2-21 is configured as follows. Verify that this configuration
+matches your expectations.
+
+Host system type: aarch64-unknown-linux-gnu
+Build system type: x86_64-pc-linux-gnu
+
+                    Option				Value
+------------------------------------------------------------------------------
+Shared libraries    --enable-shared=no			no
+Static libraries    --enable-static=yes			yes
+Build utilities     --with-utilities=no		no
+Module support      --with-modules=no			no
+GNU ld              --with-gnu-ld=yes			yes
+OpenMP              --enable-openmp=no			no
+Security policy     --with-security-policy=open	        open
+Quantum depth       --with-quantum-depth=16		16
+Channel mask depth  --enable-64bit-channel-masks=no	32
+High Dynamic Range Imagery
+                    --enable-hdri=no			no
+
+Install documentation:					no
+
+Memory allocation library:
+  JEMalloc          --with-jemalloc=no			no
+  MTMalloc          --with-mtmalloc=no			no
+  TCMalloc          --with-tcmalloc=no			no
+  UMem              --with-umem=no			no
+
+Delegate library configuration:
+  BZLIB             --with-bzlib=no			no
+  Autotrace         --with-autotrace=no			no
+  DJVU              --with-djvu=no			no
+  DPS               --with-dps=no			no
+  FFTW              --with-fftw=no			no
+  FLIF              --with-flif=no			no
+  FlashPIX          --with-fpx=no			no
+  FontConfig        --with-fontconfig=no		no
+  FreeType          --with-freetype=no			no
+  Ghostscript lib   --with-gslib=no			no
+  Graphviz          --with-gvc=no			
+  HEIC              --with-heic=no			no
+  JBIG              --with-jbig=yes			no
+  JPEG v1           --with-jpeg=yes			yes
+  JPEG XL           --with-jxl=no			no
+  DMR               --with-dmr=yes			no
+  LCMS              --with-lcms=yes			yes
+  LQR               --with-lqr=no			no
+  LTDL              --with-ltdl=no			no
+  LZMA              --with-lzma=no			no
+  Magick++          --with-magick-plus-plus=no		no
+  OpenEXR           --with-openexr=no			no
+  OpenJP2           --with-openjp2=no			no
+  PANGO             --with-pango=no			no
+  PERL              --with-perl=no			no
+  PNG               --with-png=yes			yes
+  RAQM              --with-raqm=yes			no
+  RAW               --with-raw=no			no
+  RSVG              --with-rsvg=no			no
+  TIFF              --with-tiff=no			no
+  UHDR              --with-uhdr=no			no
+  WEBP              --with-webp=no			no
+  WMF               --with-wmf=no			no
+  X11               --with-x=no				no
+  XML               --with-xml=no			no
+  ZIP               --with-zip=yes			no
+  ZLIB              --with-zlib=yes			yes
+  ZSTD              --with-zstd=no			no
+
+Delegate program configuration:
+  GhostPCL          None				pcl6 (unknown)
+  GhostXPS          None				gxps (unknown)
+  Ghostscript       None				gs (unknown)
+
+Font configuration:
+  Apple fonts       --with-apple-font-dir=default	
+  Dejavu fonts      --with-dejavu-font-dir=default	none
+  Ghostscript fonts --with-gs-font-dir=default		none
+  URW OTF fonts     --with-urw-base35-font-dir=default	none
+  URW Type1 fonts   --with-urw-base35-type1-font-dir=default	none
+  Windows fonts     --with-windows-font-dir=default	none
+
+X11 configuration:
+  X_CFLAGS          = 
+  X_PRE_LIBS        = 
+  X_LIBS            = 
+  X_EXTRA_LIBS      = 
+
+Options used to compile and link:
+  PREFIX            = /workspace/work/out/aarch64
+  EXEC-PREFIX       = /workspace/work/out/aarch64
+  VERSION           = 7.1.2-21
+  CC                = /workspace/work/tc/aarch64/bin/cc
+  CFLAGS            = -DWITH_GZFILEOP -I/workspace/work/out/aarch64/include/libpng16 -I/workspace/work/out/aarch64/include -pthread -I/workspace/work/out/aarch64/include -DWITH_GZFILEOP -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -pthread -DMAGICKCORE_HDRI_ENABLE=0 -DMAGICKCORE_QUANTUM_DEPTH=16 -I/workspace/work/out/aarch64/include -DMAGICKCORE_CHANNEL_MASK_DEPTH=32
+  CPPFLAGS          = -I/workspace/work/out/aarch64/include -DMAGICK_LIBRAW_VERSION_TAIL=202502 -DMAGICKCORE_HDRI_ENABLE=0 -DMAGICKCORE_QUANTUM_DEPTH=16 -DMAGICKCORE_CHANNEL_MASK_DEPTH=32
+  PCFLAGS           = 
+  DEFS              = -DHAVE_CONFIG_H
+  LDFLAGS           = -L/workspace/work/out/aarch64/lib
+  LIBS              = -L/workspace/work/out/aarch64/lib -llcms2 -lm -pthread -L/workspace/work/out/aarch64/lib -ljpeg -ljpegli_cms -lhwy -llcms2 -lc++ -L/workspace/work/out/aarch64/lib -lpng16 -L/workspace/work/out/aarch64/lib -lz -lm -lpthread 
+  CXX               = /workspace/work/tc/aarch64/bin/c++
+  CXXFLAGS          = -O2 -pthread
+  FEATURES          = Channel-masks(32-bit) Cipher DPC
+  DELEGATES         = jng jpeg lcms png zlib
+==============================================================================
+
+make  all-am
+make[1]: Entering directory '/workspace/work/src/aarch64/magick'
+cp -f MagickCore/ImageMagick.pc MagickCore/ImageMagick-7.Q16.pc
+cp -f MagickCore/MagickCore.pc MagickCore/MagickCore-7.Q16.pc
+cp -f MagickWand/MagickWand.pc MagickWand/MagickWand-7.Q16.pc
+  CC       MagickCore/libMagickCore_7_Q16_la-accelerate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-animate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-annotate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-artifact.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-attribute.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-blob.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-cache.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-cache-view.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-channel.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-cipher.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-client.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-coder.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-color.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-colormap.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-colorspace.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-compare.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-composite.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-compress.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-configure.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-constitute.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-decorate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-delegate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-deprecate.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-display.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-distort.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-distribute-cache.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-draw.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-effect.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-enhance.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-exception.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-feature.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-fourier.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-fx.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-gem.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-geometry.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-histogram.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-identify.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-image.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-image-view.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-layer.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-linked-list.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-list.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-locale.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-log.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-magic.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-magick.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-matrix.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-memory.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-mime.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-module.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-monitor.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-montage.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-morphology.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-opencl.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-option.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-paint.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-pixel.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-policy.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-prepress.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-property.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-profile.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-quantize.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-quantum.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-quantum-export.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-quantum-import.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-random.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-registry.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-resample.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-resize.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-resource.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-segment.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-semaphore.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-shear.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-signature.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-splay-tree.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-static.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-statistic.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-stream.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-string.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-thread.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-timer.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-token.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-transform.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-threshold.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-type.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-utility.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-version.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-visual-effects.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-vision.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-widget.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-xml-tree.lo
+  CC       MagickCore/libMagickCore_7_Q16_la-xwindow.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-aai.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-art.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ashlar.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-avs.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-bayer.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-bgr.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-bmp.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-braille.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cals.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-caption.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cin.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cip.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-clip.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cmyk.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cube.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-cut.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dcm.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dds.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-debug.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dib.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dng.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dot.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-dpx.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-farbfeld.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-fax.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-fits.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-fl32.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ftxt.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-gif.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-gradient.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-gray.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-hald.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-hdr.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-histogram.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-hrz.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-html.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-icon.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-info.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-inline.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ipl.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-jnx.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-json.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-kernel.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-label.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mac.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-magick.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-map.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mask.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mat.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-matte.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-meta.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-miff.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mono.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mpc.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mpr.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-msl.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mtv.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-mvg.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-null.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ora.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-otb.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-palm.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pango.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pattern.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pcd.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pcl.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pcx.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pdb.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pdf.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pes.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pgx.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pict.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pix.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-plasma.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pnm.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ps2.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ps3.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ps.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-psd.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-pwp.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-qoi.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-raw.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-rgb.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-rgf.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-rla.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-rle.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-scr.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-screenshot.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sct.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sf3.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sfw.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sgi.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sixel.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-stegano.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-strimg.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-sun.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-svg.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-tga.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-thumbnail.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-tile.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-tim2.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-tim.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ttf.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-txt.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-uil.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-url.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-uyvy.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-vicar.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-vid.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-video.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-viff.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-vips.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-wbmp.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-wpg.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-xbm.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-xc.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-xcf.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-xpm.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-xps.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-yaml.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-ycbcr.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-yuv.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-jpeg.lo
+  CC       coders/MagickCore_libMagickCore_7_Q16_la-png.lo
+  CC       filters/MagickCore_libMagickCore_7_Q16_la-analyze.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-animate.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-compare.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-composite.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-conjure.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-deprecate.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-display.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-drawing-wand.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-identify.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-import.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-magick-cli.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-magick-image.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-magick-property.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-magick-wand.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-mogrify.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-montage.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-operation.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-pixel-iterator.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-pixel-wand.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-script-token.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-stream.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-wand.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-wandcli.lo
+  CC       MagickWand/libMagickWand_7_Q16_la-wand-view.lo
+  CCLD     MagickCore/libMagickCore-7.Q16.la
+  CCLD     MagickWand/libMagickWand-7.Q16.la
+make[1]: Leaving directory '/workspace/work/src/aarch64/magick'
+make  install-am
+make[1]: Entering directory '/workspace/work/src/aarch64/magick'
+make[2]: Entering directory '/workspace/work/src/aarch64/magick'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib'
+ /bin/bash ./libtool   --mode=install /usr/bin/install -c   MagickCore/libMagickCore-7.Q16.la MagickWand/libMagickWand-7.Q16.la '/workspace/work/out/aarch64/lib'
+libtool: install: /usr/bin/install -c MagickCore/.libs/libMagickCore-7.Q16.lai /workspace/work/out/aarch64/lib/libMagickCore-7.Q16.la
+libtool: install: /usr/bin/install -c MagickWand/.libs/libMagickWand-7.Q16.lai /workspace/work/out/aarch64/lib/libMagickWand-7.Q16.la
+libtool: install: /usr/bin/install -c MagickCore/.libs/libMagickCore-7.Q16.a /workspace/work/out/aarch64/lib/libMagickCore-7.Q16.a
+libtool: install: chmod 644 /workspace/work/out/aarch64/lib/libMagickCore-7.Q16.a
+libtool: install: /workspace/work/tc/aarch64/bin/ranlib /workspace/work/out/aarch64/lib/libMagickCore-7.Q16.a
+libtool: install: /usr/bin/install -c MagickWand/.libs/libMagickWand-7.Q16.a /workspace/work/out/aarch64/lib/libMagickWand-7.Q16.a
+libtool: install: chmod 644 /workspace/work/out/aarch64/lib/libMagickWand-7.Q16.a
+libtool: install: /workspace/work/tc/aarch64/bin/ranlib /workspace/work/out/aarch64/lib/libMagickWand-7.Q16.a
+libtool: finish: PATH="/workspace/home/.local/share/mise/installs/zig/0.17.1/bin:/workspace/home/.local/share/mise/installs/cmake/4.2.1/cmake-4.2.1-linux-x86_64/bin:/workspace/home/.local/share/mise/installs/ninja/1.13.2:/workspace/home/.local/share/mise/installs/python/3.13/bin:/workspace/home/.local/share/mise/installs/uv/0.9.17/.mise-bins:/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/bin:/workspace/home/.cargo/bin:/workspace/home/.local/share/mise/installs/conda-nasm/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-m4/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-autoconf/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-automake/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-libtool/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-qemu-execve-aarch64/11.0.3/.mise-bins:/workspace/home/.local/share/mise/installs/conda-sysroot-linux-aarch64/2.28/.mise-bins:/workspace/home/.local/share/mise/installs/conda-sysroot-linux-64/2.28/.mise-bins:/workspace/home/.local/share/mise/installs/aqua-google-go-containerregistry/0.22.1:/workspace/home/.local/share/mise/installs/github-proot-me-proot/5.5.0:/workspace/home/.local/share/mise/installs/github-lu-zero-cargo-c/0.10.28:/workspace/home/.local/share/mise/shims:/workspace/home/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /workspace/work/out/aarch64/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /workspace/work/out/aarch64/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/bin'
+ /usr/bin/install -c MagickCore/MagickCore-config MagickWand/MagickWand-config '/workspace/work/out/aarch64/bin'
+/bin/bash ./config/mkinstalldirs /workspace/work/out/aarch64/bin
+cd /workspace/work/out/aarch64/bin ; \
+magick=`echo "magick" | sed 's,^.*/,,;s/$//;s,x,x,;s/$//'`; \
+for name in  ; \
+do \
+  target=`echo "$name" | sed 's,^.*/,,;s/$//;s,x,x,;s/$//'`; \
+  rm -f $target ; \
+  ln -s $magick $target ; \
+done
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/install -c -m 644 MagickCore/MagickCore.h MagickCore/animate.h MagickCore/annotate.h MagickCore/artifact.h MagickCore/attribute.h MagickCore/blob.h MagickCore/cache.h MagickCore/cache-view.h MagickCore/channel.h MagickCore/cipher.h MagickCore/client.h MagickCore/coder.h MagickCore/color.h MagickCore/colormap.h MagickCore/colorspace.h MagickCore/compare.h MagickCore/composite.h MagickCore/compress.h MagickCore/configure.h MagickCore/constitute.h MagickCore/decorate.h MagickCore/delegate.h MagickCore/deprecate.h MagickCore/display.h MagickCore/distort.h MagickCore/distribute-cache.h MagickCore/draw.h MagickCore/effect.h MagickCore/enhance.h MagickCore/exception.h MagickCore/feature.h MagickCore/fourier.h MagickCore/fx.h MagickCore/gem.h MagickCore/geometry.h MagickCore/histogram.h MagickCore/identify.h MagickCore/image.h MagickCore/image-view.h MagickCore/layer.h '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/install -c -m 644 MagickCore/linked-list.h MagickCore/list.h MagickCore/locale_.h MagickCore/log.h MagickCore/magic.h MagickCore/magick.h MagickCore/magick-config.h MagickCore/magick-type.h MagickCore/matrix.h MagickCore/memory_.h MagickCore/method-attribute.h MagickCore/methods.h MagickCore/mime.h MagickCore/module.h MagickCore/monitor.h MagickCore/montage.h MagickCore/morphology.h MagickCore/nt-base.h MagickCore/opencl.h MagickCore/option.h MagickCore/paint.h MagickCore/pixel.h MagickCore/pixel-accessor.h MagickCore/policy.h MagickCore/prepress.h MagickCore/profile.h MagickCore/property.h MagickCore/quantize.h MagickCore/quantum.h MagickCore/random_.h MagickCore/registry.h MagickCore/resample.h MagickCore/resize.h MagickCore/resource_.h MagickCore/segment.h MagickCore/semaphore.h MagickCore/shear.h MagickCore/signature.h MagickCore/splay-tree.h MagickCore/static.h '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/install -c -m 644 MagickCore/statistic.h MagickCore/stream.h MagickCore/string_.h MagickCore/studio.h MagickCore/timer.h MagickCore/token.h MagickCore/transform.h MagickCore/threshold.h MagickCore/type.h MagickCore/utility.h MagickCore/version.h MagickCore/vision.h MagickCore/visual-effects.h MagickCore/widget.h MagickCore/xml-tree.h MagickCore/xwindow.h '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/install -c -m 644 MagickCore/magick-baseconfig.h '/workspace/work/out/aarch64/include/ImageMagick-7/MagickCore'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/include/ImageMagick-7/MagickWand'
+ /usr/bin/install -c -m 644 MagickWand/MagickWand.h MagickWand/animate.h MagickWand/compare.h MagickWand/composite.h MagickWand/conjure.h MagickWand/deprecate.h MagickWand/display.h MagickWand/drawing-wand.h MagickWand/identify.h MagickWand/import.h MagickWand/magick-cli.h MagickWand/magick-image.h MagickWand/magick-property.h MagickWand/method-attribute.h MagickWand/mogrify.h MagickWand/montage.h MagickWand/operation.h MagickWand/pixel-iterator.h MagickWand/pixel-wand.h MagickWand/stream.h MagickWand/wandcli.h MagickWand/wand-view.h '/workspace/work/out/aarch64/include/ImageMagick-7/MagickWand'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/etc/ImageMagick-7/'
+ /usr/bin/install -c -m 644 config/colors.xml config/delegates.xml config/log.xml config/mime.xml config/policy.xml config/quantization-table.xml config/thresholds.xml config/type.xml config/type-apple.xml config/type-dejavu.xml config/type-ghostscript.xml config/type-urw-base35.xml config/type-urw-base35-type1.xml config/type-windows.xml '/workspace/work/out/aarch64/etc/ImageMagick-7/'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/share/ImageMagick-7'
+ /usr/bin/install -c -m 644 config/english.xml config/francais.xml config/locale.xml '/workspace/work/out/aarch64/share/ImageMagick-7'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib/ImageMagick-7.1.2/config-Q16'
+ /usr/bin/install -c -m 644 config/configure.xml '/workspace/work/out/aarch64/lib/ImageMagick-7.1.2/config-Q16'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib/pkgconfig'
+ /usr/bin/install -c -m 644 MagickCore/ImageMagick.pc MagickCore/ImageMagick-7.Q16.pc MagickCore/MagickCore.pc MagickCore/MagickCore-7.Q16.pc MagickWand/MagickWand.pc MagickWand/MagickWand-7.Q16.pc '/workspace/work/out/aarch64/lib/pkgconfig'
+make[2]: Leaving directory '/workspace/work/src/aarch64/magick'
+make[1]: Leaving directory '/workspace/work/src/aarch64/magick'

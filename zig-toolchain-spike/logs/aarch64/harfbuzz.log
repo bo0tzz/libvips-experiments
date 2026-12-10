@@ -1,0 +1,259 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/aarch64/harfbuzz
+Build dir: /workspace/work/src/aarch64/harfbuzz/_build
+Build type: cross build
+Project name: harfbuzz
+Project version: 12.2.0
+C compiler for the host machine: /workspace/work/tc/aarch64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/aarch64/bin/cc ld.zigcc 0.17.1
+C++ compiler for the host machine: /workspace/work/tc/aarch64/bin/c++ (clang 22.1.8 "clang version 22.1.8")
+C++ linker for the host machine: /workspace/work/tc/aarch64/bin/c++ ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+C++ compiler for the build machine: c++ (gcc 14.2.0 "c++ (Debian 14.2.0-19) 14.2.0")
+C++ linker for the build machine: c++ ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Compiler for C++ supports link arguments -Bsymbolic-functions: YES 
+Compiler for C++ supports arguments -fno-exceptions: YES 
+Compiler for C++ supports arguments -fno-rtti: YES 
+Compiler for C++ supports arguments -fno-threadsafe-statics: YES 
+Compiler for C++ supports arguments -fvisibility-inlines-hidden: YES 
+Library m found: YES
+Found pkg-config: YES (/workspace/work/tc/aarch64/bin/pkg-config) 0.29.2
+Run-time dependency freetype2 found: YES 26.4.20
+Run-time dependency glib-2.0 found: YES 2.86.3
+Dependency gobject-2.0 skipped: feature gobject disabled
+Dependency graphite2 skipped: feature graphite2 disabled
+Dependency graphite2 skipped: feature graphite disabled
+Library iwasm skipped: feature wasm disabled
+Dependency icu-uc skipped: feature icu disabled
+Dependency chafa skipped: feature chafa disabled
+Run-time dependency threads found: YES
+Has header "unistd.h" : YES 
+Has header "sys/mman.h" : YES 
+Has header "stdbool.h" : YES 
+Has header "xlocale.h" : NO 
+Checking for function "atexit" : YES 
+Checking for function "mprotect" : YES 
+Checking for function "sysconf" : YES 
+Checking for function "getpagesize" : YES 
+Checking for function "mmap" : YES 
+Checking for function "isatty" : YES 
+Checking for function "uselocale" : YES 
+Checking for function "newlocale" : YES 
+Checking for function "sincos" : YES 
+Checking for function "sincosf" : YES 
+Checking for function "FT_Get_Var_Blend_Coordinates" with dependency freetype2: YES 
+Checking for function "FT_Set_Var_Blend_Coordinates" with dependency freetype2: YES 
+Checking for function "FT_Done_MM_Var" with dependency freetype2: YES 
+Checking for function "FT_Get_Transform" with dependency freetype2: YES 
+Program gen-hb-version.py found: YES (/workspace/work/src/aarch64/harfbuzz/src/gen-hb-version.py)
+Configuring hb-version.h with command
+Program ragel found: NO
+src/meson.build:452: WARNING: You have to install ragel if you are going to develop HarfBuzz itself
+Program gen-harfbuzzcc.py found: YES (/workspace/work/src/aarch64/harfbuzz/src/gen-harfbuzzcc.py)
+Configuring hb-features.h using configuration
+Configuring hb-supported-features.h using configuration
+Program gen-def.py found: YES (/workspace/work/src/aarch64/harfbuzz/src/gen-def.py)
+Program gen-harfbuzzcc.py found: YES (/workspace/work/src/aarch64/harfbuzz/src/gen-harfbuzzcc.py)
+Found pkg-config: YES (/workspace/work/tc/aarch64/bin/pkg-config) 0.29.2
+Configuring harfbuzz-config.cmake using configuration
+Configuring config.h using configuration
+Build targets in project: 8
+
+harfbuzz 12.2.0
+
+  Directories
+    prefix                    : /workspace/work/out/aarch64
+    bindir                    : bin
+    libdir                    : lib
+    includedir                : include
+    datadir                   : share
+    cmakepackagedir           : lib/cmake
+
+  Unicode callbacks (you want at least one)
+    Builtin                   : YES
+    Glib                      : YES
+    ICU                       : NO
+
+  Font callbacks (the more the merrier)
+    Builtin                   : YES
+    FreeType                  : YES
+    Fontations                : NO
+
+  Dependencies used for command-line utilities
+    Cairo                     : NO
+    Chafa                     : NO
+
+  Additional shapers
+    Graphite2                 : NO
+    WebAssembly (experimental): NO
+
+  Platform / other shapers (not normally needed)
+    CoreText                  : NO
+    DirectWrite               : NO
+    GDI/Uniscribe             : NO
+    HarfRust                  : NO
+    kbts                      : NO
+
+  Other features
+    Utilities                 : NO
+    Documentation             : NO
+    GObject bindings          : NO
+    Cairo integration         : NO
+    Introspection             : NO
+    Experimental APIs         : NO
+
+  Testing
+    Tests                     : NO
+    Benchmark                 : NO
+
+  User defined options
+    Cross files               : /workspace/work/tc/aarch64/meson-cross.ini
+    b_staticpic               : true
+    benchmark                 : disabled
+    buildtype                 : release
+    cairo                     : disabled
+    chafa                     : disabled
+    default_library           : static
+    docs                      : disabled
+    gobject                   : disabled
+    icu                       : disabled
+    introspection             : disabled
+    libdir                    : lib
+    prefix                    : /workspace/work/out/aarch64
+    tests                     : disabled
+    utilities                 : disabled
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/aarch64/harfbuzz/_build'
+[1/82] Compiling C++ object src/libharfbuzz.a.p/hb-buffer-verify.cc.o
+[2/82] Compiling C++ object src/libharfbuzz.a.p/hb-number.cc.o
+[3/82] Compiling C++ object src/libharfbuzz.a.p/hb-draw.cc.o
+[4/82] Compiling C++ object src/libharfbuzz.a.p/hb-paint-bounded.cc.o
+[5/82] Compiling C++ object src/libharfbuzz.a.p/hb-blob.cc.o
+[6/82] Compiling C++ object src/libharfbuzz.a.p/hb-paint-extents.cc.o
+[7/82] Compiling C++ object src/libharfbuzz.a.p/hb-buffer-serialize.cc.o
+[8/82] Compiling C++ object src/libharfbuzz.a.p/hb-common.cc.o
+[9/82] Compiling C++ object src/libharfbuzz.a.p/hb-paint.cc.o
+[10/82] Compiling C++ object src/libharfbuzz.a.p/hb-fallback-shape.cc.o
+[11/82] Compiling C++ object src/libharfbuzz.a.p/hb-map.cc.o
+[12/82] Compiling C++ object src/libharfbuzz.a.p/hb-outline.cc.o
+[13/82] Compiling C++ object src/libharfbuzz.a.p/hb-face-builder.cc.o
+[14/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-default.cc.o
+[15/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-meta.cc.o
+[16/82] Compiling C++ object src/libharfbuzz.a.p/hb-buffer.cc.o
+[17/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-map.cc.o
+[18/82] Compiling C++ object src/libharfbuzz.a.p/hb-aat-map.cc.o
+[19/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-hangul.cc.o
+[20/82] Compiling C++ object src/libharfbuzz.a.p/hb-font.cc.o
+[21/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-cff1-table.cc.o
+[22/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-cff2-table.cc.o
+[23/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-name.cc.o
+[24/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-math.cc.o
+[25/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-indic-table.cc.o
+[26/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-hebrew.cc.o
+[27/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-metrics.cc.o
+[28/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-color.cc.o
+[29/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-myanmar.cc.o
+[30/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-khmer.cc.o
+[31/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-syllabic.cc.o
+[32/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-thai.cc.o
+[33/82] Compiling C++ object src/libharfbuzz.a.p/hb-face.cc.o
+[34/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-indic.cc.o
+[35/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-vowel-constraints.cc.o
+[36/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-tag.cc.o
+[37/82] Compiling C++ object src/libharfbuzz.a.p/hb-shape.cc.o
+[38/82] Compiling C++ object src/libharfbuzz.a.p/hb-shape-plan.cc.o
+[39/82] Compiling C++ object src/libharfbuzz.a.p/hb-shaper.cc.o
+[40/82] Compiling C++ object src/libharfbuzz.a.p/hb-set.cc.o
+[41/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shape-normalize.cc.o
+[42/82] Compiling C++ object src/libharfbuzz.a.p/hb-ucd.cc.o
+[43/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-number.cc.o
+[44/82] Compiling C++ object src/libharfbuzz.a.p/hb-glib.cc.o
+[45/82] Compiling C++ object src/libharfbuzz.a.p/hb-unicode.cc.o
+[46/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-use.cc.o
+[47/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-var.cc.o
+[48/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-face.cc.o
+[49/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-instancer-solver.cc.o
+[50/82] Compiling C++ object src/libharfbuzz.a.p/hb-style.cc.o
+[51/82] Compiling C++ object src/libharfbuzz.a.p/OT_Var_VARC_VARC.cc.o
+[52/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-input.cc.o
+[53/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shape.cc.o
+[54/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shape-fallback.cc.o
+[55/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-instancer-iup.cc.o
+[56/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-ot-cff2-table.cc.o
+[57/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-cff-common.cc.o
+[58/82] Compiling C++ object src/libharfbuzz.a.p/hb-ft.cc.o
+[59/82] Compiling C++ object src/libharfbuzz.a.p/hb-static.cc.o
+[60/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-ot-cff1-table.cc.o
+[61/82] Generating src/harfbuzz-subset.cc with a custom command
+[62/82] Generating src/harfbuzz.cc with a custom command
+[63/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-shaper-arabic.cc.o
+[64/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-static.cc.o
+[65/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-font.cc.o
+[66/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-cff2.cc.o
+[67/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-cff1.cc.o
+[68/82] Compiling C++ object src/libharfbuzz.a.p/hb-aat-layout.cc.o
+[69/82] Compiling C++ object src/libharfbuzz-subset.a.p/graph_gsubgpos-context.cc.o
+[70/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-plan-var.cc.o
+[71/82] Compiling C++ object src/libharfbuzz.a.p/hb-ot-layout.cc.o
+[72/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-plan.cc.o
+[73/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-serialize.cc.o
+[74/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-plan-layout.cc.o
+[75/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-table-cff.cc.o
+[76/82] Linking static target src/libharfbuzz.a
+[77/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset.cc.o
+[78/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-table-other.cc.o
+[79/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-table-var.cc.o
+[80/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-table-color.cc.o
+[81/82] Compiling C++ object src/libharfbuzz-subset.a.p/hb-subset-table-layout.cc.o
+[82/82] Linking static target src/libharfbuzz-subset.a
+Installing src/libharfbuzz.a to /workspace/work/out/aarch64/lib
+Installing src/libharfbuzz-subset.a to /workspace/work/out/aarch64/lib
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-aat-layout.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-aat.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-blob.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-buffer.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-common.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-cplusplus.hh to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-deprecated.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-draw.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-paint.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-face.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-font.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-map.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-color.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-deprecated.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-font.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-layout.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-math.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-meta.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-metrics.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-name.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-shape.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot-var.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ot.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-script-list.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-set.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-shape-plan.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-shape.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-style.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-unicode.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/_build/src/hb-version.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-ft.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-glib.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-subset.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/src/hb-subset-serialize.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/_build/src/hb-version.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/_build/src/hb-features.h to /workspace/work/out/aarch64/include/harfbuzz
+Installing /workspace/work/src/aarch64/harfbuzz/_build/meson-private/harfbuzz.pc to /workspace/work/out/aarch64/lib/pkgconfig
+Installing /workspace/work/src/aarch64/harfbuzz/_build/meson-private/harfbuzz-subset.pc to /workspace/work/out/aarch64/lib/pkgconfig
+Installing /workspace/work/src/aarch64/harfbuzz/_build/src/harfbuzz-config.cmake to /workspace/work/out/aarch64/lib/cmake/harfbuzz

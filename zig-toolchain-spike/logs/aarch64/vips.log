@@ -1,0 +1,685 @@
+patching file libvips/colour/UHDR2scRGB.c
+patching file libvips/colour/icc_transform.c
+patching file libvips/colour/pcolour.h
+patching file libvips/foreign/jpegsave.c
+patching file libvips/foreign/uhdrsave.c
+patching file libvips/foreign/uhdrload.c
+patching file libvips/foreign/dcrawload.c
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/aarch64/vips
+Build dir: /workspace/work/src/aarch64/vips/_build
+Build type: cross build
+Project name: vips
+Project version: 8.19.0
+C compiler for the host machine: /workspace/work/tc/aarch64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/aarch64/bin/cc ld.zigcc 0.17.1
+C++ compiler for the host machine: /workspace/work/tc/aarch64/bin/c++ (clang 22.1.8 "clang version 22.1.8")
+C++ linker for the host machine: /workspace/work/tc/aarch64/bin/c++ ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+C++ compiler for the build machine: c++ (gcc 14.2.0 "c++ (Debian 14.2.0-19) 14.2.0")
+C++ linker for the build machine: c++ ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Compiler for C supports arguments -Werror=pointer-arith: YES 
+Found pkg-config: YES (/workspace/work/tc/aarch64/bin/pkg-config) 0.29.2
+Run-time dependency glib-2.0 found: YES 2.86.3
+Run-time dependency gio-2.0 found: YES 2.86.3
+Run-time dependency gobject-2.0 found: YES 2.86.3
+Dependency gmodule-no-export-2.0 skipped: feature modules disabled
+Run-time dependency expat found: YES 2.7.3
+Run-time dependency threads found: YES
+Library m found: YES
+Compiler for C supports link arguments -Wl,-z,nodelete: YES 
+Compiler for C supports function attribute visibility:hidden: YES 
+Checking if "Has vector arithmetic" with dependency -lm compiles: YES 
+Checking if "Has signed constants in vector templates" with dependency -lm compiles: YES 
+Checking if "Has target_clones attribute" runs: YES
+Checking for function "_aligned_malloc" : NO 
+Checking for function "posix_memalign" : YES 
+Checking for function "memalign" : YES 
+Checking for function "pthread_setattr_default_np" with dependency threads: YES 
+Run-time dependency zlib found: YES 1.3.1.zlib-ng
+Dependency libarchive skipped: feature archive disabled
+Dependency fftw3 skipped: feature fftw disabled
+Run-time dependency magickcore found: YES 7.1.2
+Checking for function "ImportImagePixels" with dependency MagickCore: YES 
+Checking for function "ImagesToBlob" with dependency MagickCore: YES 
+Dependency cfitsio skipped: feature cfitsio disabled
+Dependency imagequant skipped: feature imagequant disabled
+Dependency quantizr skipped: feature quantizr disabled
+Dependency libexif skipped: feature exif disabled
+Run-time dependency libjpeg found: YES 3.1.3
+Checking for function "jpeg_c_bool_param_supported" with dependency libjpeg: NO 
+Dependency libuhdr skipped: feature uhdr disabled
+Run-time dependency libpng found: YES 1.6.53
+Checking for function "png_set_chunk_malloc_max" with dependency libpng: YES 
+Dependency libwebp skipped: feature webp disabled
+Dependency pangocairo skipped: feature pangocairo disabled
+Dependency pangoft2 skipped: feature fontconfig disabled
+Dependency fontconfig skipped: feature fontconfig disabled
+Dependency libtiff-4 skipped: feature tiff disabled
+Run-time dependency librsvg-2.0 found: YES 2.60.3
+Run-time dependency cairo found: YES 1.18.4
+Checking for type "CAIRO_FORMAT_RGBA128F" with dependency cairo: YES 
+Dependency openslide skipped: feature openslide disabled
+Dependency matio skipped: feature matio disabled
+Run-time dependency lcms2 found: YES 2.17
+Dependency OpenEXR skipped: feature openexr disabled
+Dependency libraw_r skipped: feature raw disabled
+Dependency libopenjp2 skipped: feature openjpeg disabled
+Run-time dependency libhwy found: YES 1.4.0
+Dependency pdfium skipped: feature pdfium disabled
+Dependency libheif skipped: feature heif disabled
+Run-time dependency libjxl found: YES 0.13.0
+Run-time dependency libjxl_threads found: YES 0.13.0
+Dependency poppler-glib skipped: feature poppler disabled
+Run-time dependency niftiio found: NO (tried pkgconfig)
+Found CMake: NO
+Run-time dependency nifti found: NO (tried cmake)
+Has header "sys/file.h" : YES 
+Has header "sys/param.h" : YES 
+Has header "sys/mman.h" : YES 
+Has header "unistd.h" : YES 
+Has header "io.h" : NO 
+Has header "direct.h" : NO 
+Checking for function "ngettext" : YES 
+Checking for function "bind_textdomain_codeset" : YES 
+Configuring config.h using configuration
+Program g-ir-scanner skipped: feature introspection disabled
+Found pkg-config: YES (/workspace/home/.local/share/mise/installs/conda-pkg-config/0.29.2/.mise-bins/pkg-config) 0.29.2
+Build-time dependency glib-2.0 found: YES 2.86.3
+Program /workspace/work/out/aarch64/bin/glib-mkenums found: YES (/workspace/work/out/aarch64/bin/glib-mkenums)
+Dependency glib-2.0 found: YES 2.86.3 (cached)
+Program /workspace/work/out/aarch64/bin/glib-mkenums found: YES (/workspace/work/out/aarch64/bin/glib-mkenums)
+Configuring version.h using configuration
+Dependency glib-2.0 found: YES 2.86.3 (cached)
+Program /workspace/work/out/aarch64/bin/glib-genmarshal found: YES (/workspace/work/out/aarch64/bin/glib-genmarshal)
+Found pkg-config: YES (/workspace/work/tc/aarch64/bin/pkg-config) 0.29.2
+Build targets in project: 26
+
+vips 8.19.0
+
+  Dependencies
+    glib-2.0                                      : 2.86.3
+    gio-2.0                                       : 2.86.3
+    gobject-2.0                                   : 2.86.3
+    gmodule-no-export-2.0                         : unknown
+    expat                                         : 2.7.3
+    zlib                                          : 1.3.1.zlib-ng
+    MagickCore                                    : 7.1.2
+    libjpeg                                       : 3.1.3
+    libpng                                        : 1.6.53
+    librsvg-2.0                                   : 2.60.3
+    cairo                                         : 1.18.4
+    lcms2                                         : 2.17
+    libhwy                                        : 1.4.0
+    libjxl                                        : 0.13.0
+    libjxl_threads                                : 0.13.0
+
+  Build options
+    enable debug                                  : NO
+    enable deprecated                             : NO
+    enable modules                                : NO
+    enable docs                                   : NO
+    enable C++ docs                               : NO
+    enable introspection                          : NO
+    enable examples                               : NO
+    enable C++ binding                            : YES
+    enable RAD load/save                          : YES
+    enable Analyze7 load                          : YES
+    enable PPM load/save                          : YES
+    enable QOI load/save                          : YES
+    enable GIF load                               : YES
+
+  Optional external packages
+    FFTs with fftw                                : NO
+    SIMD support with libhwy                      : YES
+    ICC profile support with lcms2                : YES
+    deflate compression with zlib                 : YES
+    text rendering with pangocairo                : NO
+    font file support with fontconfig             : NO
+    EXIF metadata support with libexif            : NO
+
+  External image format libraries
+    JPEG load/save with libjpeg                   : YES
+    UHDR load/save with libuhdr                   : NO
+    JXL load/save with libjxl                     : YES (dynamic module: NO)
+    JPEG2000 load/save with OpenJPEG              : NO
+    PNG load/save with libpng                     : YES
+    image quantisation with imagequant or quantizr: NO
+    TIFF load/save with libtiff                   : NO
+    image pyramid save with libarchive            : NO
+    HEIC/AVIF load/save with libheif              : NO (dynamic module: NO)
+    WebP load/save with libwebp                   : NO
+    PDF load with PDFium or Poppler               : NO (dynamic module: NO)
+    SVG load with librsvg-2.0                     : YES
+    EXR load with OpenEXR                         : NO
+    WSI load with OpenSlide                       : NO (dynamic module: NO)
+    Matlab load with Matio                        : NO
+    NIfTI load/save with libnifti                 : NO
+    FITS load/save with cfitsio                   : NO
+    GIF save with cgif                            : NO
+    RAW load with libraw                          : NO
+    Magick load/save with MagickCore              : YES (dynamic module: NO)
+
+  User defined options
+    Cross files                                   : /workspace/work/tc/aarch64/meson-cross.ini
+    auto_features                                 : disabled
+    b_staticpic                                   : true
+    buildtype                                     : release
+    cpp-docs                                      : false
+    default_library                               : static
+    deprecated                                    : false
+    docs                                          : false
+    examples                                      : false
+    highway                                       : enabled
+    introspection                                 : disabled
+    jpeg                                          : enabled
+    jpeg-xl                                       : enabled
+    lcms                                          : enabled
+    libdir                                        : lib
+    magick                                        : enabled
+    man                                           : false
+    modules                                       : disabled
+    png                                           : enabled
+    po                                            : false
+    prefix                                        : /workspace/work/out/aarch64
+    rsvg                                          : enabled
+    tests                                         : false
+    tools                                         : true
+    vapi                                          : false
+    zlib                                          : enabled
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/aarch64/vips/_build'
+[1/399] Generating glib marshaller header libvips/iofuncs/vipsmarshal_h
+[2/399] Generating glib marshaller source libvips/iofuncs/vipsmarshal_c
+[3/399] Generating GObject enum file libvips/include/vips/enumtypes.h (wrapped by meson to capture output)
+[4/399] Compiling C object libvips/foreign/libnsgif/libnsgif.a.p/lzw.c.o
+[5/399] Generating GObject enum file libvips/include/vips/enumtypes.c (wrapped by meson to capture output)
+[6/399] Compiling C object libvips/foreign/libnsgif/libnsgif.a.p/gif.c.o
+[7/399] Compiling C object libvips/foreign/libforeign.a.p/fits.c.o
+[8/399] Compiling C object libvips/foreign/libforeign.a.p/matlab.c.o
+[9/399] Compiling C object libvips/foreign/libforeign.a.p/jp2kload.c.o
+[10/399] Compiling C object libvips/foreign/libforeign.a.p/fitsload.c.o
+[11/399] Compiling C object libvips/foreign/libforeign.a.p/archive.c.o
+[12/399] Compiling C object libvips/foreign/libforeign.a.p/exif.c.o
+[13/399] Compiling C object libvips/foreign/libforeign.a.p/magicksave.c.o
+[14/399] Compiling C object libvips/foreign/libforeign.a.p/jp2ksave.c.o
+[15/399] Compiling C object libvips/foreign/libforeign.a.p/analyze2vips.c.o
+[16/399] Compiling C object libvips/foreign/libforeign.a.p/dcrawload.c.o
+[17/399] Compiling C object libvips/foreign/libforeign.a.p/cairo.c.o
+[18/399] Compiling C object libvips/foreign/libforeign.a.p/dzsave.c.o
+[19/399] Compiling C object libvips/foreign/libforeign.a.p/analyzeload.c.o
+[20/399] Compiling C object libvips/foreign/libforeign.a.p/matload.c.o
+[21/399] Compiling C object libvips/foreign/libforeign.a.p/csvload.c.o
+[22/399] Compiling C object libvips/foreign/libforeign.a.p/magickload.c.o
+[23/399] Compiling C object libvips/foreign/libforeign.a.p/cgifsave.c.o
+[24/399] Compiling C object libvips/foreign/libforeign.a.p/csvsave.c.o
+[25/399] Compiling C object libvips/foreign/libforeign.a.p/fitssave.c.o
+[26/399] Compiling C object libvips/foreign/libforeign.a.p/jpeg2vips.c.o
+[27/399] Compiling C object libvips/foreign/libforeign.a.p/jpegload.c.o
+[28/399] Compiling C object libvips/foreign/libforeign.a.p/openexr2vips.c.o
+[29/399] Compiling C object libvips/foreign/libforeign.a.p/matrixload.c.o
+[30/399] Compiling C object libvips/foreign/libforeign.a.p/jpegsave.c.o
+[31/399] Compiling C object libvips/foreign/libforeign.a.p/niftiload.c.o
+[32/399] Compiling C object libvips/foreign/libforeign.a.p/pdf.c.o
+[33/399] Compiling C object libvips/foreign/libforeign.a.p/niftisave.c.o
+[34/399] Compiling C object libvips/foreign/libforeign.a.p/foreign.c.o
+[35/399] Compiling C object libvips/foreign/libforeign.a.p/openexrload.c.o
+[36/399] Compiling C object libvips/foreign/libforeign.a.p/pdfiumload.c.o
+[37/399] Compiling C object libvips/foreign/libforeign.a.p/quantise.c.o
+[38/399] Compiling C object libvips/foreign/libforeign.a.p/matrixsave.c.o
+[39/399] Compiling C object libvips/foreign/libforeign.a.p/tiff2vips.c.o
+[40/399] Compiling C object libvips/foreign/libforeign.a.p/nsgifload.c.o
+[41/399] Compiling C object libvips/foreign/libforeign.a.p/pngload.c.o
+[42/399] Compiling C object libvips/foreign/libforeign.a.p/tiff.c.o
+[43/399] Compiling C object libvips/foreign/libforeign.a.p/radsave.c.o
+[44/399] Compiling C object libvips/foreign/libforeign.a.p/spngload.c.o
+[45/399] Compiling C object libvips/foreign/libforeign.a.p/pngsave.c.o
+[46/399] Compiling C object libvips/foreign/libforeign.a.p/rawload.c.o
+[47/399] Compiling C object libvips/foreign/libforeign.a.p/vips2tiff.c.o
+[48/399] Compiling C object libvips/foreign/libforeign.a.p/radload.c.o
+[49/399] Compiling C object libvips/foreign/libforeign.a.p/ppmsave.c.o
+[50/399] Compiling C object libvips/foreign/libforeign.a.p/tiffload.c.o
+[51/399] Compiling C object libvips/foreign/libforeign.a.p/tiffsave.c.o
+[52/399] Compiling C object libvips/foreign/libforeign.a.p/webp2vips.c.o
+[53/399] Compiling C object libvips/foreign/libforeign.a.p/ppmload.c.o
+[54/399] Compiling C object libvips/foreign/libforeign.a.p/spngsave.c.o
+[55/399] Compiling C object libvips/foreign/libforeign.a.p/qoiload.c.o
+[56/399] Compiling C object libvips/foreign/libforeign.a.p/qoisave.c.o
+[57/399] Compiling C object libvips/foreign/libforeign.a.p/rawsave.c.o
+[58/399] Compiling C object libvips/foreign/libforeign.a.p/uhdrsave.c.o
+[59/399] Compiling C object libvips/foreign/libforeign.a.p/magick6load.c.o
+[60/399] Compiling C object libvips/foreign/libforeign.a.p/webpsave.c.o
+[61/399] Compiling C object libvips/foreign/libforeign.a.p/openslideconnection.c.o
+[62/399] Compiling C object libvips/foreign/libforeign.a.p/openslideload.c.o
+[63/399] Compiling C object libvips/foreign/libforeign.a.p/uhdrload.c.o
+[64/399] Compiling C object libvips/foreign/libforeign.a.p/webpload.c.o
+[65/399] Compiling C object libvips/foreign/libforeign.a.p/heifsave.c.o
+[66/399] Compiling C object libvips/foreign/libforeign.a.p/heifload.c.o
+[67/399] Compiling C object libvips/foreign/libforeign.a.p/svgload.c.o
+[68/399] Compiling C object libvips/foreign/libforeign.a.p/vips2jpeg.c.o
+[69/399] Compiling C object libvips/foreign/libforeign.a.p/radiance.c.o
+[70/399] Compiling C object libvips/foreign/libforeign.a.p/vipssave.c.o
+[71/399] Compiling C object libvips/foreign/libforeign.a.p/vipsload.c.o
+[72/399] Compiling C object libvips/foreign/libforeign.a.p/vips2magick.c.o
+[73/399] Compiling C object libvips/foreign/libforeign.a.p/magick.c.o
+[74/399] Compiling C object libvips/foreign/libforeign.a.p/magick7load.c.o
+[75/399] Compiling C object libvips/foreign/libforeign.a.p/jxlload.c.o
+[76/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/abs.c.o
+[77/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/binary.c.o
+[78/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/avg.c.o
+[79/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/getpoint.c.o
+[80/399] Compiling C object libvips/foreign/libforeign.a.p/vipspng.c.o
+[81/399] Compiling C object libvips/foreign/libforeign.a.p/popplerload.c.o
+[82/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/arithmetic.c.o
+[83/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/deviate.c.o
+[84/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/divide.c.o
+[85/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/find_trim.c.o
+[86/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/add.c.o
+[87/399] Compiling C object libvips/foreign/libforeign.a.p/jxlsave.c.o
+[88/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hist_find.c.o
+[89/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hough_circle.c.o
+[90/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hough.c.o
+[91/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/max.c.o
+[92/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/invert.c.o
+[93/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hough_line.c.o
+[94/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/clamp.c.o
+[95/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hist_find_indexed.c.o
+[96/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/maxpair.c.o
+[97/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/min.c.o
+[98/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/measure.c.o
+[99/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/nary.c.o
+[100/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/minpair.c.o
+[101/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/hist_find_ndim.c.o
+[102/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/complex.c.o
+[103/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/math.c.o
+[104/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/subtract.c.o
+[105/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/sign.c.o
+[106/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/sum.c.o
+[107/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/round.c.o
+[108/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/math2.c.o
+[109/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/statistic.c.o
+[110/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/linear.c.o
+[111/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/stats.c.o
+[112/399] Compiling C object libvips/resample/libresample.a.p/affine.c.o
+[113/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/profile.c.o
+[114/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/unary.c.o
+[115/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/unaryconst.c.o
+[116/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/project.c.o
+[117/399] Compiling C object libvips/resample/libresample.a.p/quadratic.c.o
+[118/399] Compiling C object libvips/resample/libresample.a.p/thumbnail.c.o
+[119/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/boolean.c.o
+[120/399] Compiling C object libvips/resample/libresample.a.p/similarity.c.o
+[121/399] Compiling C object libvips/resample/libresample.a.p/shrink.c.o
+[122/399] Compiling C object libvips/resample/libresample.a.p/resample.c.o
+[123/399] Compiling C object libvips/resample/libresample.a.p/resize.c.o
+[124/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/multiply.c.o
+[125/399] Compiling C object libvips/resample/libresample.a.p/reduce.c.o
+[126/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/remainder.c.o
+[127/399] Compiling C object libvips/resample/libresample.a.p/mapim.c.o
+[128/399] Compiling C object libvips/resample/libresample.a.p/shrinkh.c.o
+[129/399] Compiling C object libvips/colour/libcolour.a.p/CMYK2XYZ.c.o
+[130/399] Compiling C object libvips/colour/libcolour.a.p/dE00.c.o
+[131/399] Compiling C object libvips/resample/libresample.a.p/shrinkv.c.o
+[132/399] Compiling C object libvips/colour/libcolour.a.p/dE76.c.o
+[133/399] Compiling C object libvips/colour/libcolour.a.p/CICP2scRGB.c.o
+../libvips/colour/CICP2scRGB.c:596:7: warning: variable 'cicp_transfer' is used uninitialized whenever '&&' condition is false [-Wsometimes-uninitialized]
+  596 |                 if (vips__image_is_cicp(code->in) &&
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:615:30: note: uninitialized use occurs here
+  615 |                         vips_CICP2scRGB_build_lut(cicp_transfer, cicp->lut_size);
+      |                                                   ^~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:596:7: note: remove the '&&' if its condition is always true
+  596 |                 if (vips__image_is_cicp(code->in) &&
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:593:20: note: initialize the variable 'cicp_transfer' to silence this warning
+  593 |                 int cicp_transfer;
+      |                                  ^
+      |                                   = 0
+../libvips/colour/CICP2scRGB.c:596:7: warning: variable 'cicp_primaries' is used uninitialized whenever '&&' condition is false [-Wsometimes-uninitialized]
+  596 |                 if (vips__image_is_cicp(code->in) &&
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:609:31: note: uninitialized use occurs here
+  609 |                         vips_CICP2scRGB_get_matrix(cicp_primaries), 9 * sizeof(float));
+      |                                                    ^~~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:596:7: note: remove the '&&' if its condition is always true
+  596 |                 if (vips__image_is_cicp(code->in) &&
+      |                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../libvips/colour/CICP2scRGB.c:592:21: note: initialize the variable 'cicp_primaries' to silence this warning
+  592 |                 int cicp_primaries;
+      |                                   ^
+      |                                    = 0
+2 warnings generated.
+[134/399] Compiling C object libvips/resample/libresample.a.p/transform.c.o
+[135/399] Compiling C object libvips/colour/libcolour.a.p/colour.c.o
+[136/399] Compiling C object libvips/colour/libcolour.a.p/dECMC.c.o
+[137/399] Compiling C object libvips/resample/libresample.a.p/interpolate.c.o
+[138/399] Compiling C object libvips/colour/libcolour.a.p/float2rad.c.o
+[139/399] Compiling C object libvips/colour/libcolour.a.p/colourspace.c.o
+[140/399] Compiling C object libvips/colour/libcolour.a.p/HSV2sRGB.c.o
+[141/399] Compiling C++ object libvips/resample/libresample.a.p/vsqbs.cpp.o
+[142/399] Compiling C object libvips/colour/libcolour.a.p/LabQ2LabS.c.o
+[143/399] Compiling C++ object libvips/resample/libresample.a.p/nohalo.cpp.o
+[144/399] Compiling C object libvips/colour/libcolour.a.p/Lab2LabQ.c.o
+[145/399] Compiling C object libvips/colour/libcolour.a.p/Lab2LCh.c.o
+[146/399] Compiling C object libvips/colour/libcolour.a.p/LabS2LabQ.c.o
+[147/399] Compiling C object libvips/colour/libcolour.a.p/Lab2XYZ.c.o
+[148/399] Compiling C object libvips/colour/libcolour.a.p/Lab2LabS.c.o
+[149/399] Compiling C object libvips/colour/libcolour.a.p/LabQ2sRGB.c.o
+[150/399] Compiling C object libvips/colour/libcolour.a.p/icc_transform.c.o
+[151/399] Compiling C++ object libvips/resample/libresample.a.p/reduceh.cpp.o
+[152/399] Compiling C object libvips/colour/libcolour.a.p/LCh2UCS.c.o
+[153/399] Compiling C object libvips/colour/libcolour.a.p/LabQ2Lab.c.o
+[154/399] Compiling C++ object libvips/resample/libresample.a.p/bicubic.cpp.o
+[155/399] Compiling C object libvips/colour/libcolour.a.p/LabS2Lab.c.o
+[156/399] Compiling C object libvips/colour/libcolour.a.p/LCh2Lab.c.o
+[157/399] Compiling C++ object libvips/resample/libresample.a.p/lbb.cpp.o
+[158/399] Compiling C object libvips/colour/libcolour.a.p/Oklch2Oklab.c.o
+[159/399] Compiling C object libvips/colour/libcolour.a.p/Oklab2XYZ.c.o
+[160/399] Compiling C object libvips/colour/libcolour.a.p/Oklab2Oklch.c.o
+[161/399] Compiling C object libvips/colour/libcolour.a.p/rad2float.c.o
+[162/399] Compiling C object libvips/colour/libcolour.a.p/scRGB2CICP.c.o
+[163/399] Compiling C object libvips/colour/libcolour.a.p/sRGB2HSV.c.o
+[164/399] Compiling C object libvips/colour/libcolour.a.p/UCS2LCh.c.o
+[165/399] Compiling C object libvips/colour/libcolour.a.p/scRGB2BW.c.o
+[166/399] Compiling C object libvips/colour/libcolour.a.p/XYZ2Lab.c.o
+[167/399] Compiling C object libvips/colour/libcolour.a.p/XYZ2CMYK.c.o
+[168/399] Compiling C object libvips/colour/libcolour.a.p/scRGB2sRGB.c.o
+[169/399] Compiling C object libvips/colour/libcolour.a.p/scRGB2XYZ.c.o
+[170/399] Compiling C object libvips/colour/libcolour.a.p/profiles.c.o
+[171/399] Compiling C object libvips/colour/libcolour.a.p/sRGB2scRGB.c.o
+[172/399] Compiling C object libvips/colour/libcolour.a.p/UHDR2scRGB.c.o
+[173/399] Compiling C object libvips/colour/libcolour.a.p/profile_load.c.o
+[174/399] Compiling C object libvips/conversion/libconversion.a.p/switch.c.o
+[175/399] Compiling C object libvips/colour/libcolour.a.p/XYZ2Yxy.c.o
+[176/399] Compiling C object libvips/colour/libcolour.a.p/Yxy2XYZ.c.o
+[177/399] Compiling C object libvips/conversion/libconversion.a.p/transpose3d.c.o
+[178/399] Compiling C object libvips/colour/libcolour.a.p/XYZ2scRGB.c.o
+[179/399] Compiling C object libvips/colour/libcolour.a.p/XYZ2Oklab.c.o
+[180/399] Compiling C object libvips/arithmetic/libarithmetic.a.p/relational.c.o
+[181/399] Compiling C object libvips/conversion/libconversion.a.p/sequential.c.o
+[182/399] Compiling C object libvips/conversion/libconversion.a.p/conversion.c.o
+[183/399] Compiling C object libvips/conversion/libconversion.a.p/cache.c.o
+[184/399] Compiling C object libvips/conversion/libconversion.a.p/tilecache.c.o
+[185/399] Compiling C object libvips/conversion/libconversion.a.p/copy.c.o
+[186/399] Compiling C object libvips/conversion/libconversion.a.p/smartcrop.c.o
+[187/399] Compiling C++ object libvips/resample/libresample.a.p/reducev.cpp.o
+[188/399] Compiling C object libvips/conversion/libconversion.a.p/embed.c.o
+[189/399] Compiling C object libvips/conversion/libconversion.a.p/join.c.o
+[190/399] Compiling C object libvips/conversion/libconversion.a.p/byteswap.c.o
+[191/399] Compiling C object libvips/conversion/libconversion.a.p/premultiply.c.o
+[192/399] Compiling C object libvips/conversion/libconversion.a.p/insert.c.o
+[193/399] Compiling C object libvips/conversion/libconversion.a.p/gamma.c.o
+[194/399] Compiling C object libvips/conversion/libconversion.a.p/extract.c.o
+[195/399] Compiling C object libvips/conversion/libconversion.a.p/flip.c.o
+[196/399] Compiling C object libvips/conversion/libconversion.a.p/arrayjoin.c.o
+[197/399] Compiling C object libvips/conversion/libconversion.a.p/unpremultiply.c.o
+[198/399] Compiling C object libvips/conversion/libconversion.a.p/replicate.c.o
+[199/399] Compiling C object libvips/conversion/libconversion.a.p/rot.c.o
+[200/399] Compiling C object libvips/conversion/libconversion.a.p/bandary.c.o
+[201/399] Compiling C object libvips/conversion/libconversion.a.p/flatten.c.o
+[202/399] Compiling C object libvips/conversion/libconversion.a.p/bandmean.c.o
+[203/399] Compiling C object libvips/conversion/libconversion.a.p/bandjoin.c.o
+[204/399] Compiling C object libvips/conversion/libconversion.a.p/bandbool.c.o
+[205/399] Compiling C object libvips/conversion/libconversion.a.p/bandfold.c.o
+[206/399] Compiling C object libvips/conversion/libconversion.a.p/bandunfold.c.o
+[207/399] Compiling C object libvips/conversion/libconversion.a.p/falsecolour.c.o
+[208/399] Compiling C object libvips/conversion/libconversion.a.p/autorot.c.o
+[209/399] Compiling C object libvips/conversion/libconversion.a.p/recomb.c.o
+[210/399] Compiling C object libvips/conversion/libconversion.a.p/msb.c.o
+[211/399] Compiling C object libvips/conversion/libconversion.a.p/bandrank.c.o
+[212/399] Compiling C object libvips/conversion/libconversion.a.p/wrap.c.o
+[213/399] Compiling C object libvips/conversion/libconversion.a.p/rot45.c.o
+[214/399] Compiling C object libvips/conversion/libconversion.a.p/grid.c.o
+[215/399] Compiling C object libvips/conversion/libconversion.a.p/addalpha.c.o
+[216/399] Compiling C object libvips/convolution/libconvolution.a.p/canny.c.o
+[217/399] Compiling C object libvips/convolution/libconvolution.a.p/correlation.c.o
+[218/399] Compiling C object libvips/convolution/libconvolution.a.p/convolution.c.o
+[219/399] Compiling C object libvips/convolution/libconvolution.a.p/edge.c.o
+[220/399] Compiling C object libvips/conversion/libconversion.a.p/scale.c.o
+[221/399] Compiling C object libvips/convolution/libconvolution.a.p/conv.c.o
+[222/399] Compiling C object libvips/conversion/libconversion.a.p/subsample.c.o
+[223/399] Compiling C object libvips/conversion/libconversion.a.p/zoom.c.o
+[224/399] Compiling C object libvips/convolution/libconvolution.a.p/fastcor.c.o
+[225/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/invfft.c.o
+[226/399] Compiling C object libvips/convolution/libconvolution.a.p/convi.c.o
+[227/399] Compiling C object libvips/convolution/libconvolution.a.p/convsep.c.o
+[228/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/fwfft.c.o
+[229/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/freqfilt.c.o
+[230/399] Compiling C object libvips/convolution/libconvolution.a.p/sharpen.c.o
+[231/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/freqmult.c.o
+[232/399] Compiling C object libvips/convolution/libconvolution.a.p/gaussblur.c.o
+[233/399] Compiling C object libvips/convolution/libconvolution.a.p/spcor.c.o
+[234/399] Compiling C object libvips/convolution/libconvolution.a.p/convf.c.o
+[235/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/phasecor.c.o
+[236/399] Compiling C object libvips/convolution/libconvolution.a.p/compass.c.o
+[237/399] Compiling C object libvips/histogram/libhistogram.a.p/histogram.c.o
+[238/399] Compiling C object libvips/conversion/libconversion.a.p/ifthenelse.c.o
+[239/399] Compiling C object libvips/freqfilt/libfreqfilt.a.p/spectrum.c.o
+[240/399] Compiling C object libvips/convolution/libconvolution.a.p/convasep.c.o
+[241/399] Compiling C object libvips/convolution/libconvolution.a.p/conva.c.o
+[242/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_equal.c.o
+[243/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_cum.c.o
+[244/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_unary.c.o
+[245/399] Compiling C object libvips/histogram/libhistogram.a.p/case.c.o
+[246/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_match.c.o
+[247/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_local.c.o
+[248/399] Compiling C object libvips/histogram/libhistogram.a.p/percent.c.o
+[249/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_ismonotonic.c.o
+[250/399] Compiling C object libvips/histogram/libhistogram.a.p/percent_lum.c.o
+[251/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_norm.c.o
+[252/399] Compiling C object libvips/draw/libdraw.a.p/draw.c.o
+[253/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_plot.c.o
+[254/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/meson-generated_.._vipsmarshal.c.o
+[255/399] Compiling C object libvips/histogram/libhistogram.a.p/hist_entropy.c.o
+[256/399] Compiling C object libvips/draw/libdraw.a.p/drawink.c.o
+[257/399] Compiling C object libvips/histogram/libhistogram.a.p/stdif.c.o
+[258/399] Compiling C object libvips/draw/libdraw.a.p/draw_image.c.o
+[259/399] Compiling C object libvips/draw/libdraw.a.p/draw_rect.c.o
+[260/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/ginputsource.c.o
+[261/399] Compiling C object libvips/draw/libdraw.a.p/draw_line.c.o
+[262/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/connection.c.o
+[263/399] Compiling C object libvips/draw/libdraw.a.p/draw_flood.c.o
+[264/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/threadset.c.o
+[265/399] Compiling C object libvips/draw/libdraw.a.p/draw_mask.c.o
+[266/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/threadpool.c.o
+[267/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/thread.c.o
+[268/399] Compiling C object libvips/draw/libdraw.a.p/draw_circle.c.o
+[269/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sourceginput.c.o
+[270/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sourcecustom.c.o
+[271/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/target.c.o
+[272/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/reorder.c.o
+[273/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/dbuf.c.o
+[274/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/source.c.o
+[275/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/error.c.o
+[276/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sbuf.c.o
+[277/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/gate.c.o
+[278/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/targetcustom.c.o
+[279/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/mapfile.c.o
+[280/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/generate.c.o
+[281/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/type.c.o
+[282/399] Compiling C object libvips/draw/libdraw.a.p/draw_smudge.c.o
+[283/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/vips.c.o
+[284/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sinkmemory.c.o
+[285/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/image.c.o
+[286/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sinkdisc.c.o
+[287/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sink.c.o
+[288/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/cache.c.o
+[289/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/memory.c.o
+[290/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/rect.c.o
+[291/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/semaphore.c.o
+[292/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/window.c.o
+[293/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/object.c.o
+[294/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/operation.c.o
+[295/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/sinkscreen.c.o
+[296/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/util.c.o
+[297/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/init.c.o
+[298/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/buf.c.o
+[299/399] Compiling C object libvips/histogram/libhistogram.a.p/maplut.c.o
+[300/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/buffer.c.o
+[301/399] Compiling C object libvips/conversion/libconversion.a.p/cast.c.o
+[302/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/system.c.o
+[303/399] Compiling C object libvips/morphology/libmorphology.a.p/morphology.c.o
+[304/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/header.c.o
+[305/399] Compiling C object libvips/morphology/libmorphology.a.p/countlines.c.o
+[306/399] Compiling C object libvips/morphology/libmorphology.a.p/nearest.c.o
+[307/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/mosaicing.c.o
+[308/399] Compiling C object libvips/morphology/libmorphology.a.p/labelregions.c.o
+[309/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/merge.c.o
+[310/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/mosaic.c.o
+[311/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/chkpair.c.o
+[312/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/mosaic1.c.o
+[313/399] Compiling C object libvips/morphology/libmorphology.a.p/morph.c.o
+[314/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/lrmosaic.c.o
+[315/399] Compiling C++ object libvips/conversion/libconversion.a.p/composite.cpp.o
+[316/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/matrixmultiply.c.o
+[317/399] Compiling C object libvips/morphology/libmorphology.a.p/rank.c.o
+[318/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/match.c.o
+[319/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/matrixinvert.c.o
+[320/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_avgdxdy.c.o
+[321/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_initialize.c.o
+[322/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/remosaic.c.o
+[323/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_clinear.c.o
+[324/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/tbmosaic.c.o
+[325/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_tbcalcon.c.o
+[326/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_lrcalcon.c.o
+[327/399] Compiling C object libvips/create/libcreate.a.p/buildlut.c.o
+[328/399] Compiling C object libvips/create/libcreate.a.p/black.c.o
+[329/399] Compiling C object libvips/create/libcreate.a.p/create.c.o
+[330/399] Compiling C object libvips/create/libcreate.a.p/eye.c.o
+[331/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/im_improve.c.o
+[332/399] Compiling C object libvips/create/libcreate.a.p/gaussmat.c.o
+[333/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/global_balance.c.o
+[334/399] Compiling C object libvips/create/libcreate.a.p/fractsurf.c.o
+[335/399] Compiling C object libvips/create/libcreate.a.p/gaussnoise.c.o
+[336/399] Compiling C object libvips/create/libcreate.a.p/identity.c.o
+[337/399] Compiling C object libvips/create/libcreate.a.p/invertlut.c.o
+[338/399] Compiling C object libvips/create/libcreate.a.p/mask_butterworth_band.c.o
+[339/399] Compiling C object libvips/create/libcreate.a.p/mask_butterworth.c.o
+[340/399] Compiling C object libvips/create/libcreate.a.p/logmat.c.o
+[341/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/tbmerge.c.o
+[342/399] Compiling C object libvips/create/libcreate.a.p/mask_butterworth_ring.c.o
+[343/399] Compiling C object libvips/create/libcreate.a.p/grey.c.o
+[344/399] Compiling C object libvips/create/libcreate.a.p/mask_gaussian_band.c.o
+[345/399] Compiling C object libvips/create/libcreate.a.p/mask_fractal.c.o
+[346/399] Compiling C object libvips/create/libcreate.a.p/mask.c.o
+[347/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/region.c.o
+[348/399] Compiling C object libvips/create/libcreate.a.p/mask_gaussian.c.o
+[349/399] Compiling C object libvips/create/libcreate.a.p/mask_gaussian_ring.c.o
+[350/399] Compiling C object libvips/create/libcreate.a.p/mask_ideal.c.o
+[351/399] Compiling C object libvips/create/libcreate.a.p/mask_ideal_ring.c.o
+[352/399] Compiling C object libvips/create/libcreate.a.p/mask_ideal_band.c.o
+[353/399] Compiling C object libvips/create/libcreate.a.p/point.c.o
+[354/399] Compiling C object libvips/create/libcreate.a.p/sdf.c.o
+[355/399] Compiling C object libvips/create/libcreate.a.p/zone.c.o
+[356/399] Compiling C object libvips/create/libcreate.a.p/tonelut.c.o
+[357/399] Compiling C object libvips/create/libcreate.a.p/perlin.c.o
+[358/399] Compiling C object libvips/create/libcreate.a.p/text.c.o
+[359/399] Linking static target libvips/foreign/libnsgif/libnsgif.a
+[360/399] Compiling C object libvips/create/libcreate.a.p/worley.c.o
+[361/399] Compiling C object libvips/create/libcreate.a.p/sines.c.o
+[362/399] Compiling C object libvips/libvips.a.p/meson-generated_.._include_vips_enumtypes.c.o
+[363/399] Linking static target libvips/colour/libcolour.a
+[364/399] Linking static target libvips/arithmetic/libarithmetic.a
+[365/399] Compiling C object libvips/mosaicing/libmosaicing.a.p/lrmerge.c.o
+[366/399] Linking static target libvips/conversion/libconversion.a
+[367/399] Linking static target libvips/foreign/libforeign.a
+[368/399] Linking static target libvips/freqfilt/libfreqfilt.a
+[369/399] Linking static target libvips/histogram/libhistogram.a
+[370/399] Linking static target libvips/mosaicing/libmosaicing.a
+[371/399] Linking static target libvips/draw/libdraw.a
+[372/399] Compiling C object libvips/create/libcreate.a.p/xyz.c.o
+[373/399] Linking static target libvips/create/libcreate.a
+[374/399] Compiling C object tools/vipsedit.p/vipsedit.c.o
+[375/399] Compiling C object tools/vipsheader.p/vipsheader.c.o
+[376/399] Compiling C object tools/vips.p/vips.c.o
+[377/399] Compiling C object tools/vipsthumbnail.p/vipsthumbnail.c.o
+[378/399] Compiling C++ object libvips/iofuncs/libiofuncs.a.p/vector.cpp.o
+[379/399] Linking static target libvips/iofuncs/libiofuncs.a
+[380/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VRegion.cpp.o
+[381/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VConnection.cpp.o
+[382/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VError.cpp.o
+[383/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VInterpolate.cpp.o
+[384/399] Compiling C++ object libvips/resample/libresample.a.p/reducev_hwy.cpp.o
+[385/399] Compiling C++ object libvips/resample/libresample.a.p/reduceh_hwy.cpp.o
+[386/399] Compiling C++ object libvips/resample/libresample.a.p/shrinkv_hwy.cpp.o
+[387/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VImage.cpp.o
+[388/399] Linking static target cplusplus/libvips-cpp.a
+[389/399] Compiling C++ object libvips/resample/libresample.a.p/shrinkh_hwy.cpp.o
+[390/399] Linking static target libvips/resample/libresample.a
+[391/399] Compiling C++ object libvips/convolution/libconvolution.a.p/convi_hwy.cpp.o
+[392/399] Linking static target libvips/convolution/libconvolution.a
+[393/399] Compiling C++ object libvips/morphology/libmorphology.a.p/morph_hwy.cpp.o
+[394/399] Linking static target libvips/morphology/libmorphology.a
+[395/399] Linking static target libvips/libvips.a
+[396/399] Linking target tools/vips
+warning: ignoring deprecated linker optimization setting "1"
+[397/399] Linking target tools/vipsedit
+warning: ignoring deprecated linker optimization setting "1"
+[398/399] Linking target tools/vipsthumbnail
+warning: ignoring deprecated linker optimization setting "1"
+[399/399] Linking target tools/vipsheader
+warning: ignoring deprecated linker optimization setting "1"
+Installing libvips/include/vips/enumtypes.h to /workspace/work/out/aarch64/include/vips
+Installing libvips/libvips.a to /workspace/work/out/aarch64/lib
+Installing cplusplus/libvips-cpp.a to /workspace/work/out/aarch64/lib
+Installing tools/vips to /workspace/work/out/aarch64/bin
+Installing tools/vipsedit to /workspace/work/out/aarch64/bin
+Installing tools/vipsthumbnail to /workspace/work/out/aarch64/bin
+Installing tools/vipsheader to /workspace/work/out/aarch64/bin
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/debug.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/format.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/private.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/transform.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/arithmetic.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/basic.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/buf.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/colour.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/connection.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/conversion.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/convolution.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/create.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/dbuf.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/draw.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/error.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/foreign.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/freqfilt.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/gate.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/generate.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/header.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/histogram.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/image.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/interpolate.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/memory.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/morphology.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/mosaicing.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/object.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/operation.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/rect.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/region.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/resample.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/sbuf.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/semaphore.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/thread.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/threadpool.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/type.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/util.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/vector.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/libvips/include/vips/vips.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/VError8.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/VImage8.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/VInterpolate8.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/VRegion8.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/VConnection8.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/cplusplus/include/vips/vips8 to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/_build/libvips/include/vips/version.h to /workspace/work/out/aarch64/include/vips
+Installing /workspace/work/src/aarch64/vips/_build/meson-private/vips.pc to /workspace/work/out/aarch64/lib/pkgconfig
+Installing /workspace/work/src/aarch64/vips/_build/meson-private/vips-cpp.pc to /workspace/work/out/aarch64/lib/pkgconfig

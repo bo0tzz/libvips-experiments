@@ -1,0 +1,7 @@
+=== x86_64 highway
+OK x86_64 highway 16s
+=== x86_64 brotli
+OK x86_64 brotli 6s
+=== x86_64 lcms2
+OK x86_64 lcms2 2s
+=== x86_64 jpegli

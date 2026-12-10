@@ -1,0 +1,182 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/x86_64/dav1d
+Build dir: /workspace/work/src/x86_64/dav1d/_build
+Build type: cross build
+Project name: dav1d
+Project version: 1.5.2
+C compiler for the host machine: /workspace/work/tc/x86_64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/x86_64/bin/cc ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Fetching value of define "DAV1D_API_VERSION_MAJOR" : 7 
+Fetching value of define "DAV1D_API_VERSION_MINOR" : 0 
+Fetching value of define "DAV1D_API_VERSION_PATCH" : 0 
+Fetching value of define "__ILP32__" : (undefined) 
+Run-time dependency threads found: YES
+Checking for function "clock_gettime" : YES 
+Checking for function "posix_memalign" : YES 
+Checking for function "memalign" : YES 
+Checking for function "aligned_alloc" : YES 
+Library dl found: YES
+Checking for function "dlsym" with dependency -ldl: YES 
+Library m found: YES
+Check usable header "stdatomic.h" : YES 
+Check usable header "sys/types.h" : YES 
+Check usable header "unistd.h" : YES 
+Check usable header "io.h" : NO 
+Check usable header "pthread_np.h" : NO 
+Checking for function "getopt_long" : YES 
+Checking for function "pthread_getaffinity_np" with dependency threads: YES 
+Checking for function "pthread_setaffinity_np" with dependency threads: YES 
+Checking for function "pthread_setname_np" with dependency threads: YES 
+Checking for function "pthread_set_name_np" with dependency threads: NO 
+Checking if "_Generic" compiles: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -Werror=vla: YES 
+Compiler for C supports arguments -Wno-maybe-uninitialized: NO 
+Compiler for C supports arguments -Wno-missing-field-initializers: YES 
+Compiler for C supports arguments -Wno-unused-parameter: YES 
+Compiler for C supports arguments -Wstrict-prototypes: YES 
+Compiler for C supports arguments -Werror=missing-prototypes: YES 
+Compiler for C supports arguments -Wshorten-64-to-32: YES 
+Compiler for C supports arguments -fomit-frame-pointer: YES 
+Compiler for C supports arguments -ffast-math: YES 
+Fetching value of define "__AVX__" : (undefined) 
+Program nasm found: YES (/workspace/home/.local/share/mise/installs/conda-nasm/latest/.mise-bins/nasm)
+Configuring config.asm using configuration
+Configuring config.h using configuration
+Found pkg-config: YES (/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins/pkg-config) 0.29.2
+Header "xxhash.h" has symbol "XXH3_createState" : NO 
+Build targets in project: 6
+
+dav1d 1.5.2
+
+  User defined options
+    Cross files    : /workspace/work/tc/x86_64/meson-cross.ini
+    b_staticpic    : true
+    buildtype      : release
+    default_library: static
+    enable_examples: false
+    enable_tests   : false
+    enable_tools   : false
+    libdir         : lib
+    prefix         : /workspace/work/out/x86_64
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/x86_64/dav1d/_build'
+[1/100] Generating include/vcs_version.h with a custom command
+[2/100] Compiling C object src/libdav1d_bitdepth_16.a.p/fg_apply_tmpl.c.o
+[3/100] Compiling C object src/libdav1d_bitdepth_8.a.p/ipred_prepare_tmpl.c.o
+[4/100] Compiling C object src/libdav1d_bitdepth_8.a.p/fg_apply_tmpl.c.o
+[5/100] Compiling C object src/libdav1d_bitdepth_16.a.p/ipred_prepare_tmpl.c.o
+[6/100] Compiling C object src/libdav1d_bitdepth_8.a.p/lr_apply_tmpl.c.o
+[7/100] Compiling C object src/libdav1d_bitdepth_16.a.p/cdef_apply_tmpl.c.o
+[8/100] Compiling C object src/libdav1d_bitdepth_8.a.p/loopfilter_tmpl.c.o
+[9/100] Compiling C object src/libdav1d_bitdepth_16.a.p/cdef_tmpl.c.o
+[10/100] Compiling C object src/libdav1d_bitdepth_8.a.p/cdef_tmpl.c.o
+[11/100] Generating 'src/libdav1d.a.p/cpuid.obj'
+[12/100] Compiling C object src/libdav1d_bitdepth_16.a.p/lf_apply_tmpl.c.o
+[13/100] Compiling C object src/libdav1d_bitdepth_16.a.p/loopfilter_tmpl.c.o
+[14/100] Compiling C object src/libdav1d_bitdepth_16.a.p/lr_apply_tmpl.c.o
+[15/100] Compiling C object src/libdav1d_bitdepth_8.a.p/cdef_apply_tmpl.c.o
+[16/100] Generating 'src/libdav1d.a.p/msac.obj'
+[17/100] Generating 'src/libdav1d.a.p/pal.obj'
+[18/100] Compiling C object src/libdav1d_bitdepth_8.a.p/lf_apply_tmpl.c.o
+[19/100] Compiling C object src/libdav1d_bitdepth_16.a.p/itx_tmpl.c.o
+[20/100] Compiling C object src/libdav1d_bitdepth_16.a.p/filmgrain_tmpl.c.o
+[21/100] Compiling C object src/libdav1d_bitdepth_16.a.p/ipred_tmpl.c.o
+[22/100] Compiling C object src/libdav1d_bitdepth_16.a.p/looprestoration_tmpl.c.o
+[23/100] Compiling C object src/libdav1d_bitdepth_8.a.p/filmgrain_tmpl.c.o
+[24/100] Generating 'src/libdav1d.a.p/refmvs.obj'
+[25/100] Compiling C object src/libdav1d_bitdepth_8.a.p/itx_tmpl.c.o
+[26/100] Generating 'src/libdav1d.a.p/cdef_avx512.obj'
+[27/100] Compiling C object src/libdav1d_bitdepth_8.a.p/looprestoration_tmpl.c.o
+[28/100] Compiling C object src/libdav1d_bitdepth_8.a.p/mc_tmpl.c.o
+[29/100] Compiling C object src/libdav1d_bitdepth_8.a.p/ipred_tmpl.c.o
+[30/100] Compiling C object src/libdav1d_bitdepth_8.a.p/recon_tmpl.c.o
+[31/100] Compiling C object src/libdav1d_bitdepth_16.a.p/mc_tmpl.c.o
+[32/100] Generating 'src/libdav1d.a.p/filmgrain_avx512.obj'
+[33/100] Compiling C object src/libdav1d_bitdepth_16.a.p/recon_tmpl.c.o
+[34/100] Generating 'src/libdav1d.a.p/cdef16_avx512.obj'
+[35/100] Generating 'src/libdav1d.a.p/looprestoration_avx512.obj'
+[36/100] Generating 'src/libdav1d.a.p/ipred_avx512.obj'
+[37/100] Generating 'src/libdav1d.a.p/looprestoration_avx2.obj'
+[38/100] Generating 'src/libdav1d.a.p/loopfilter_avx512.obj'
+[39/100] Generating 'src/libdav1d.a.p/filmgrain16_avx512.obj'
+[40/100] Generating 'src/libdav1d.a.p/loopfilter_avx2.obj'
+[41/100] Generating 'src/libdav1d.a.p/ipred16_avx512.obj'
+[42/100] Generating 'src/libdav1d.a.p/cdef16_avx2.obj'
+[43/100] Generating 'src/libdav1d.a.p/looprestoration16_avx512.obj'
+[44/100] Generating 'src/libdav1d.a.p/loopfilter16_avx512.obj'
+[45/100] Generating 'src/libdav1d.a.p/loopfilter_sse.obj'
+[46/100] Generating 'src/libdav1d.a.p/cdef_avx2.obj'
+[47/100] Generating 'src/libdav1d.a.p/looprestoration_sse.obj'
+[48/100] Generating 'src/libdav1d.a.p/cdef16_sse.obj'
+[49/100] Generating 'src/libdav1d.a.p/filmgrain_avx2.obj'
+[50/100] Generating 'src/libdav1d.a.p/loopfilter16_avx2.obj'
+[51/100] Generating 'src/libdav1d.a.p/mc_avx512.obj'
+[52/100] Generating 'src/libdav1d.a.p/looprestoration16_avx2.obj'
+[53/100] Generating 'src/libdav1d.a.p/ipred_avx2.obj'
+[54/100] Generating 'src/libdav1d.a.p/filmgrain_sse.obj'
+[55/100] Compiling C object src/libdav1d.a.p/cpu.c.o
+[56/100] Compiling C object src/libdav1d.a.p/ctx.c.o
+[57/100] Compiling C object src/libdav1d.a.p/data.c.o
+[58/100] Compiling C object src/libdav1d.a.p/dequant_tables.c.o
+[59/100] Compiling C object src/libdav1d.a.p/getbits.c.o
+[60/100] Compiling C object src/libdav1d.a.p/intra_edge.c.o
+[61/100] Compiling C object src/libdav1d.a.p/cdf.c.o
+[62/100] Generating 'src/libdav1d.a.p/mc16_avx512.obj'
+[63/100] Generating 'src/libdav1d.a.p/cdef_sse.obj'
+[64/100] Generating 'src/libdav1d.a.p/ipred_sse.obj'
+[65/100] Compiling C object src/libdav1d.a.p/log.c.o
+[66/100] Generating 'src/libdav1d.a.p/looprestoration16_sse.obj'
+[67/100] Generating 'src/libdav1d.a.p/loopfilter16_sse.obj'
+[68/100] Generating 'src/libdav1d.a.p/ipred16_avx2.obj'
+[69/100] Compiling C object src/libdav1d.a.p/mem.c.o
+[70/100] Compiling C object src/libdav1d.a.p/msac.c.o
+[71/100] Compiling C object src/libdav1d.a.p/pal.c.o
+[72/100] Compiling C object src/libdav1d.a.p/ref.c.o
+[73/100] Compiling C object src/libdav1d.a.p/qm.c.o
+[74/100] Compiling C object src/libdav1d.a.p/picture.c.o
+[75/100] Compiling C object src/libdav1d.a.p/lf_mask.c.o
+[76/100] Compiling C object src/libdav1d.a.p/scan.c.o
+[77/100] Compiling C object src/libdav1d.a.p/tables.c.o
+[78/100] Compiling C object src/libdav1d.a.p/lib.c.o
+[79/100] Compiling C object src/libdav1d.a.p/x86_cpu.c.o
+[80/100] Generating 'src/libdav1d.a.p/filmgrain16_avx2.obj'
+[81/100] Compiling C object src/libdav1d.a.p/wedge.c.o
+[82/100] Compiling C object src/libdav1d.a.p/warpmv.c.o
+[83/100] Compiling C object src/libdav1d.a.p/refmvs.c.o
+[84/100] Compiling C object src/libdav1d.a.p/obu.c.o
+[85/100] Compiling C object src/libdav1d.a.p/itx_1d.c.o
+[86/100] Compiling C object src/libdav1d.a.p/thread_task.c.o
+[87/100] Generating 'src/libdav1d.a.p/ipred16_sse.obj'
+[88/100] Generating 'src/libdav1d.a.p/itx16_avx512.obj'
+[89/100] Generating 'src/libdav1d.a.p/mc_avx2.obj'
+[90/100] Generating 'src/libdav1d.a.p/filmgrain16_sse.obj'
+[91/100] Generating 'src/libdav1d.a.p/itx_sse.obj'
+[92/100] Generating 'src/libdav1d.a.p/itx16_sse.obj'
+[93/100] Compiling C object src/libdav1d.a.p/decode.c.o
+[94/100] Generating 'src/libdav1d.a.p/itx_avx2.obj'
+[95/100] Generating 'src/libdav1d.a.p/mc16_avx2.obj'
+[96/100] Generating 'src/libdav1d.a.p/itx_avx512.obj'
+[97/100] Generating 'src/libdav1d.a.p/mc_sse.obj'
+[98/100] Generating 'src/libdav1d.a.p/mc16_sse.obj'
+[99/100] Generating 'src/libdav1d.a.p/itx16_avx2.obj'
+[100/100] Linking static target src/libdav1d.a
+Installing src/libdav1d.a to /workspace/work/out/x86_64/lib
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/common.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/data.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/dav1d.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/headers.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/picture.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/include/dav1d/version.h to /workspace/work/out/x86_64/include/dav1d
+Installing /workspace/work/src/x86_64/dav1d/_build/meson-private/dav1d.pc to /workspace/work/out/x86_64/lib/pkgconfig

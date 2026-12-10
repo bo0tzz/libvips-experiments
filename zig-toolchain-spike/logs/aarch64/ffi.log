@@ -1,0 +1,284 @@
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... aarch64-unknown-linux-gnu
+checking target system type... aarch64-unknown-linux-gnu
+continue configure in default builddir "./aarch64-linux-gnu.2.28"
+....exec /bin/bash .././configure "--srcdir=.." "--enable-builddir=aarch64-linux-gnu.2.28" "linux
+gnu"
+checking build system type... x86_64-pc-linux-gnu
+checking host system type... aarch64-unknown-linux-gnu
+checking target system type... aarch64-unknown-linux-gnu
+checking for gsed... sed
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether sleep supports fractional seconds... yes
+checking filesystem timestamp resolution... 0.01
+checking whether build environment is sane... yes
+checking for aarch64-linux-gnu-strip... /workspace/work/tc/aarch64/bin/strip
+checking for a race-free mkdir -p... /usr/bin/mkdir -p
+checking for gawk... no
+checking for mawk... mawk
+checking whether make sets $(MAKE)... yes
+checking whether make supports nested variables... yes
+checking xargs -n works... yes
+checking for aarch64-linux-gnu-gcc... /workspace/work/tc/aarch64/bin/cc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... yes
+checking for suffix of object files... o
+checking whether the compiler supports GNU C... yes
+checking whether /workspace/work/tc/aarch64/bin/cc accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to enable C11 features... none needed
+checking whether /workspace/work/tc/aarch64/bin/cc understands -c and -o together... yes
+checking whether make supports the include directive... yes (GNU style)
+checking dependency style of /workspace/work/tc/aarch64/bin/cc... none
+checking whether the compiler supports GNU C++... yes
+checking whether /workspace/work/tc/aarch64/bin/c++ accepts -g... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to enable C++11 features... none needed
+checking dependency style of /workspace/work/tc/aarch64/bin/c++... none
+checking dependency style of /workspace/work/tc/aarch64/bin/cc... none
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking how to print strings... printf
+checking for a sed that does not truncate output... /usr/bin/sed
+checking for fgrep... /usr/bin/grep -F
+checking for ld used by /workspace/work/tc/aarch64/bin/cc... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking for BSD- or MS-compatible name lister (nm)... no
+checking for aarch64-linux-gnu-dumpbin... no
+checking for aarch64-linux-gnu-link... no
+checking for dumpbin... no
+checking for link... link -dump
+configure: WARNING: using cross tools not prefixed with host triplet
+checking the name lister (nm) interface... BSD nm
+checking whether ln -s works... yes
+checking the maximum length of command line arguments... 1572864
+checking how to convert x86_64-pc-linux-gnu file names to aarch64-unknown-linux-gnu format... func_convert_file_noop
+checking how to convert x86_64-pc-linux-gnu file names to toolchain format... func_convert_file_noop
+checking for /usr/bin/ld option to reload object files... -r
+checking for file... :
+checking for aarch64-linux-gnu-objdump... no
+checking for objdump... objdump
+checking how to recognize dependent libraries... pass_all
+checking for aarch64-linux-gnu-dlltool... no
+checking for dlltool... no
+checking how to associate runtime and link libraries... printf %s\n
+checking for aarch64-linux-gnu-ranlib... /workspace/work/tc/aarch64/bin/ranlib
+checking for aarch64-linux-gnu-ar... /workspace/work/tc/aarch64/bin/ar
+checking for archiver @FILE support... @
+checking for aarch64-linux-gnu-strip... (cached) /workspace/work/tc/aarch64/bin/strip
+checking command to parse nm output from /workspace/work/tc/aarch64/bin/cc object... ok
+checking for sysroot... no
+checking for a working dd... /usr/bin/dd
+checking how to truncate binary pipes... /usr/bin/dd bs=4096 count=1
+checking for aarch64-linux-gnu-mt... no
+checking for mt... no
+checking if : is a manifest tool... no
+checking for stdio.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for strings.h... yes
+checking for sys/stat.h... yes
+checking for sys/types.h... yes
+checking for unistd.h... yes
+checking for dlfcn.h... yes
+checking for objdir... .libs
+checking if /workspace/work/tc/aarch64/bin/cc supports -fno-rtti -fno-exceptions... yes
+checking for /workspace/work/tc/aarch64/bin/cc option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/cc PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/cc static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/cc supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/cc linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... zig: error: version '.2.28' in target triple 'aarch64-unknown-linux-gnu.2.28' is invalid
+GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking whether stripping libraries is possible... no
+checking if libtool supports shared libraries... yes
+checking whether to build shared libraries... no
+checking whether to build static libraries... yes
+checking how to run the C++ preprocessor... /workspace/work/tc/aarch64/bin/c++ -E
+checking for ld used by /workspace/work/tc/aarch64/bin/c++... /usr/bin/ld
+checking if the linker (/usr/bin/ld) is GNU ld... yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking for /workspace/work/tc/aarch64/bin/c++ option to produce PIC... -fPIC -DPIC
+checking if /workspace/work/tc/aarch64/bin/c++ PIC flag -fPIC -DPIC works... yes
+checking if /workspace/work/tc/aarch64/bin/c++ static flag -static works... no
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... yes
+checking if /workspace/work/tc/aarch64/bin/c++ supports -c -o file.o... (cached) yes
+checking whether the /workspace/work/tc/aarch64/bin/c++ linker (/usr/bin/ld) supports shared libraries... yes
+checking dynamic linker characteristics... (cached) GNU/Linux ld.so
+checking how to hardcode library paths into programs... immediate
+checking for aarch64-linux-gnu-readelf... no
+checking for aarch64-linux-gnu-greadelf... no
+checking for readelf... readelf
+checking size of size_t... 8
+checking for C compiler vendor... clang
+checking CFLAGS for most reasonable warnings... -Wall
+checking whether to enable maintainer-specific portions of Makefiles... no
+checking for sys/memfd.h... no
+checking for memfd_create... yes
+checking for memcpy... yes
+checking for alloca.h... yes
+checking size of double... 8
+checking size of long double... 16
+checking whether byte ordering is bigendian... no
+checking assembler .cfi pseudo-op support... yes
+checking whether compiler supports pointer authentication... no
+checking for _ prefix in compiled symbols... no
+checking whether the C compiler accepts -fno-lto... yes
+checking whether .eh_frame section should be read-only... yes
+checking for __attribute__((visibility("hidden")))... no
+configure: versioning on shared library symbols is no
+checking that generated files are newer than configure... done
+configure: creating ./config.status
+config.status: creating include/Makefile
+config.status: creating include/ffi.h
+config.status: creating Makefile
+config.status: creating testsuite/Makefile
+config.status: creating man/Makefile
+config.status: creating doc/Makefile
+config.status: creating libffi.pc
+config.status: creating fficonfig.h
+config.status: executing buildir commands
+config.status: create top_srcdir/Makefile guessed from local Makefile
+config.status: build in aarch64-linux-gnu.2.28 (HOST=)
+config.status: executing depfiles commands
+config.status: executing libtool commands
+config.status: executing include commands
+config.status: executing src commands
+MAKE x86_64-pc-linux-gnu : 0 * all-all
+make[1]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make  all-recursive
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+Making all in include
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+Making all in testsuite
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+Making all in man
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/prep_cif.lo ../src/prep_cif.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/types.lo ../src/types.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/raw_api.lo ../src/raw_api.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/java_raw_api.lo ../src/java_raw_api.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/closures.lo ../src/closures.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/tramp.lo ../src/tramp.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include  -Wall -O2 -fexceptions -c -o src/aarch64/ffi.lo ../src/aarch64/ffi.c
+/bin/bash ./libtool  --tag=CC   --mode=compile /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I..  -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include '-I. -I../include -Iinclude -I../src' -O2 -c -o src/aarch64/sysv.lo ../src/aarch64/sysv.S
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/types.c  -fPIC -DPIC -o src/types.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/tramp.c  -fPIC -DPIC -o src/tramp.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/java_raw_api.c  -fPIC -DPIC -o src/java_raw_api.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/aarch64/ffi.c  -fPIC -DPIC -o src/aarch64/ffi.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/prep_cif.c  -fPIC -DPIC -o src/prep_cif.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include "-I. -I../include -Iinclude -I../src" -O2 -c ../src/aarch64/sysv.S  -fPIC -DPIC -o src/aarch64/sysv.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/closures.c  -fPIC -DPIC -o src/closures.o
+libtool: compile:  /workspace/work/tc/aarch64/bin/cc -DHAVE_CONFIG_H -I. -I.. -I. -I../include -Iinclude -I../src -I/workspace/work/out/aarch64/include -Wall -O2 -fexceptions -c ../src/raw_api.c  -fPIC -DPIC -o src/raw_api.o
+../src/java_raw_api.c:328:46: warning: 'ffi_java_raw_size' is deprecated [-Wdeprecated-declarations]
+  328 |   ffi_java_raw *raw = (ffi_java_raw*)alloca (ffi_java_raw_size (cif));
+      |                                              ^
+include/ffi.h:315:56: note: 'ffi_java_raw_size' has been explicitly marked deprecated here
+  315 | size_t ffi_java_raw_size (ffi_cif *cif) __attribute__((deprecated));
+      |                                                        ^
+../src/java_raw_api.c:331:3: warning: 'ffi_java_ptrarray_to_raw' is deprecated [-Wdeprecated-declarations]
+  331 |   ffi_java_ptrarray_to_raw (cif, avalue, raw);
+      |   ^
+include/ffi.h:311:93: note: 'ffi_java_ptrarray_to_raw' has been explicitly marked deprecated here
+  311 | void ffi_java_ptrarray_to_raw (ffi_cif *cif, void **args, ffi_java_raw *raw) __attribute__((deprecated));
+      |                                                                                             ^
+2 warnings generated.
+/bin/bash ./libtool  --tag=CC   --mode=link /workspace/work/tc/aarch64/bin/cc  -Wall -O2 -fexceptions  -L/workspace/work/out/aarch64/lib -o libffi_convenience.la  src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo   src/aarch64/ffi.lo src/aarch64/sysv.lo 
+/bin/bash ./libtool  --tag=CC   --mode=link /workspace/work/tc/aarch64/bin/cc  -Wall -O2 -fexceptions -no-undefined -version-info `grep -v '^#' ../libtool-version`   '-L/workspace/work/out/aarch64/lib'  -L/workspace/work/out/aarch64/lib -o libffi.la -rpath /workspace/work/out/aarch64/lib src/prep_cif.lo src/types.lo src/raw_api.lo src/java_raw_api.lo src/closures.lo src/tramp.lo  src/aarch64/ffi.lo src/aarch64/sysv.lo 
+libtool: link: /workspace/work/tc/aarch64/bin/ar cr .libs/libffi_convenience.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/aarch64/ffi.o src/aarch64/sysv.o
+libtool: link: /workspace/work/tc/aarch64/bin/ar cr .libs/libffi.a  src/prep_cif.o src/types.o src/raw_api.o src/java_raw_api.o src/closures.o src/tramp.o src/aarch64/ffi.o src/aarch64/sysv.o
+libtool: link: /workspace/work/tc/aarch64/bin/ranlib .libs/libffi_convenience.a
+libtool: link: /workspace/work/tc/aarch64/bin/ranlib .libs/libffi.a
+libtool: link: ( cd ".libs" && rm -f "libffi_convenience.la" && ln -s "../libffi_convenience.la" "libffi_convenience.la" )
+libtool: link: ( cd ".libs" && rm -f "libffi.la" && ln -s "../libffi.la" "libffi.la" )
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[1]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+MAKE x86_64-pc-linux-gnu : 0 * all-configured
+make[1]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make  all-recursive
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+Making all in include
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+Making all in testsuite
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+Making all in man
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Nothing to be done for 'all'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[1]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+MAKE x86_64-pc-linux-gnu : 0 * install
+make[1]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+Making install in include
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/include'
+ /usr/bin/install -c -m 644 ffi.h ffitarget.h '/workspace/work/out/aarch64/include'
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/include'
+Making install in testsuite
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/testsuite'
+Making install in man
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[3]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/share/man/man3'
+ /usr/bin/install -c -m 644 ../../man/ffi.3 ../../man/ffi_call.3 ../../man/ffi_prep_cif.3 ../../man/ffi_prep_cif_var.3 '/workspace/work/out/aarch64/share/man/man3'
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28/man'
+make[2]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[3]: Entering directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib'
+ /bin/bash ./libtool   --mode=install /usr/bin/install -c   libffi.la '/workspace/work/out/aarch64/lib'
+libtool: install: /usr/bin/install -c .libs/libffi.lai /workspace/work/out/aarch64/lib/libffi.la
+libtool: install: /usr/bin/install -c .libs/libffi.a /workspace/work/out/aarch64/lib/libffi.a
+libtool: install: chmod 644 /workspace/work/out/aarch64/lib/libffi.a
+libtool: install: /workspace/work/tc/aarch64/bin/ranlib /workspace/work/out/aarch64/lib/libffi.a
+libtool: finish: PATH="/workspace/home/.local/share/mise/installs/zig/0.17.1/bin:/workspace/home/.local/share/mise/installs/cmake/4.2.1/cmake-4.2.1-linux-x86_64/bin:/workspace/home/.local/share/mise/installs/ninja/1.13.2:/workspace/home/.local/share/mise/installs/python/3.13/bin:/workspace/home/.local/share/mise/installs/uv/0.9.17/.mise-bins:/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/bin:/workspace/home/.cargo/bin:/workspace/home/.local/share/mise/installs/conda-nasm/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-m4/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-autoconf/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-automake/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-libtool/latest/.mise-bins:/workspace/home/.local/share/mise/installs/conda-qemu-execve-aarch64/11.0.3/.mise-bins:/workspace/home/.local/share/mise/installs/conda-sysroot-linux-aarch64/2.28/.mise-bins:/workspace/home/.local/share/mise/shims:/workspace/home/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/sbin" ldconfig -n /workspace/work/out/aarch64/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /workspace/work/out/aarch64/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the '-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the 'LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the 'LD_RUN_PATH' environment variable
+     during linking
+   - use the '-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to '/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+ /usr/bin/mkdir -p '/workspace/work/out/aarch64/lib/pkgconfig'
+ /usr/bin/install -c -m 644 libffi.pc '/workspace/work/out/aarch64/lib/pkgconfig'
+make[3]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[2]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'
+make[1]: Leaving directory '/workspace/work/src/aarch64/ffi/aarch64-linux-gnu.2.28'

@@ -1,0 +1,70 @@
+-- The C compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/x86_64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Build type is 'Release'
+-- Performing Test BROTLI_EMSCRIPTEN
+-- Performing Test BROTLI_EMSCRIPTEN - Failed
+-- Compiler is not EMSCRIPTEN
+-- Looking for log2 in m
+-- Looking for log2 in m - found
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/work/src/x86_64/brotli/_build
+[1/38] Building C object CMakeFiles/brotlicommon.dir/c/common/shared_dictionary.c.o
+[2/38] Building C object CMakeFiles/brotlicommon.dir/c/common/platform.c.o
+[3/38] Building C object CMakeFiles/brotlienc.dir/c/enc/command.c.o
+[4/38] Building C object CMakeFiles/brotlicommon.dir/c/common/constants.c.o
+[5/38] Building C object CMakeFiles/brotlidec.dir/c/dec/bit_reader.c.o
+[6/38] Building C object CMakeFiles/brotlidec.dir/c/dec/static_init.c.o
+[7/38] Building C object CMakeFiles/brotlicommon.dir/c/common/context.c.o
+[8/38] Building C object CMakeFiles/brotlidec.dir/c/dec/prefix.c.o
+[9/38] Building C object CMakeFiles/brotlidec.dir/c/dec/huffman.c.o
+[10/38] Building C object CMakeFiles/brotlicommon.dir/c/common/transform.c.o
+[11/38] Building C object CMakeFiles/brotlienc.dir/c/enc/bit_cost.c.o
+[12/38] Building C object CMakeFiles/brotlienc.dir/c/enc/fast_log.c.o
+[13/38] Building C object CMakeFiles/brotlidec.dir/c/dec/state.c.o
+[14/38] Building C object CMakeFiles/brotlienc.dir/c/enc/literal_cost.c.o
+[15/38] Building C object CMakeFiles/brotlienc.dir/c/enc/memory.c.o
+[16/38] Building C object CMakeFiles/brotlienc.dir/c/enc/static_init.c.o
+[17/38] Building C object CMakeFiles/brotlienc.dir/c/enc/compound_dictionary.c.o
+[18/38] Building C object CMakeFiles/brotlicommon.dir/c/common/dictionary.c.o
+[19/38] Building C object CMakeFiles/brotlienc.dir/c/enc/histogram.c.o
+[20/38] Linking C static library libbrotlicommon.a
+[21/38] Building C object CMakeFiles/brotlienc.dir/c/enc/dictionary_hash.c.o
+[22/38] Building C object CMakeFiles/brotlienc.dir/c/enc/utf8_util.c.o
+[23/38] Building C object CMakeFiles/brotlienc.dir/c/enc/static_dict_lut.c.o
+[24/38] Building C object CMakeFiles/brotlienc.dir/c/enc/entropy_encode.c.o
+[25/38] Building C object CMakeFiles/brotlienc.dir/c/enc/static_dict.c.o
+[26/38] Building C object CMakeFiles/brotlienc.dir/c/enc/metablock.c.o
+[27/38] Building C object CMakeFiles/brotlienc.dir/c/enc/encoder_dict.c.o
+[28/38] Building C object CMakeFiles/brotlienc.dir/c/enc/brotli_bit_stream.c.o
+[29/38] Building C object CMakeFiles/brotlienc.dir/c/enc/cluster.c.o
+[30/38] Building C object CMakeFiles/brotlienc.dir/c/enc/compress_fragment.c.o
+[31/38] Building C object CMakeFiles/brotlienc.dir/c/enc/block_splitter.c.o
+[32/38] Building C object CMakeFiles/brotlienc.dir/c/enc/compress_fragment_two_pass.c.o
+[33/38] Building C object CMakeFiles/brotlidec.dir/c/dec/decode.c.o
+[34/38] Linking C static library libbrotlidec.a
+[35/38] Building C object CMakeFiles/brotlienc.dir/c/enc/backward_references_hq.c.o
+[36/38] Building C object CMakeFiles/brotlienc.dir/c/enc/encode.c.o
+[37/38] Building C object CMakeFiles/brotlienc.dir/c/enc/backward_references.c.o
+[38/38] Linking C static library libbrotlienc.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/x86_64/lib/libbrotlienc.a
+-- Installing: /workspace/work/out/x86_64/lib/libbrotlidec.a
+-- Installing: /workspace/work/out/x86_64/lib/libbrotlicommon.a
+-- Installing: /workspace/work/out/x86_64/include/brotli
+-- Installing: /workspace/work/out/x86_64/include/brotli/shared_dictionary.h
+-- Installing: /workspace/work/out/x86_64/include/brotli/port.h
+-- Installing: /workspace/work/out/x86_64/include/brotli/decode.h
+-- Installing: /workspace/work/out/x86_64/include/brotli/encode.h
+-- Installing: /workspace/work/out/x86_64/include/brotli/types.h
+-- Installing: /workspace/work/out/x86_64/lib/pkgconfig/libbrotlicommon.pc
+-- Installing: /workspace/work/out/x86_64/lib/pkgconfig/libbrotlidec.pc
+-- Installing: /workspace/work/out/x86_64/lib/pkgconfig/libbrotlienc.pc
+-- Installing: /workspace/work/out/x86_64/share/man/man3/constants.h.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/decode.h.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/encode.h.3
+-- Installing: /workspace/work/out/x86_64/share/man/man3/types.h.3

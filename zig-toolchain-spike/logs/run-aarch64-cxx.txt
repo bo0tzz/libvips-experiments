@@ -1,0 +1,7 @@
+=== aarch64 highway
+OK aarch64 highway 11s
+=== aarch64 brotli
+OK aarch64 brotli 7s
+=== aarch64 lcms2
+OK aarch64 lcms2 2s
+=== aarch64 jpegli

@@ -1,0 +1,76 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/aarch64/lcms2
+Build dir: /workspace/work/src/aarch64/lcms2/_build
+Build type: cross build
+Project name: Little-CMS
+Project version: 2.17
+C compiler for the host machine: /workspace/work/tc/aarch64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/aarch64/bin/cc ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: aarch64
+Host machine cpu: aarch64
+Target machine cpu family: aarch64
+Target machine cpu: aarch64
+Compiler for C supports function attribute visibility:hidden: YES 
+Header "time.h" has symbol "gmtime_r" : YES 
+Dependency libjpeg skipped: feature jpeg disabled
+Dependency libtiff-4 skipped: feature tiff disabled
+Checking if "supports SSE2 intrinsics" compiles: NO 
+Library m found: YES
+Run-time dependency threads found: YES
+Checking for function "pthread_mutex_lock" with dependency threads: YES 
+Header "time.h" has symbol "timespec_get" : YES 
+Found pkg-config: YES (/workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins/pkg-config) 0.29.2
+Build targets in project: 1
+
+Little-CMS 2.17
+
+  User defined options
+    Cross files    : /workspace/work/tc/aarch64/meson-cross.ini
+    b_staticpic    : true
+    buildtype      : release
+    default_library: static
+    jpeg           : disabled
+    libdir         : lib
+    prefix         : /workspace/work/out/aarch64
+    tests          : disabled
+    tiff           : disabled
+    utils          : false
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/aarch64/lcms2/_build'
+[1/27] Compiling C object src/liblcms2.a.p/cmshalf.c.o
+[2/27] Compiling C object src/liblcms2.a.p/cmsmd5.c.o
+[3/27] Compiling C object src/liblcms2.a.p/cmssm.c.o
+[4/27] Compiling C object src/liblcms2.a.p/cmsgmt.c.o
+[5/27] Compiling C object src/liblcms2.a.p/cmssamp.c.o
+[6/27] Compiling C object src/liblcms2.a.p/cmserr.c.o
+[7/27] Compiling C object src/liblcms2.a.p/cmsmtrx.c.o
+[8/27] Compiling C object src/liblcms2.a.p/cmspcs.c.o
+[9/27] Compiling C object src/liblcms2.a.p/cmsalpha.c.o
+[10/27] Compiling C object src/liblcms2.a.p/cmscam02.c.o
+[11/27] Compiling C object src/liblcms2.a.p/cmscnvrt.c.o
+[12/27] Compiling C object src/liblcms2.a.p/cmsplugin.c.o
+[13/27] Compiling C object src/liblcms2.a.p/cmswtpnt.c.o
+[14/27] Compiling C object src/liblcms2.a.p/cmsio1.c.o
+[15/27] Compiling C object src/liblcms2.a.p/cmsgamma.c.o
+[16/27] Compiling C object src/liblcms2.a.p/cmsps2.c.o
+[17/27] Compiling C object src/liblcms2.a.p/cmsvirt.c.o
+[18/27] Compiling C object src/liblcms2.a.p/cmsopt.c.o
+[19/27] Compiling C object src/liblcms2.a.p/cmsxform.c.o
+[20/27] Compiling C object src/liblcms2.a.p/cmsnamed.c.o
+[21/27] Compiling C object src/liblcms2.a.p/cmsio0.c.o
+[22/27] Compiling C object src/liblcms2.a.p/cmslut.c.o
+[23/27] Compiling C object src/liblcms2.a.p/cmspack.c.o
+[24/27] Compiling C object src/liblcms2.a.p/cmscgats.c.o
+[25/27] Compiling C object src/liblcms2.a.p/cmsintrp.c.o
+[26/27] Compiling C object src/liblcms2.a.p/cmstypes.c.o
+[27/27] Linking static target src/liblcms2.a
+Installing src/liblcms2.a to /workspace/work/out/aarch64/lib
+Installing /workspace/work/src/aarch64/lcms2/include/lcms2.h to /workspace/work/out/aarch64/include
+Installing /workspace/work/src/aarch64/lcms2/include/lcms2_plugin.h to /workspace/work/out/aarch64/include
+Installing /workspace/work/src/aarch64/lcms2/_build/meson-private/lcms2.pc to /workspace/work/out/aarch64/lib/pkgconfig

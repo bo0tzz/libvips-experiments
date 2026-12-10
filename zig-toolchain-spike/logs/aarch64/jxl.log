@@ -1,0 +1,285 @@
+-- The C compiler identification is Clang 22.1.8
+-- The CXX compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/aarch64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /workspace/work/tc/aarch64/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- CMake version: 4.2.1
+-- Compiler IDs C:Clang 22.1.8, C++:Clang 22.1.8
+-- Linker IDs C: , C++: 
+-- CMAKE_SYSTEM_PROCESSOR is aarch64
+-- Performing Test CXX_FUZZERS_SUPPORTED
+-- Performing Test CXX_FUZZERS_SUPPORTED - Success
+-- Performing Test CXX_MACRO_PREFIX_MAP
+-- Performing Test CXX_MACRO_PREFIX_MAP - Success
+-- Performing Test CXX_NO_RTTI_SUPPORTED
+-- Performing Test CXX_NO_RTTI_SUPPORTED - Success
+-- Performing Test CXX_MAVX2_SUPPORTED
+-- Performing Test CXX_MAVX2_SUPPORTED - Failed
+-- Performing Test CXX_MF16C_SUPPORTED
+-- Performing Test CXX_MF16C_SUPPORTED - Failed
+-- Performing Test CXX_MAVX512F_SUPPORTED
+-- Performing Test CXX_MAVX512F_SUPPORTED - Failed
+-- Performing Test CXX_MAVX512DQ_SUPPORTED
+-- Performing Test CXX_MAVX512DQ_SUPPORTED - Failed
+-- Performing Test CXX_MAVX512CD_SUPPORTED
+-- Performing Test CXX_MAVX512CD_SUPPORTED - Failed
+-- Performing Test CXX_MAVX512BW_SUPPORTED
+-- Performing Test CXX_MAVX512BW_SUPPORTED - Failed
+-- Performing Test CXX_MAVX512VL_SUPPORTED
+-- Performing Test CXX_MAVX512VL_SUPPORTED - Failed
+-- Performing Test CXX_SVE_SUPPORTED
+-- Performing Test CXX_SVE_SUPPORTED - Success
+-- Found PkgConfig: /workspace/home/.local/share/mise/installs/conda-pkg-config/latest/.mise-bins/pkg-config (found version "0.29.2")
+-- Performing Test JXL_HWY_DISABLED_TARGETS_FORCED
+-- Performing Test JXL_HWY_DISABLED_TARGETS_FORCED - Failed
+-- HWY AVX2 enabled: true
+-- HWY AVX3 enabled: ON
+-- HWY AVX3_DL enabled: true
+-- HWY AVX3_SPR enabled: false
+-- HWY AVX3_ZEN4 enabled: ON
+-- HWY EMU128 enabled: true
+-- HWY NEON enabled: true
+-- HWY NEON_BF16 enabled: true
+-- HWY NEON_WITHOUT_AES enabled: true
+-- HWY PPC10 enabled: true
+-- HWY PPC8 enabled: true
+-- HWY PPC9 enabled: true
+-- HWY RVV enabled: false
+-- HWY SCALAR enabled: true
+-- HWY SSE2 enabled: true
+-- HWY SSE4 enabled: true
+-- HWY SSSE3 enabled: false
+-- HWY SVE enabled: OFF
+-- HWY SVE_256 enabled: false
+-- HWY SVE2 enabled: OFF
+-- HWY SVE2_128 enabled: ON
+-- HWY WASM enabled: true
+-- HWY WASM_EMU256 enabled: true
+-- HWY Z14 enabled: true
+-- HWY Z15 enabled: true
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- CXX_STANDARD is 17
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS - Success
+-- Found HWY: /workspace/work/out/aarch64/lib/libhwy.a (found suitable version "1.4.0", minimum required is "1.0.7")
+-- Checking for module 'libbrotlicommon'
+--   Found libbrotlicommon, version 1.2.0
+-- Checking for module 'libbrotlienc'
+--   Found libbrotlienc, version 1.2.0
+-- Checking for module 'libbrotlidec'
+--   Found libbrotlidec, version 1.2.0
+-- Found Brotli: /workspace/work/out/aarch64/include
+-- Found LCMS2: /workspace/work/out/aarch64/lib/liblcms2.a (found suitable version "2.17", minimum required is "2.12")
+-- Found ZLIB: /workspace/work/out/aarch64/lib/libz.a (found version "1.3.1")
+-- Found PNG: /workspace/work/out/aarch64/lib/libpng.a (found version "1.6.53")
+-- Looking for __GLIBCXX__
+-- Looking for __GLIBCXX__ - not found
+-- Looking for _LIBCPP_VERSION
+-- Looking for _LIBCPP_VERSION - found
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Performing Test LINKER_SUPPORT_EXCLUDE_LIBS
+-- Performing Test LINKER_SUPPORT_EXCLUDE_LIBS - Failed
+-- Building with JPEGXL_VERSION=5a7da83 (auto-updated)
+-- Building tools: 
+-- Configuring done (4.7s)
+-- Generating done (0.1s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    JPEGXL_ENABLE_JPEGLI
+
+
+-- Build files have been written to: /workspace/work/src/aarch64/libjxl/_build
+[1/149] Building CXX object lib/CMakeFiles/jxl_export.dir/nothing.cc.o
+[2/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/ac_strategy.cc.o
+[3/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/chroma_from_luma.cc.o
+[4/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/ans_common.cc.o
+[5/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/alpha.cc.o
+[6/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/blending.cc.o
+[7/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/coeff_order.cc.o
+[8/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dct_scales.cc.o
+[9/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/convolve_slow.cc.o
+[10/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/color_encoding_internal.cc.o
+[11/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_bit_reader.cc.o
+[12/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_ans.cc.o
+[13/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_context_map.cc.o
+[14/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_cache.cc.o
+[15/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/convolve_symmetric5.cc.o
+[16/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/compressed_dc.cc.o
+[17/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_group_border.cc.o
+[18/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_huffman.cc.o
+[19/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_frame.cc.o
+[20/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_external_image.cc.o
+[21/149] Building CXX object lib/CMakeFiles/jxl_cms.dir/jxl/cms/jxl_cms.cc.o
+[22/149] Linking CXX static library lib/libjxl_cms.a
+[23/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_patch_dictionary.cc.o
+[24/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/entropy_coder.cc.o
+[25/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/epf.cc.o
+[26/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_noise.cc.o
+[27/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/fields.cc.o
+[28/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_xyb.cc.o
+[29/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/decode.cc.o
+[30/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/frame_header.cc.o
+[31/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/headers.cc.o
+[32/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_modular.cc.o
+[33/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/huffman_table.cc.o
+[34/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/icc_codec_common.cc.o
+[35/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/image.cc.o
+[36/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/icc_codec.cc.o
+[37/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/image_bundle.cc.o
+[38/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/image_ops.cc.o
+[39/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/loop_filter.cc.o
+[40/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/luminance.cc.o
+[41/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/image_metadata.cc.o
+[42/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/memory_manager_internal.cc.o
+[43/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/encoding/dec_ma.cc.o
+[44/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/modular_image.cc.o
+[45/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/transform/palette.cc.o
+[46/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/transform/squeeze_params.cc.o
+[47/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/opsin_params.cc.o
+[48/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/transform/transform.cc.o
+[49/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/encoding/encoding.cc.o
+[50/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/passes_state.cc.o
+[51/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/quantizer.cc.o
+[52/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/dec_group.cc.o
+[53/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/render_pipeline.cc.o
+[54/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/low_memory_render_pipeline.cc.o
+[55/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/render_pipeline_stage.cc.o
+[56/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/simple_render_pipeline.cc.o
+[57/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/transform/squeeze.cc.o
+[58/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/modular/transform/rct.cc.o
+[59/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/quant_weights.cc.o
+[60/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_chroma_upsampling.cc.o
+[61/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_cms.cc.o
+[62/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_epf.cc.o
+[63/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_patches.cc.o
+[64/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_blending.cc.o
+[65/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_spot.cc.o
+[66/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_gaborish.cc.o
+[67/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_from_linear.cc.o
+[68/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_noise.cc.o
+[69/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_splines.cc.o
+[70/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_to_linear.cc.o
+[71/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_tone_mapping.cc.o
+[72/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_upsampling.cc.o
+[73/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_ycbcr.cc.o
+[74/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/box_content_decoder.cc.o
+[75/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/toc.cc.o
+[76/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_xyb.cc.o
+[77/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/decode_to_jpeg.cc.o
+[78/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/jpeg/dec_jpeg_data.cc.o
+[79/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/simd_util.cc.o
+[80/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/jpeg/jpeg_data.cc.o
+[81/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/splines.cc.o
+[82/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/render_pipeline/stage_write.cc.o
+[83/149] Building CXX object lib/CMakeFiles/jxl_dec-obj.dir/jxl/jpeg/dec_jpeg_data_writer.cc.o
+[84/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_aux_out.cc.o
+[85/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_bit_writer.cc.o
+[86/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_ans.cc.o
+[87/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_butteraugli_comparator.cc.o
+[88/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_cache.cc.o
+[89/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/butteraugli/butteraugli.cc.o
+[90/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_coeff_order.cc.o
+[91/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_adaptive_quantization.cc.o
+[92/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_ans_simd.cc.o
+[93/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_context_map.cc.o
+[94/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_comparator.cc.o
+[95/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_cluster.cc.o
+[96/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_debug_image.cc.o
+[97/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_dot_dictionary.cc.o
+[98/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_external_image.cc.o
+[99/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_ac_strategy.cc.o
+[100/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_fields.cc.o
+[101/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_chroma_from_luma.cc.o
+[102/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_convolve_separable5.cc.o
+[103/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_detect_dots.cc.o
+[104/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_gaborish.cc.o
+[105/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_entropy_coder.cc.o
+[106/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_huffman.cc.o
+[107/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_huffman_tree.cc.o
+[108/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_fast_lossless.cc.o
+[109/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_icc_codec.cc.o
+[110/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_linalg.cc.o
+[111/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_image_bundle.cc.o
+[112/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_heuristics.cc.o
+[113/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_noise.cc.o
+[114/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_frame.cc.o
+[115/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_photon_noise.cc.o
+[116/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_progressive_split.cc.o
+[117/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_lz77.cc.o
+[118/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_modular.cc.o
+[119/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_splines.cc.o
+[120/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_modular_simd.cc.o
+[121/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_patch_dictionary.cc.o
+[122/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_quant_weights.cc.o
+[123/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_toc.cc.o
+[124/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/jpeg/enc_jpeg_data_reader.cc.o
+[125/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/jpeg/enc_jpeg_data.cc.o
+[126/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/encoding/enc_debug_tree.cc.o
+[127/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/jpeg/enc_jpeg_huffman_decode.cc.o
+[128/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/encode.cc.o
+[129/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/encoding/enc_encoding.cc.o
+[130/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_group.cc.o
+[131/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/transform/enc_squeeze.cc.o
+[132/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_xyb.cc.o
+[133/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/transform/enc_palette.cc.o
+[134/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/transform/enc_transform.cc.o
+[135/149] Building CXX object lib/CMakeFiles/jxl_threads.dir/threads/thread_parallel_runner.cc.o
+[136/149] Building CXX object lib/CMakeFiles/jxl_threads.dir/threads/thread_parallel_runner_internal.cc.o
+[137/149] Building CXX object lib/CMakeFiles/jxl_threads.dir/threads/resizable_parallel_runner.cc.o
+[138/149] Linking CXX static library lib/libjxl_dec-internal.a
+[139/149] Linking CXX static library lib/libjxl_dec.a
+[140/149] Linking CXX static library lib/libjxl_threads.a
+[141/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/encoding/enc_ma.cc.o
+[142/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_transforms.cc.o
+[143/149] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/modular/transform/enc_rct.cc.o
+[144/149] Linking CXX static library lib/libjxl.a
+[145/149] Linking CXX static library lib/libjxl-internal.a
+[146/149] Building CXX object tools/CMakeFiles/jxl_gauss_blur.dir/gauss_blur.cc.o
+[147/149] Linking CXX static library tools/libjxl_gauss_blur.a
+[148/149] Building CXX object tools/CMakeFiles/enc_fast_lossless.dir/__/lib/jxl/enc_fast_lossless.cc.o
+[149/149] Linking CXX static library tools/libenc_fast_lossless.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/aarch64/lib/libjxl_cms.a
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libjxl_cms.pc
+-- Installing: /workspace/work/out/aarch64/lib/libjxl.a
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libjxl.pc
+-- Installing: /workspace/work/out/aarch64/lib/libjxl_threads.a
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libjxl_threads.pc
+-- Installing: /workspace/work/out/aarch64/include/jxl
+-- Installing: /workspace/work/out/aarch64/include/jxl/encode_cxx.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/compressed_icc.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/cms_interface.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/thread_parallel_runner.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/decode_cxx.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/version.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/codestream_header.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/thread_parallel_runner_cxx.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/decode.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/jxl_export.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/jxl_cms_export.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/jxl_threads_export.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/parallel_runner.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/encode.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/stats.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/color_encoding.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/resizable_parallel_runner_cxx.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/resizable_parallel_runner.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/types.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/cms.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/gain_map.h
+-- Installing: /workspace/work/out/aarch64/include/jxl/memory_manager.h

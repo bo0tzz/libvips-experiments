@@ -1,0 +1,161 @@
+=== x86_64 jpegli
+FAIL x86_64 jpegli 19s (logs/x86_64/jpegli.log)
+/workspace/home/.local/share/mise/installs/zig/0.17.1/lib/include/avx512vlbwintrin.h:76:14: note: expanded from macro '_mm_cmp_epi16_mask'
+   76 |   ((__mmask8)__builtin_ia32_cmpw128_mask((__v8hi)(__m128i)(a), \
+      |              ^
+In file included from /workspace/work/src/x86_64/jpegli/lib/jpegli/entropy_coding.cc:28:
+In file included from /workspace/work/out/x86_64/include/hwy/foreach_target.h:149:
+In file included from /workspace/work/src/x86_64/jpegli/lib/jpegli/entropy_coding.cc:29:
+In file included from /workspace/work/out/x86_64/include/hwy/highway.h:688:
+In file included from /workspace/work/out/x86_64/include/hwy/ops/x86_avx3-inl.h:20:
+In file included from /workspace/work/out/x86_64/include/hwy/ops/x86_512-inl.h:84:
+In file included from /workspace/work/out/x86_64/include/hwy/ops/x86_256-inl.h:84:
+/workspace/work/out/x86_64/include/hwy/ops/x86_128-inl.h:2329:32: error: always_inline function '_mm_shuffle_epi8' requires target feature 'ssse3', but would be inlined into function 'TableLookupBytes' that is compiled without support for 'ssse3'
+ 2329 |       d, VFromD<decltype(du8)>{_mm_shuffle_epi8(BitCast(du8_bytes, bytes).raw,
+      |                                ^
+/workspace/work/out/x86_64/include/hwy/ops/x86_128-inl.h:4516:30: error: '__builtin_ia32_prord128' needs target feature avx512vl
+ 4516 |   return Vec128<uint32_t, N>{_mm_ror_epi32(v.raw, kBits)};
+      |                              ^
+/workspace/home/.local/share/mise/installs/zig/0.17.1/lib/include/avx512vlintrin.h:4251:13: note: expanded from macro '_mm_ror_epi32'
+ 4251 |   ((__m128i)__builtin_ia32_prord128((__v4si)(__m128i)(a), (int)(b)))
+      |             ^
+16 errors generated.
+ninja: build stopped: subcommand failed.
+-- Install configuration: "Release"
+CMake Error at _build/lib/cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/workspace/work/src/x86_64/jpegli/_build/lib/libjpegli_cms.a": No such
+  file or directory.
+Call Stack (most recent call first):
+  _build/cmake_install.cmake:52 (include)
+
+
+=== x86_64 highway
+OK x86_64 highway 13s
+=== x86_64 jpegli
+OK x86_64 jpegli 41s
+=== x86_64 jpegli
+OK x86_64 jpegli 35s
+=== x86_64 vips
+OK x86_64 vips 31s
+=== x86_64 jxl
+FAIL x86_64 jxl 146s (logs/x86_64/jxl.log)
+ld.lld: error: undefined symbol: main
+[147/159] Building CXX object tools/CMakeFiles/jxl_tool.dir/tracking_memory_manager.cc.o
+[148/159] Linking CXX static library lib/libjxl_dec.a
+[149/159] Building CXX object tools/CMakeFiles/jxl_tool.dir/speed_stats.cc.o
+[150/159] Linking CXX static library tools/libjxl_tool.a
+[151/159] Building CXX object tools/CMakeFiles/djxl_fuzzer.dir/djxl_fuzzer.cc.o
+[152/159] Linking CXX executable tools/djxl_fuzzer
+FAILED: [code=1] tools/djxl_fuzzer 
+: && /workspace/work/tc/x86_64/bin/c++ -O2 -fno-rtti -O3 -DNDEBUG -L/workspace/work/out/x86_64/lib -fPIE -pie tools/CMakeFiles/djxl_fuzzer.dir/djxl_fuzzer.cc.o -o tools/djxl_fuzzer  lib/libjxl_dec-internal.a  lib/libjxl_threads.a  tools/libjxl_tool.a  /workspace/work/out/x86_64/lib/libbrotlidec.a  /workspace/work/out/x86_64/lib/libbrotlicommon.a  /workspace/work/out/x86_64/lib/libhwy.a && :
+ld.lld: error: undefined symbol: main
+>>> referenced by start-2.33.S:104 (/workspace/home/.local/share/mise/installs/zig/0.17.1/lib/libc/glibc/sysdeps/x86_64/start-2.33.S:104)
+>>>               /workspace/home/.cache/zig/o/0aa823415d0e868664d7908e5a891521/Scrt1.o:(_start)
+[153/159] Building CXX object tools/CMakeFiles/jxl_gauss_blur.dir/gauss_blur.cc.o
+[154/159] Building CXX object lib/CMakeFiles/jxl_enc-obj.dir/jxl/enc_transforms.cc.o
+[155/159] Building CXX object tools/CMakeFiles/enc_fast_lossless.dir/__/lib/jxl/enc_fast_lossless.cc.o
+ninja: build stopped: subcommand failed.
+=== x86_64 jxl
+OK x86_64 jxl 134s
+=== x86_64 magick
+OK x86_64 magick 78s
+=== x86_64 dav1d
+OK x86_64 dav1d 26s
+=== x86_64 aom
+OK x86_64 aom 126s
+=== x86_64 vips
+FAIL x86_64 vips 39s (logs/x86_64/vips.log)
+Compiler for C supports arguments -Werror=pointer-arith: YES 
+[278/399] Compiling C object libvips/iofuncs/libiofuncs.a.p/error.c.o
+[385/399] Compiling C++ object cplusplus/libvips-cpp.a.p/VError.cpp.o
+ld.lld: error: undefined symbol: BrotliDefaultAllocFunc
+ld.lld: error: undefined symbol: BrotliDefaultFreeFunc
+ld.lld: error: undefined symbol: BrotliTransformDictionaryWord
+>>> referenced by decode.c:2242 (/workspace/work/src/x86_64/brotli/c/dec/decode.c:2242)
+>>>               decode.c.o:(ProcessCommands) in archive /workspace/work/out/x86_64/lib/libbrotlidec.a
+>>> referenced by decode.c:2242 (/workspace/work/src/x86_64/brotli/c/dec/decode.c:2242)
+>>>               decode.c.o:(SafeProcessCommands) in archive /workspace/work/out/x86_64/lib/libbrotlidec.a
+
+ld.lld: error: undefined symbol: BrotliGetDictionary
+>>> referenced by encoder_dict.c:48 (/workspace/work/src/x86_64/brotli/c/enc/encoder_dict.c:48)
+>>>               encoder_dict.c.o:(BrotliInitSharedEncoderDictionary) in archive /workspace/work/out/x86_64/lib/libbrotlienc.a
+
+ld.lld: error: undefined symbol: BrotliGetTransforms
+>>> referenced by encoder_dict.c:49 (/workspace/work/src/x86_64/brotli/c/enc/encoder_dict.c:49)
+>>>               encoder_dict.c.o:(BrotliInitSharedEncoderDictionary) in archive /workspace/work/out/x86_64/lib/libbrotlienc.a
+ninja: build stopped: subcommand failed.
+Could not rebuild /workspace/work/src/x86_64/vips/_build
+=== x86_64 vips
+OK x86_64 vips 46s
+=== x86_64 freetype
+OK x86_64 freetype 16s
+=== x86_64 fontconfig
+FAIL x86_64 fontconfig 11s (logs/x86_64/fontconfig.log)
+Checking for function "strerror" : YES 
+Checking for function "strerror_r" : YES 
+../src/fcobjshash.gperf.h:24:1: error: expected identifier or '('
+../src/fcobjshash.gperf.h:29:1: error: expected identifier or '('
+../src/fcobjshash.gperf.h:46:1: error: expected identifier or '('
+../src/fcobjshash.gperf.h:29:1: error: expected identifier or '('
+   29 | %struct-type
+      | ^
+../src/fcobjshash.gperf.h:46:1: error: expected identifier or '('
+   46 | %%
+      | ^
+3 errors generated.
+[2/39] Generating conf.d/35-lang-normalize.conf with a custom command
+[3/39] Generating fc-case/fccase.h with a custom command
+[4/39] Generating ft_alias_headers with a custom command
+[5/39] Generating alias_headers with a custom command
+[6/39] Copying file fcstdint.h
+[7/39] Generating fc-lang/fclang.h with a custom command
+ninja: build stopped: subcommand failed.
+Could not rebuild /workspace/work/src/x86_64/fontconfig/_build
+=== x86_64 fontconfig
+OK x86_64 fontconfig 8s
+=== x86_64 harfbuzz
+FAIL x86_64 harfbuzz 1s (logs/x86_64/harfbuzz.log)
+=== x86_64 harfbuzz
+OK x86_64 harfbuzz 82s
+=== x86_64 pixman
+OK x86_64 pixman 21s
+=== x86_64 cairo
+OK x86_64 cairo 15s
+=== x86_64 fribidi
+OK x86_64 fribidi 4s
+=== x86_64 pango
+OK x86_64 pango 10s
+=== x86_64 rsvg
+=== x86_64 rsvg
+FAIL x86_64 rsvg 6s (logs/x86_64/rsvg.log)
+=== x86_64 rsvg
+FAIL x86_64 rsvg 16s (logs/x86_64/rsvg.log)
+=== x86_64 xml2
+OK x86_64 xml2 60s
+=== x86_64 rsvg
+FAIL x86_64 rsvg 255s (logs/x86_64/rsvg.log)
+error[E0061]: this function takes 2 arguments but 3 arguments were supplied
+295 |     fn new_for_pdf(_size: Size, _stream: OutputStream) -> Result<Self, Error> {
+error[E0061]: this function takes 2 arguments but 3 arguments were supplied
+295 |     fn new_for_pdf(_size: Size, _stream: OutputStream) -> Result<Self, Error> {
+error[E0061]: this function takes 2 arguments but 3 arguments were supplied
+error: could not compile `rsvg_convert` (bin "rsvg-convert") due to 5 previous errors; 1 warning emitted
+command: ['/workspace/home/.cargo/bin/cargo', 'build', '--locked', '--bin', 'rsvg-convert', '--manifest-path', '/workspace/work/src/x86_64/rsvg/Cargo.toml', '--target-dir', '/workspace/work/src/x86_64/rsvg/_build/target', '--release', '--target', 'x86_64-unknown-linux-gnu', '--features', 'avif', '-p', 'rsvg_convert']
+Traceback (most recent call last):
+  File "/workspace/work/src/x86_64/rsvg/meson/cargo_wrapper.py", line 190, in <module>
+    subprocess.run(cargo_cmd, env=env, check=True)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/home/.local/share/mise/installs/python/3.13.18/lib/python3.13/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/workspace/home/.cargo/bin/cargo', 'build', '--locked', '--bin', 'rsvg-convert', '--manifest-path', '/workspace/work/src/x86_64/rsvg/Cargo.toml', '--target-dir', '/workspace/work/src/x86_64/rsvg/_build/target', '--release', '--target', 'x86_64-unknown-linux-gnu', '--features', 'avif', '-p', 'rsvg_convert']' returned non-zero exit status 101.
+while executing ['/workspace/work/src/x86_64/rsvg/meson/cargo_wrapper.py', '--cargo', '/workspace/home/.cargo/bin/cargo', '--manifest-path', '/workspace/work/src/x86_64/rsvg/Cargo.toml', '--project-build-root', '/workspace/work/src/x86_64/rsvg/_build', '--prefix', '/workspace/work/out/x86_64', '--libdir', 'lib', '--release', '--target', 'x86_64-unknown-linux-gnu', '--command=build', '--current-build-dir', 'rsvg_convert', '--current-source-dir', '/workspace/work/src/x86_64/rsvg/rsvg_convert', '--packages', 'rsvg_convert', '--bin', 'rsvg-convert', '--avif']
+FAILED: [code=1] rsvg_convert/rsvg-convert 
+/workspace/home/.local/share/mise/installs/pipx-meson/1.10.0/bin/meson --internal exe --unpickle /workspace/work/src/x86_64/rsvg/_build/meson-private/meson_exe_cargo_wrapper.py_714d628159e059a7b0cc0fdba303515312b2e105.dat
+ninja: build stopped: subcommand failed.
+Could not rebuild /workspace/work/src/x86_64/rsvg/_build
+=== x86_64 rsvg
+OK x86_64 rsvg 98s
+=== x86_64 vips
+OK x86_64 vips 36s

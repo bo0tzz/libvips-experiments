@@ -1,0 +1,8 @@
+=== aarch64 expat
+OK aarch64 expat 5s
+=== aarch64 png
+OK aarch64 png 2s
+=== aarch64 jpegturbo
+OK aarch64 jpegturbo 4s
+=== aarch64 vips
+OK aarch64 vips 30s

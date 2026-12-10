@@ -1,0 +1,121 @@
+The Meson build system
+Version: 1.10.0
+Source dir: /workspace/work/src/x86_64/pixman
+Build dir: /workspace/work/src/x86_64/pixman/_build
+Build type: cross build
+Project name: pixman
+Project version: 0.46.4
+C compiler for the host machine: /workspace/work/tc/x86_64/bin/cc (clang 22.1.8 "clang version 22.1.8")
+C linker for the host machine: /workspace/work/tc/x86_64/bin/cc ld.zigcc 0.17.1
+C compiler for the build machine: cc (gcc 14.2.0 "cc (Debian 14.2.0-19) 14.2.0")
+C linker for the build machine: cc ld.bfd 2.44
+Build machine cpu family: x86_64
+Build machine cpu: x86_64
+Host machine cpu family: x86_64
+Host machine cpu: x86_64
+Target machine cpu family: x86_64
+Target machine cpu: x86_64
+Compiler for C supports arguments -Wdeclaration-after-statement: YES 
+Compiler for C supports arguments -fno-strict-aliasing: YES 
+Compiler for C supports arguments -fvisibility=hidden: YES 
+Compiler for C supports arguments -Wundef: YES 
+Compiler for C supports arguments -ftrapping-math: YES 
+Compiler for C supports arguments -Wunused-local-typedefs: YES 
+Checking if "SSSE3 Intrinsic Support" compiles: YES 
+Checking if "test for ASM .func directive" compiles: NO 
+Checking if "test for ASM .syntax unified directive" compiles: NO 
+Checking if "test for ASM leading underscore" links: NO 
+Checking if "GNU Inline ASM support." compiles: YES 
+Dependency openmp skipped: feature openmp disabled
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Found CMake: NO
+Run-time dependency gtk+-3.0 found: NO (tried pkgconfig and cmake)
+Run-time dependency glib-2.0 found: YES 2.86.3
+Library m found: YES
+Run-time dependency threads found: YES
+Has header "pthread.h" : YES 
+Checking for function "sigaction" : YES 
+Checking for function "alarm" : YES 
+Checking for function "mprotect" : YES 
+Checking for function "getpagesize" : YES 
+Checking for function "mmap" : YES 
+Checking for function "getisax" : NO 
+Checking for function "gettimeofday" : YES 
+Checking for function "posix_memalign" : YES 
+Checking for function "feenableexcept" with dependency -lm: YES 
+Header "fenv.h" has symbol "FE_DIVBYZERO" : YES 
+Check usable header "sys/mman.h" : YES 
+Check usable header "fenv.h" : YES 
+Check usable header "unistd.h" : YES 
+Checking if "TLS via __thread" compiles: YES 
+Checking if "__attribute__((constructor))" links: YES 
+Checking if "__attribute__((destructor))" links: YES 
+Checking if "Has float128 support" links: YES 
+Checking for function "clz" : YES 
+Checking if "Support for GCC vector extensions" links: YES 
+Checking for size of "long" : 8 
+Configuring pixman-config.h using configuration
+Configuring pixman-version.h using configuration
+Found pkg-config: YES (/workspace/work/tc/x86_64/bin/pkg-config) 0.29.2
+Build targets in project: 4
+
+pixman 0.46.4
+
+  User defined options
+    Cross files    : /workspace/work/tc/x86_64/meson-cross.ini
+    b_staticpic    : true
+    buildtype      : release
+    default_library: static
+    demos          : disabled
+    gtk            : disabled
+    libdir         : lib
+    libpng         : disabled
+    openmp         : disabled
+    prefix         : /workspace/work/out/x86_64
+    tests          : disabled
+
+Found ninja-1.13.2 at /workspace/home/.local/share/mise/installs/ninja/1.13.2/ninja
+ninja: Entering directory `/workspace/work/src/x86_64/pixman/_build'
+[1/39] Compiling C object pixman/libpixman-1.a.p/pixman-arm.c.o
+[2/39] Compiling C object pixman/libpixman-1.a.p/pixman-gradient-walker.c.o
+[3/39] Compiling C object pixman/libpixman-1.a.p/pixman-general.c.o
+[4/39] Compiling C object pixman/libpixman-1.a.p/pixman-implementation.c.o
+[5/39] Compiling C object pixman/libpixman-1.a.p/pixman-conical-gradient.c.o
+[6/39] Compiling C object pixman/libpixman-1.a.p/pixman-mips.c.o
+[7/39] Compiling C object pixman/libpixman-1.a.p/pixman-filter.c.o
+[8/39] Compiling C object pixman/libpixman-1.a.p/pixman-glyph.c.o
+[9/39] Compiling C object pixman/libpixman-1.a.p/pixman-linear-gradient.c.o
+[10/39] Compiling C object pixman/libpixman-1.a.p/pixman-noop.c.o
+[11/39] Compiling C object pixman/libpixman-1.a.p/pixman-ppc.c.o
+[12/39] Compiling C object pixman/libpixman-1.a.p/pixman-riscv.c.o
+[13/39] Compiling C object pixman/libpixman-1.a.p/pixman-edge-accessors.c.o
+[14/39] Compiling C object pixman/libpixman-1.a.p/pixman-radial-gradient.c.o
+[15/39] Compiling C object pixman/libpixman-1.a.p/pixman-solid-fill.c.o
+[16/39] Compiling C object pixman/libpixman-1.a.p/pixman-timer.c.o
+[17/39] Compiling C object pixman/libpixman-ssse3.a.p/pixman-ssse3.c.o
+[18/39] Linking static target pixman/libpixman-ssse3.a
+[19/39] Compiling C object pixman/libpixman-1.a.p/pixman-image.c.o
+[20/39] Compiling C object pixman/libpixman-1.a.p/pixman.c.o
+[21/39] Compiling C object pixman/libpixman-1.a.p/pixman-x86.c.o
+[22/39] Compiling C object pixman/libpixman-1.a.p/pixman-matrix.c.o
+[23/39] Compiling C object pixman/libpixman-1.a.p/pixman-utils.c.o
+[24/39] Compiling C object pixman/libpixman-1.a.p/pixman-edge.c.o
+[25/39] Compiling C object pixman/libpixman-1.a.p/pixman-trap.c.o
+[26/39] Compiling C object pixman/libpixman-1.a.p/pixman-bits-image.c.o
+[27/39] Compiling C object pixman/libpixman-1.a.p/pixman-region16.c.o
+[28/39] Compiling C object pixman/libpixman-1.a.p/pixman-combine32.c.o
+[29/39] Compiling C object pixman/libpixman-1.a.p/pixman-region64f.c.o
+[30/39] Compiling C object pixman/libpixman-1.a.p/pixman-region32.c.o
+[31/39] Compiling C object pixman/libpixman-1.a.p/pixman-access-accessors.c.o
+[32/39] Compiling C object pixman/libpixman-1.a.p/pixman-access.c.o
+[33/39] Compiling C object pixman/libpixman-mmx.a.p/pixman-mmx.c.o
+[34/39] Linking static target pixman/libpixman-mmx.a
+[35/39] Compiling C object pixman/libpixman-1.a.p/pixman-combine-float.c.o
+[36/39] Compiling C object pixman/libpixman-1.a.p/pixman-fast-path.c.o
+[37/39] Compiling C object pixman/libpixman-sse2.a.p/pixman-sse2.c.o
+[38/39] Linking static target pixman/libpixman-sse2.a
+[39/39] Linking static target pixman/libpixman-1.a
+Installing pixman/libpixman-1.a to /workspace/work/out/x86_64/lib
+Installing /workspace/work/src/x86_64/pixman/pixman/pixman.h to /workspace/work/out/x86_64/include/pixman-1
+Installing /workspace/work/src/x86_64/pixman/_build/pixman/pixman-version.h to /workspace/work/out/x86_64/include/pixman-1
+Installing /workspace/work/src/x86_64/pixman/_build/meson-private/pixman-1.pc to /workspace/work/out/x86_64/lib/pkgconfig

@@ -1,0 +1,74 @@
+-- The C compiler identification is Clang 22.1.8
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /workspace/work/tc/aarch64/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Building for target architecture: aarch64
+-- Found ZLIB: /workspace/work/out/aarch64/lib/libz.a (found version "1.3.1")
+-- Looking for pow in m
+-- Looking for pow in m - found
+-- Performing Test HAVE_LD_VERSION_SCRIPT
+-- Performing Test HAVE_LD_VERSION_SCRIPT - Success
+-- Found AWK program: /usr/bin/nawk
+-- Creating standard configuration
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/work/src/aarch64/png/_build
+[1/32] Generating pngprefix.h
+[2/32] Generating pnglibconf.c
+[3/32] Generating scripts/pnglibconf.c
+[4/32] Generating scripts/symbols.out
+[5/32] Generating pnglibconf.out
+[6/32] Generating scripts/symbols.chk
+[7/32] Generating pnglibconf.h
+[8/32] Generating scripts/prefix.out
+[9/32] Generating scripts/sym.out
+[10/32] Generating libpng.sym
+[11/32] Generating scripts/vers.out
+[12/32] Generating libpng.vers
+[13/32] Generating scripts/intprefix.out
+[14/32] Building C object CMakeFiles/png_static.dir/pngwio.c.o
+[15/32] Building C object CMakeFiles/png_static.dir/pngrio.c.o
+[16/32] Building C object CMakeFiles/png_static.dir/pngmem.c.o
+[17/32] Building C object CMakeFiles/png_static.dir/arm/arm_init.c.o
+[18/32] Building C object CMakeFiles/png_static.dir/pngwtran.c.o
+[19/32] Building C object CMakeFiles/png_static.dir/pngtrans.c.o
+[20/32] Building C object CMakeFiles/png_static.dir/pngerror.c.o
+[21/32] Building C object CMakeFiles/png_static.dir/pngpread.c.o
+[22/32] Building C object CMakeFiles/png_static.dir/pngget.c.o
+[23/32] Building C object CMakeFiles/png_static.dir/pngset.c.o
+[24/32] Building C object CMakeFiles/png_static.dir/pngwrite.c.o
+[25/32] Building C object CMakeFiles/png_static.dir/arm/palette_neon_intrinsics.c.o
+[26/32] Building C object CMakeFiles/png_static.dir/png.c.o
+[27/32] Building C object CMakeFiles/png_static.dir/pngwutil.c.o
+[28/32] Building C object CMakeFiles/png_static.dir/arm/filter_neon_intrinsics.c.o
+[29/32] Building C object CMakeFiles/png_static.dir/pngread.c.o
+[30/32] Building C object CMakeFiles/png_static.dir/pngrutil.c.o
+[31/32] Building C object CMakeFiles/png_static.dir/pngrtran.c.o
+[32/32] Linking C static library libpng16.a
+-- Install configuration: "Release"
+-- Installing: /workspace/work/out/aarch64/lib/libpng16.a
+-- Installing: /workspace/work/out/aarch64/lib/libpng.a
+-- Installing: /workspace/work/out/aarch64/include/png.h
+-- Installing: /workspace/work/out/aarch64/include/pngconf.h
+-- Installing: /workspace/work/out/aarch64/include/pnglibconf.h
+-- Installing: /workspace/work/out/aarch64/include/libpng16/png.h
+-- Installing: /workspace/work/out/aarch64/include/libpng16/pngconf.h
+-- Installing: /workspace/work/out/aarch64/include/libpng16/pnglibconf.h
+-- Installing: /workspace/work/out/aarch64/bin/libpng-config
+-- Installing: /workspace/work/out/aarch64/bin/libpng16-config
+-- Installing: /workspace/work/out/aarch64/share/man/man3/libpng.3
+-- Installing: /workspace/work/out/aarch64/share/man/man3/libpngpf.3
+-- Installing: /workspace/work/out/aarch64/share/man/man5/png.5
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libpng.pc
+-- Up-to-date: /workspace/work/out/aarch64/bin/libpng-config
+-- Installing: /workspace/work/out/aarch64/lib/pkgconfig/libpng16.pc
+-- Up-to-date: /workspace/work/out/aarch64/bin/libpng16-config
+-- Installing: /workspace/work/out/aarch64/lib/libpng/libpng16.cmake
+-- Installing: /workspace/work/out/aarch64/lib/libpng/libpng16-release.cmake
+-- Up-to-date: /workspace/work/out/aarch64/lib/libpng16.a
+-- Installing: /workspace/work/out/aarch64/lib/cmake/PNG/PNGTargets.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/PNG/PNGTargets-release.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/PNG/PNGConfig.cmake
+-- Installing: /workspace/work/out/aarch64/lib/cmake/PNG/PNGConfigVersion.cmake
