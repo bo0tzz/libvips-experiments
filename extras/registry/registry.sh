@@ -2,6 +2,7 @@
 # The layout mirrors the hosted one: /index/ is the sparse index, /releases/download/v<version>/ holds the crates.
 set -euo pipefail
 
+here=$(cd "$(dirname "$0")" && pwd)
 root=$PWD
 base=http://127.0.0.1:8650
 index_url=sparse+$base/index/
@@ -27,7 +28,7 @@ publish() {
     manifest=$(tar xzf "$crate" -O --wildcards '*/Cargo.toml')
     name=$(sed -n 's/^name = "\(.*\)"/\1/p' <<< "$manifest" | head -n 1)
     version=$(sed -n 's/^version = "\(.*\)"/\1/p' <<< "$manifest" | head -n 1)
-    python3 "$root/extras/registry/add.py" "$www/index" "$index_url" "$crate"
+    python3 "$here/add.py" "$www/index" "$index_url" "$crate"
     mkdir -p "$www/releases/download/v$version"
     cp "$crate" "$www/releases/download/v$version/$name.crate"
   done

@@ -10,8 +10,8 @@ The spikes that led here are on the `sloppod/*` branches.
 ## How it fits together
 
 ```
-mise.toml                 the pinned tools, the environment the build runs in, and the tasks
-build/                    everything that goes into building the bundle
+build/                    everything that goes into building the bundle; run mise from here
+  mise.toml                 the pinned tools, the environment the build runs in, and the tasks
   packages/<name>/          one directory per library:
     source.json               pinned source (commit, or tarball and checksum)
     build.sh                  how to build it, and which libraries have to be built first
@@ -20,6 +20,7 @@ build/                    everything that goes into building the bundle
   toolchain/                small scripts that make zig look like cc, ar and pkg-config
   targets/<target>/         what a target is to zig, meson, CMake and autotools
   functions.sh              the steps the build scripts repeat
+  work/                     build output, not in git
 extras/                   everything else
   check/                    checks on the linked bundle, and a small C program that uses it
   crates/                   wraps the bundle in cargo crates
@@ -28,7 +29,7 @@ extras/                   everything else
 ```
 
 ```
-build/packages/<name>   mise run <name>:build
+packages/<name>         mise run <name>:build
         ▼
 work/prefix/<target>    everything as static, position-independent archives
         │  mise run bundle:build
@@ -44,15 +45,15 @@ vips-bundle             front crate: picks the target's crate and puts the libra
 prefix. mise runs it as the task `<name>:build`. Its `depends` line names the libraries that have to be in the prefix
 first, and that is the only place the build order is written down; mise builds whatever doesn't depend on each other
 in parallel. The `sources` and `outputs` lines say what the script reads and what it installs, which is how mise knows
-to skip a library that is up to date and to rebuild the ones that depend on a library that changed.
-`build/functions.sh` has `fetch` and one function each for a meson, CMake and autotools install.
+to skip a library that is up to date and to rebuild the ones that depend on a library that changed. `functions.sh`
+has `fetch` and one function each for a meson, CMake and autotools install.
 
 **Toolchain.** `mise install` provides everything pinned: zig as the C and C++ compiler, cmake, meson, ninja, nasm,
 pkg-config, jq, rust. zig targets glibc 2.28 whatever the host has, so there is no build container. `mise.toml` sets
-the environment every build script runs in: `CC` and friends pointing at the scripts in `build/toolchain/`, the
-flags, the prefix, and where pkg-config looks. Adding a target starts with a directory in `build/targets/`. The host
-still needs `make`, `perl`, `git`, `curl`, `tar`, `patch`, autotools (libraw is built from git with `autoreconf`), and
-binutils (`readelf`, `nm`) for the checks.
+the environment every build script runs in: `CC` and friends pointing at the scripts in `toolchain/`, the flags, the
+prefix, and where pkg-config looks. Adding a target starts with a directory in `targets/`. The host still needs
+`make`, `perl`, `git`, `curl`, `tar`, `patch`, autotools (libraw is built from git with `autoreconf`), and binutils
+(`readelf`, `nm`) for the checks.
 
 **The library.** libvips, GLib and GObject go in whole and are the only exported symbols (`vips_*`, `g_*`). Everything
 else is linked in by reference and hidden, including the C++ runtime. At runtime it needs glibc and nothing else.
@@ -65,6 +66,7 @@ registry: a sparse index of plain files, with the `.crate` files as release asse
 ## Build
 
 ```sh
+cd build
 mise install
 mise run check                  # builds what is out of date, links the bundle and checks it
 mise run libheif:build          # one library and whatever it depends on
@@ -72,13 +74,13 @@ mise tasks log libheif:build    # the output of a library's last build
 ```
 
 `TARGET` picks the target and defaults to `x86_64-unknown-linux-gnu`. A build from nothing takes about three minutes
-on 20 cores. After that mise skips a library until its directory, `build/functions.sh`, the toolchain scripts, the
-target's settings, `mise.toml` or a library it depends on changes. `rm -rf work/prefix work/src` starts over.
+on 20 cores. After that mise skips a library until its directory, `functions.sh`, the toolchain scripts, the target's
+settings, `mise.toml` or a library it depends on changes. `rm -rf work/prefix work/src` starts over.
 
 ## Try it from a consumer
 
 ```sh
-mise run crates 0.1.0     # writes work/crates
+mise run crates 0.1.0     # in build/; writes work/crates
 mise run registry         # packages them, publishes into work/registry, serves on 127.0.0.1:8650
 ```
 
@@ -99,7 +101,7 @@ loader path of `cargo test` and `cargo run`. The crate that calls libvips emits
 library after its user on the link line, as `--as-needed` linkers require. Dependents of `vips-bundle` get
 `DEP_VIPS_BUNDLE_LIBRARY`, the file to ship next to whatever links it, and `DEP_VIPS_BUNDLE_INCLUDE`.
 
-To use a bundle that isn't published, point `VIPS_BUNDLE_DIR` at `work/dist/<target>`. `Cargo.lock` is untouched.
+To use a bundle that isn't published, point `VIPS_BUNDLE_DIR` at `build/work/dist/<target>`. `Cargo.lock` is untouched.
 
 ## Carrying a patch
 

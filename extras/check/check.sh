@@ -26,7 +26,7 @@ stray=$(grep -v -E '^(vips_|g_)' <<< "$exported" || true)
 ! grep -qx g_param_spec_types <<< "$exported" || fail "exports g_param_spec_types"
 
 smoke=work/smoke-$TARGET
-"$CC" -O1 -o "$smoke" extras/check/smoke.c -I"$DIST/include" -I"$DIST/include/glib-2.0" \
+"$CC" -O1 -o "$smoke" "$(dirname "$0")/smoke.c" -I"$DIST/include" -I"$DIST/include/glib-2.0" \
   -L"$DIST/lib" -lvips-bundle -Wl,-rpath,"$DIST/lib"
 "$smoke"
 

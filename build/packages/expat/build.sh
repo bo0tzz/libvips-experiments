@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-#MISE sources=["build/packages/expat/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/expat/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libexpat.a"]
 set -euo pipefail
-source build/functions.sh
+source functions.sh
 
 fetch expat
 cd expat

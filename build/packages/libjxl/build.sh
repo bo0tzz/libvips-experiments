@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 #MISE depends=["highway:build", "brotli:build", "lcms2:build"]
-#MISE sources=["build/packages/libjxl/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/libjxl/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libjxl.a"]
 set -euo pipefail
-source build/functions.sh
+source functions.sh
 
 fetch libjxl
 # Sizeless SVE is disabled as it corrupts chroma upsampling above 128-bit vector length.

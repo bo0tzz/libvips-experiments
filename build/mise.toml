@@ -11,27 +11,27 @@ rust = "1.99.1"
 
 [env]
 TARGET = "{{ get_env(name='TARGET', default='x86_64-unknown-linux-gnu') }}"
-_.file = "build/targets/{{ env.TARGET }}/env"
+_.file = "targets/{{ env.TARGET }}/env"
 
 PREFIX = "{{ config_root }}/work/prefix/{{ env.TARGET }}"
 DIST = "{{ config_root }}/work/dist/{{ env.TARGET }}"
 
-# zig, through the scripts in build/toolchain.
-CC = "{{ config_root }}/build/toolchain/cc"
-CXX = "{{ config_root }}/build/toolchain/c++"
-AR = "{{ config_root }}/build/toolchain/ar"
-RANLIB = "{{ config_root }}/build/toolchain/ranlib"
+# zig, through the scripts in toolchain/.
+CC = "{{ config_root }}/toolchain/cc"
+CXX = "{{ config_root }}/toolchain/c++"
+AR = "{{ config_root }}/toolchain/ar"
+RANLIB = "{{ config_root }}/toolchain/ranlib"
 CFLAGS = "-ffunction-sections -fdata-sections"
 CXXFLAGS = "-ffunction-sections -fdata-sections"
 CPPFLAGS = "-I{{ env.PREFIX }}/include"
 LDFLAGS = "-L{{ env.PREFIX }}/lib"
 # Only the prefix is searched, never the host.
-PKG_CONFIG = "{{ config_root }}/build/toolchain/pkg-config"
+PKG_CONFIG = "{{ config_root }}/toolchain/pkg-config"
 PKG_CONFIG_LIBDIR = "{{ env.PREFIX }}/lib/pkgconfig"
 PKG_CONFIG_PATH = false
 
 [task_config]
-includes = ["build/packages"]
+includes = ["packages"]
 
 [settings]
 task.output = "summary"
@@ -40,15 +40,15 @@ task.logs = true
 [tasks.check]
 description = "Build the bundle and check it: glibc baseline, nothing but glibc at runtime, only vips_* and g_* exported"
 depends = ["bundle:build"]
-run = "extras/check/check.sh"
+run = "../extras/check/check.sh"
 output = "prefix"
 
 [tasks.crates]
 description = "Write the cargo crates for a bundle version into work/crates, e.g. mise run crates 0.1.0"
-run = "extras/crates/crates.sh"
+run = "../extras/crates/crates.sh"
 output = "prefix"
 
 [tasks.registry]
 description = "Publish work/crates into a registry under work/registry and serve it on 127.0.0.1:8650"
-run = "extras/registry/registry.sh"
+run = "../extras/registry/registry.sh"
 raw = true

@@ -1,9 +1,9 @@
 # Sourced by the package build scripts: the steps they repeat. Their environment comes from mise.toml.
 
-# Unpacks the source pinned in build/packages/<name>/source.json into a fresh directory, applies the patches that sit
+# Unpacks the source pinned in packages/<name>/source.json into a fresh directory, applies the patches that sit
 # next to it, and changes into it. Downloads are kept in work/dl.
 fetch() {
-  local name=$1 package=$MISE_PROJECT_ROOT/build/packages/$1 downloads=$MISE_PROJECT_ROOT/work/dl
+  local name=$1 package=$MISE_PROJECT_ROOT/packages/$1 downloads=$MISE_PROJECT_ROOT/work/dl
   local src=$MISE_PROJECT_ROOT/work/src/$TARGET/$1 pin cache submodule patch
   pin=$package/source.json
   rm -rf "$src"
@@ -40,13 +40,13 @@ fetch() {
 }
 
 meson_install() {
-  meson setup _build --cross-file="$MISE_PROJECT_ROOT/build/targets/$TARGET/meson.ini" --prefix="$PREFIX" \
+  meson setup _build --cross-file="$MISE_PROJECT_ROOT/targets/$TARGET/meson.ini" --prefix="$PREFIX" \
     --libdir=lib --default-library=static --buildtype=release -Db_staticpic=true "$@"
   meson install -C _build
 }
 
 cmake_install() {
-  cmake -S . -B _build -G Ninja -DCMAKE_TOOLCHAIN_FILE="$MISE_PROJECT_ROOT/build/targets/$TARGET/toolchain.cmake" \
+  cmake -S . -B _build -G Ninja -DCMAKE_TOOLCHAIN_FILE="$MISE_PROJECT_ROOT/targets/$TARGET/toolchain.cmake" \
     -DCMAKE_FIND_ROOT_PATH="$PREFIX" -DCMAKE_INSTALL_PREFIX="$PREFIX" -DCMAKE_INSTALL_LIBDIR=lib \
     -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=OFF "$@"
   cmake --build _build

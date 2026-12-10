@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-#MISE sources=["build/packages/libwebp/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/libwebp/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libwebp.a"]
 set -euo pipefail
-source build/functions.sh
+source functions.sh
 
 fetch libwebp
 cmake_install -DWEBP_BUILD_ANIM_UTILS=OFF -DWEBP_BUILD_CWEBP=OFF -DWEBP_BUILD_DWEBP=OFF -DWEBP_BUILD_GIF2WEBP=OFF \

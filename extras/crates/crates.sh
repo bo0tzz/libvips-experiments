@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
+here=$(dirname "$0")
 version=${1:?usage: mise run crates <version>}
-full_version=$version+vips.$(jq -r .version build/packages/libvips/source.json)
+full_version=$version+vips.$(jq -r .version packages/libvips/source.json)
 out=work/crates
 
 cfg_for() {
@@ -28,8 +29,8 @@ for dist in work/dist/*/; do
   mkdir -p "$out/$name/src"
   cp -a "$dist/lib" "$dist/include" "$dist/sources.json" "$out/$name/"
   sed -e "s/@NAME@/$name/g" -e "s/@VERSION@/$full_version/g" -e "s/@TRIPLE@/$target/g" \
-    -e "s/@LINKS@/${name//-/_}/g" extras/crates/target/Cargo.toml > "$out/$name/Cargo.toml"
-  sed -e "s/@NAME@/$name/g" -e "s/@TRIPLE@/$target/g" extras/crates/target/build.rs > "$out/$name/build.rs"
+    -e "s/@LINKS@/${name//-/_}/g" "$here"/target/Cargo.toml > "$out/$name/Cargo.toml"
+  sed -e "s/@NAME@/$name/g" -e "s/@TRIPLE@/$target/g" "$here"/target/build.rs > "$out/$name/build.rs"
   echo '#![no_std]' > "$out/$name/src/lib.rs"
   dependencies+="
 [target.'cfg($cfg)'.dependencies]
@@ -41,10 +42,10 @@ done
 # The front crate, which depends on whichever of those matches the target being compiled.
 mkdir -p "$out/vips-bundle/src"
 {
-  sed -e "s/@VERSION@/$full_version/g" extras/crates/front/Cargo.toml
+  sed -e "s/@VERSION@/$full_version/g" "$here"/front/Cargo.toml
   echo "$dependencies"
 } > "$out/vips-bundle/Cargo.toml"
-sed -e "s/@TARGETS@/${targets[*]}/" extras/crates/front/build.rs > "$out/vips-bundle/build.rs"
+sed -e "s/@TARGETS@/${targets[*]}/" "$here"/front/build.rs > "$out/vips-bundle/build.rs"
 echo '#![no_std]' > "$out/vips-bundle/src/lib.rs"
 
 echo "$full_version: ${targets[*]}"

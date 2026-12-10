@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 #MISE description="Link the libraries into work/dist/$TARGET: one shared library, its headers and the list of sources"
 #MISE depends=["libvips:build"]
-#MISE sources=["build/packages/bundle/*", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/bundle/*", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/dist/{{env.TARGET}}/lib/libvips-bundle.so"]
 set -euo pipefail
 
@@ -21,7 +21,7 @@ done
 
 "$CXX" -shared -o "$DIST/lib/libvips-bundle.so" \
   -Wl,-soname,libvips-bundle.so \
-  -Wl,--version-script=build/packages/bundle/exports.map \
+  -Wl,--version-script=packages/bundle/exports.map \
   -Wl,-Bsymbolic -Wl,-z,nodelete -Wl,--gc-sections -Wl,--no-undefined -s \
   -Wl,--whole-archive "${api[@]}" -Wl,--no-whole-archive \
   "${rest[@]}"
@@ -30,4 +30,4 @@ cp -a "$PREFIX/include/vips" "$PREFIX/include/glib-2.0" "$DIST/include/"
 cp "$PREFIX/lib/glib-2.0/include/glibconfig.h" "$DIST/include/glib-2.0/"
 
 jq -s 'map({(.name): {version, revision, sha256} | with_entries(select(.value != null))}) | add' \
-  build/packages/*/source.json > "$DIST/sources.json"
+  packages/*/source.json > "$DIST/sources.json"

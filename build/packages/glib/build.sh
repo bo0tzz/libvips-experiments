@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 #MISE depends=["pcre2:build", "libffi:build", "zlib-ng:build"]
-#MISE sources=["build/packages/glib/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/glib/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libglib-2.0.a"]
 set -euo pipefail
-source build/functions.sh
+source functions.sh
 
 fetch glib
 meson_install -Dintrospection=disabled -Dnls=disabled -Dlibmount=disabled -Dselinux=disabled -Dsysprof=disabled \

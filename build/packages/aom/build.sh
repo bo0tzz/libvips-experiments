@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-#MISE sources=["build/packages/aom/*", "build/*.sh", "build/toolchain/*", "build/targets/**/*", "mise.*"]
+#MISE sources=["packages/aom/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libaom.a"]
 set -euo pipefail
-source build/functions.sh
+source functions.sh
 
 fetch aom
 cmake_install -DENABLE_DOCS=0 -DENABLE_TESTS=0 -DENABLE_TESTDATA=0 -DENABLE_TOOLS=0 -DENABLE_EXAMPLES=0 \
