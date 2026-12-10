@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #MISE depends=["libde265:build", "dav1d:build", "aom:build", "libwebp:build"]
+#MISE sources=["build/packages/libheif/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libheif.a"]
 set -euo pipefail
 source build/env.sh
 

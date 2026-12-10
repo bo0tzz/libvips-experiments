@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #MISE depends=["zlib-ng:build"]
+#MISE sources=["build/packages/libpng/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libpng16.a"]
 set -euo pipefail
 source build/env.sh
 

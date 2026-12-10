@@ -22,6 +22,8 @@ task.logs = true
 [tasks.bundle]
 description = "Link the libraries into work/dist/$TARGET: one shared library, its headers and the list of sources"
 depends = ["libvips:build"]
+sources = ["build/bundle.sh", "build/exports.map"]
+outputs = ["work/dist/{{env.TARGET}}/lib/libvips-bundle.so"]
 run = "build/bundle.sh"
 
 [tasks.check]

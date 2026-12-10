@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #MISE depends=["highway:build", "brotli:build", "lcms2:build"]
+#MISE sources=["build/packages/libjxl/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libjxl.a"]
 set -euo pipefail
 source build/env.sh
 

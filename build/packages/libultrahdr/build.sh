@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #MISE depends=["libjpeg-turbo:build"]
+#MISE sources=["build/packages/libultrahdr/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libuhdr.a"]
 set -euo pipefail
 source build/env.sh
 

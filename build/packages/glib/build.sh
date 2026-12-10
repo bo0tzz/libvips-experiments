@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 #MISE depends=["pcre2:build", "libffi:build", "zlib-ng:build"]
+#MISE sources=["build/packages/glib/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libglib-2.0.a"]
 set -euo pipefail
 source build/env.sh
 

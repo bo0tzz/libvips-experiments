@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+#MISE sources=["build/packages/pcre2/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libpcre2-8.a"]
 set -euo pipefail
 source build/env.sh
 

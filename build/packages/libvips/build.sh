@@ -4,6 +4,8 @@
 #MISE   "libjpeg-turbo:build", "libpng:build", "libwebp:build", "libjxl:build", "libheif:build",
 #MISE   "libultrahdr:build", "libraw:build",
 #MISE ]
+#MISE sources=["build/packages/libvips/*", "build/env.sh", "build/toolchain/*", "build/targets/**/*", "mise.lock"]
+#MISE outputs=["work/prefix/{{env.TARGET}}/lib/libvips.a"]
 set -euo pipefail
 source build/env.sh
 

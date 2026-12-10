@@ -43,8 +43,10 @@ vips-bundle             front crate: picks the target's crate and puts the libra
 **Packages.** A library's `build.sh` reads top to bottom: fetch the pinned source, configure, build, install into the
 prefix. mise runs it as the task `<name>:build`. Its `depends` line names the libraries that have to be in the prefix
 first, and that is the only place the build order is written down; mise builds whatever doesn't depend on each other
-in parallel. `build/env.sh` holds what the scripts share: the paths, the compiler settings, `fetch`, and one function
-each for a meson, CMake and autotools install.
+in parallel. The `sources` and `outputs` lines say what the script reads and what it installs, which is how mise knows
+to skip a library that is up to date and to rebuild the ones that depend on a library that changed. `build/env.sh`
+holds what the scripts share: the paths, the compiler settings, `fetch`, and one function each for a meson, CMake and
+autotools install.
 
 **Toolchain.** `mise install` provides everything pinned: zig as the C and C++ compiler, cmake, meson, ninja, nasm,
 pkg-config, jq, rust. zig targets glibc 2.28 whatever the host has, so there is no build container. Adding a target
@@ -63,14 +65,14 @@ registry: a sparse index of plain files, with the `.crate` files as release asse
 
 ```sh
 mise install
-mise run check                      # builds every library, links the bundle and checks it
-mise run --skip-deps libheif:build  # just this library, against what is already in the prefix
-mise run --skip-deps bundle         # just the link
-mise tasks log libheif:build        # the output of a library's last build
+mise run check                  # builds what is out of date, links the bundle and checks it
+mise run libheif:build          # one library and whatever it depends on
+mise tasks log libheif:build    # the output of a library's last build
 ```
 
-`TARGET` picks the target and defaults to `x86_64-unknown-linux-gnu`. Nothing is skipped: a run builds everything it
-is asked for, which takes about three minutes on 20 cores. `rm -rf work/prefix work/src` gives a clean prefix.
+`TARGET` picks the target and defaults to `x86_64-unknown-linux-gnu`. A build from nothing takes about three minutes
+on 20 cores. After that mise skips a library until its directory, the shared build files, the pinned tools or a
+library it depends on changes. `rm -rf work/prefix work/src` starts over.
 
 ## Try it from a consumer
 
