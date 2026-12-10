@@ -15,6 +15,7 @@ _.file = "targets/{{ env.TARGET }}/env"
 
 PREFIX = "{{ config_root }}/work/prefix/{{ env.TARGET }}"
 DIST = "{{ config_root }}/work/dist/{{ env.TARGET }}"
+SRC = "{{ config_root }}/work/src/{{ env.TARGET }}"
 
 # zig, through the scripts in toolchain/.
 CC = "{{ config_root }}/toolchain/cc"
@@ -31,7 +32,7 @@ PKG_CONFIG_LIBDIR = "{{ env.PREFIX }}/lib/pkgconfig"
 PKG_CONFIG_PATH = false
 
 [task_config]
-includes = ["packages"]
+includes = ["packages", "tasks"]
 
 [settings]
 task.output = "summary"

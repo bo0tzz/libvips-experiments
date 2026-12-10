@@ -4,13 +4,13 @@
 #MISE   "libjpeg-turbo:build", "libpng:build", "libwebp:build", "libjxl:build", "libheif:build",
 #MISE   "libultrahdr:build", "libraw:build",
 #MISE ]
-#MISE sources=["packages/libvips/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
+#MISE sources=["packages/libvips/*", "tasks/*", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libvips.a"]
 set -euo pipefail
-source functions.sh
 
-fetch libvips
-meson_install -Dauto_features=disabled -Dmodules=disabled -Dintrospection=disabled -Dcplusplus=false \
-  -Ddeprecated=false -Dexamples=false -Dcpp-docs=false -Ddocs=false \
-  -Dzlib=enabled -Djpeg=enabled -Dpng=enabled -Dwebp=enabled -Dlcms=enabled -Dhighway=enabled \
-  -Dexif=enabled -Djpeg-xl=enabled -Dheif=enabled -Duhdr=enabled -Draw=enabled
+mise run fetch packages/libvips/source.json "$SRC/libvips"
+cd "$SRC/libvips"
+mise run meson-install -Dauto_features=disabled -Dmodules=disabled -Dintrospection=disabled -Dcplusplus=false \
+  -Ddeprecated=false -Dexamples=false -Dcpp-docs=false -Ddocs=false -Dzlib=enabled -Djpeg=enabled -Dpng=enabled \
+  -Dwebp=enabled -Dlcms=enabled -Dhighway=enabled -Dexif=enabled -Djpeg-xl=enabled -Dheif=enabled -Duhdr=enabled \
+  -Draw=enabled

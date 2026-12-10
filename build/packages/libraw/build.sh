@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 #MISE depends=["libjpeg-turbo:build", "zlib-ng:build", "lcms2:build"]
-#MISE sources=["packages/libraw/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
+#MISE sources=["packages/libraw/*", "tasks/*", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libraw_r.a"]
 set -euo pipefail
-source functions.sh
 
-fetch libraw
+mise run fetch packages/libraw/source.json "$SRC/libraw"
+cd "$SRC/libraw"
 autoreconf --install
 # zig has no OpenMP runtime.
-autotools_install --disable-examples --disable-openmp
+mise run autotools-install --disable-examples --disable-openmp

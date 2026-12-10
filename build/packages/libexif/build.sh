@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-#MISE sources=["packages/libexif/*", "*.sh", "toolchain/*", "targets/**/*", "mise.*"]
+#MISE sources=["packages/libexif/*", "tasks/*", "toolchain/*", "targets/**/*", "mise.*"]
 #MISE outputs=["work/prefix/{{env.TARGET}}/lib/libexif.a"]
 set -euo pipefail
-source functions.sh
 
-fetch libexif
-autotools_install --disable-nls --disable-docs
+mise run fetch packages/libexif/source.json "$SRC/libexif"
+cd "$SRC/libexif"
+mise run autotools-install --disable-nls --disable-docs
