@@ -1,0 +1,146 @@
+diff --git a/native/Cargo.lock b/native/Cargo.lock
+index d367993..9402c78 100644
+--- a/native/Cargo.lock
++++ b/native/Cargo.lock
+@@ -1382,7 +1382,6 @@ checksum = "3582f63211428f83597b51b2ddb88e2a91a9d52d12831f9d08f5e624e8977422"
+ [[package]]
+ name = "rs-vips"
+ version = "0.7.0"
+-source = "git+https://github.com/mertalev/rs-vips?rev=9bfc47697b704957fce3514e49acdfa60e312cd2#9bfc47697b704957fce3514e49acdfa60e312cd2"
+ dependencies = [
+  "num-derive",
+  "num-traits",
+diff --git a/native/Cargo.toml b/native/Cargo.toml
+index 287f689..1fb12ea 100644
+--- a/native/Cargo.toml
++++ b/native/Cargo.toml
+@@ -81,6 +81,6 @@ opt-level = 3
+ 
+ [patch.crates-io]
+ # Links libvips through pkg-config until mrdkprj/rs-vips#6 is released.
+-rs-vips = { git = "https://github.com/mertalev/rs-vips", rev = "9bfc47697b704957fce3514e49acdfa60e312cd2" }
++rs-vips = { path = "/workspace/work/rs-vips" }
+ # rawler's jxl, so that one jxl-rs is built.
+ jxl = { git = "https://github.com/libjxl/jxl-rs", rev = "ec28da9a904112d1838a0a838a054c61e8d9cea2" }
+diff --git a/native/crates/native_core/build.rs b/native/crates/native_core/build.rs
+index e36df6d..1dbb6c1 100644
+--- a/native/crates/native_core/build.rs
++++ b/native/crates/native_core/build.rs
+@@ -1,20 +1,10 @@
+-use std::env;
+-use std::process::Command;
+-
+-// rs-vips names the libraries to link but not where they are.
++// Spike: RSVG_STUB=1 / DAV1D_STUB=1 link stand-ins that the static bundle carries inside libvips.a.
+ fn main() {
+-    println!("cargo:rerun-if-env-changed=PKG_CONFIG_PATH");
+-    if env::var_os("CARGO_FEATURE_IMAGE").is_none() {
+-        return;
+-    }
+-    let output = Command::new("pkg-config")
+-        .args(["--libs-only-L", "vips >= 8.19"])
+-        .output()
+-        .expect("pkg-config is needed to find libvips");
+-    assert!(output.status.success(), "libvips 8.19 or later is needed");
+-    for path in String::from_utf8_lossy(&output.stdout).split_whitespace() {
+-        if let Some(path) = path.strip_prefix("-L") {
+-            println!("cargo:rustc-link-search=native={path}");
++    for (var, cfg) in [("RSVG_STUB", "rsvg_stub"), ("DAV1D_STUB", "dav1d_stub")] {
++        println!("cargo::rustc-check-cfg=cfg({cfg})");
++        println!("cargo::rerun-if-env-changed={var}");
++        if std::env::var_os(var).is_some() {
++            println!("cargo::rustc-cfg={cfg}");
+         }
+     }
+ }
+diff --git a/native/crates/native_core/src/vips.rs b/native/crates/native_core/src/vips.rs
+index 2960823..871633f 100644
+--- a/native/crates/native_core/src/vips.rs
++++ b/native/crates/native_core/src/vips.rs
+@@ -176,3 +176,20 @@ pub(crate) fn operation(name: &str, options: VOption) -> Result<Image> {
+     }
+     Ok(out)
+ }
++
++/// Spike: calls the C function in the bundle's libvips.a that calls the Rust staticlib standing in for librsvg.
++pub fn rsvg_stub(n: u32) -> Option<u64> {
++    #[cfg(rsvg_stub)]
++    {
++        unsafe extern "C" {
++            fn vips_stub_svgload(n: u32) -> u64;
++        }
++        // SAFETY: the stand-in takes a plain integer and returns one.
++        Some(unsafe { vips_stub_svgload(n) })
++    }
++    #[cfg(not(rsvg_stub))]
++    {
++        let _ = n;
++        None
++    }
++}
+diff --git a/native/crates/native_core/tests/dav1d_stub.rs b/native/crates/native_core/tests/dav1d_stub.rs
+new file mode 100644
+index 0000000..78f0534
+--- /dev/null
++++ b/native/crates/native_core/tests/dav1d_stub.rs
+@@ -0,0 +1,26 @@
++#![cfg(all(feature = "server", feature = "avif"))]
++// Spike: the bundle's C code calls dav1d while the same binary decodes AVIF with rav1d.
++use std::ffi::CStr;
++use std::sync::atomic::AtomicBool;
++
++#[test]
++fn bundle_dav1d_and_rav1d_share_a_binary() {
++    native_core::vips::init().unwrap();
++    let data = include_bytes!("../../codecs/tests/fixtures/srgb.avif");
++    let options = codecs::Options {
++        color_space: codecs::color::Target::Srgb,
++        target_size: None,
++        max_pixel_size: 16384,
++    };
++    assert!(codecs::decode(data, &options, &AtomicBool::new(false)).is_some(), "rav1d decodes");
++    #[cfg(dav1d_stub)]
++    {
++        unsafe extern "C" {
++            fn vips_stub_dav1d_version() -> *const std::ffi::c_char;
++        }
++        // SAFETY: dav1d_version returns a static string.
++        let version = unsafe { CStr::from_ptr(vips_stub_dav1d_version()) }.to_str().unwrap();
++        println!("dav1d_version() as the bundle's C code sees it: {version}");
++        assert!(version.starts_with("1.5"), "the bundle's C code reached {version}, not the real dav1d 1.5.1");
++    }
++}
+diff --git a/native/crates/native_core/tests/rsvg_stub.rs b/native/crates/native_core/tests/rsvg_stub.rs
+new file mode 100644
+index 0000000..1311e0c
+--- /dev/null
++++ b/native/crates/native_core/tests/rsvg_stub.rs
+@@ -0,0 +1,14 @@
++#![cfg(feature = "server")]
++// Spike: the Rust staticlib inside the bundle runs, allocates, spawns a thread and catches its own panic.
++#[test]
++fn calls_the_rust_staticlib_in_the_bundle() {
++    let Some(sum) = native_core::vips::rsvg_stub(3) else {
++        return;
++    };
++    let expected: u64 = (0..3).flat_map(|i: u32| format!("<rect x=\"{i}\"/>").into_bytes()).map(u64::from).sum();
++    assert_eq!(sum, expected + 1);
++    // u32::MAX makes the stand-in panic; its own catch_unwind turns that into 0.
++    assert_eq!(native_core::vips::rsvg_stub(u32::MAX), Some(1));
++    // And the workspace's own unwinding still works after the bundle's personality ran.
++    assert!(std::panic::catch_unwind(|| panic!("ours")).is_err());
++}
+diff --git a/native/crates/native_core_node/src/lib.rs b/native/crates/native_core_node/src/lib.rs
+index 49da4f4..5fbe079 100644
+--- a/native/crates/native_core_node/src/lib.rs
++++ b/native/crates/native_core_node/src/lib.rs
+@@ -127,3 +127,9 @@ pub fn decode_image(input: Either<String, Buffer>, options: Decode) -> AsyncTask
+ pub fn image_dimensions(input: Either<String, Buffer>) -> AsyncTask<Work<Dimensions>> {
+     Work::new(move || source(&input).dimensions())
+ }
++
++/// Spike: runs the librsvg stand-in in the bundle, or returns null without it.
++#[napi]
++pub fn rsvg_stub(n: u32) -> Option<i64> {
++    native_core::vips::rsvg_stub(n).map(|sum| sum as i64)
++}

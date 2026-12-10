@@ -1,0 +1,95 @@
+diff --git a/native/README.md b/native/README.md
+index 72f5f51..c29d7bf 100644
+--- a/native/README.md
++++ b/native/README.md
+@@ -13,7 +13,7 @@ fetches the pinned toolchain itself. The server loads it as a Node addon, which
+ - `native_core`: Flutter package with the build hook and the ffigen bindings
+   (`NOTICES` carries the licenses of the crates compiled into the core, update it with the dependencies)
+ 
+-The `server` group links libvips 8.19, which the build finds through pkg-config; set `PKG_CONFIG_PATH` when it
+-is not installed in a default location.
++The `server` group links libvips 8.19 statically from the bundle that `mise install` fetches (`http:vips-bundle`),
++found through its `vips.pc`; the addon needs no libvips or glib at runtime.
+ 
+ `mise run build`, `test`, `lint`, and `fmt`. The header and the Dart bindings come from `mise run //mobile:codegen:native`.
+diff --git a/native/crates/native_core/build.rs b/native/crates/native_core/build.rs
+deleted file mode 100644
+index e36df6d..0000000
+--- a/native/crates/native_core/build.rs
++++ /dev/null
+@@ -1,20 +0,0 @@
+-use std::env;
+-use std::process::Command;
+-
+-// rs-vips names the libraries to link but not where they are.
+-fn main() {
+-    println!("cargo:rerun-if-env-changed=PKG_CONFIG_PATH");
+-    if env::var_os("CARGO_FEATURE_IMAGE").is_none() {
+-        return;
+-    }
+-    let output = Command::new("pkg-config")
+-        .args(["--libs-only-L", "vips >= 8.19"])
+-        .output()
+-        .expect("pkg-config is needed to find libvips");
+-    assert!(output.status.success(), "libvips 8.19 or later is needed");
+-    for path in String::from_utf8_lossy(&output.stdout).split_whitespace() {
+-        if let Some(path) = path.strip_prefix("-L") {
+-            println!("cargo:rustc-link-search=native={path}");
+-        }
+-    }
+-}
+diff --git a/native/mise.dev.toml b/native/mise.dev.toml
+deleted file mode 100644
+index f1d5e30..0000000
+--- a/native/mise.dev.toml
++++ /dev/null
+@@ -1,19 +0,0 @@
+-[settings]
+-minimum_release_age_excludes = ["conda:libvips"]
+-
+-[tools]
+-"conda:libvips" = "8.19.0"
+-"conda:pkg-config" = "0.29.2"
+-"conda:zlib" = "1.3.2"
+-"conda:expat" = "2.11.0"
+-"conda:libxml2-devel" = "2.15.4"
+-"conda:libintl-devel" = { version = "0.25.1", os = ["macos"] } # glib links libintl on macOS
+-
+-[env]
+-PKG_CONFIG_PATH = { value = "{{ tools.libvips.path }}/lib/pkgconfig:{{ tools.libvips.path }}/share/pkgconfig:{{ tools.zlib.path }}/lib/pkgconfig:{{ tools.expat.path }}/lib/pkgconfig:{{ tools['libxml2-devel'].path }}/lib/pkgconfig", tools = true }
+-LIBRARY_PATH = { value = "{% if tools['libintl-devel'] is defined %}{{ tools['libintl-devel'].path }}/lib{% endif %}", tools = true }
+-# conda's libraries load through the rpath
+-CARGO_TARGET_AARCH64_APPLE_DARWIN_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_X86_64_APPLE_DARWIN_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+-CARGO_TARGET_X86_64_UNKNOWN_LINUX_GNU_RUSTFLAGS = { value = "-C link-arg=-Wl,-rpath,{{ tools.libvips.path }}/lib", tools = true }
+diff --git a/native/mise.toml b/native/mise.toml
+index 41ac2a4..a1d0c58 100644
+--- a/native/mise.toml
++++ b/native/mise.toml
+@@ -1,5 +1,12 @@
+ [tools]
+ "conda:nasm" = "2.16.03" # assembles rav1d's x86 kernels
++# libvips and all its dependencies as one static library, linked into the Node addon; nothing is needed at runtime
++"http:vips-bundle" = { version = "8.19.0-1", url = "https://github.com/immich-app/<bundle-repo>/releases/download/v{{version}}/vips-bundle-{{os()}}-{{arch()}}.tar.xz" }
++
++[env]
++# The bundle must stay outside /usr: the pkg-config crate links nothing under a system root statically.
++PKG_CONFIG_PATH = { value = "{{ tools['vips-bundle'].path }}/lib/pkgconfig", tools = true }
++VIPS_STATIC = "1"
+ 
+ [tasks.build]
+ description = "Build the native crates for the host"
+diff --git a/server/Dockerfile b/server/Dockerfile
+index 7044415..4d6c566 100644
+--- a/server/Dockerfile
++++ b/server/Dockerfile
+@@ -37,7 +37,7 @@ COPY ./native/mise.toml /usr/src/app/native/
+ ENV MISE_TRUSTED_CONFIG_PATHS=/usr/src/app/mise.toml:/usr/src/app/native/mise.toml \
+   RUSTUP_HOME=/usr/local/rustup \
+   CARGO_HOME=/usr/local/cargo
+-RUN mise --cd /usr/src/app/native install --locked rust conda:nasm
++RUN mise --cd /usr/src/app/native install --locked rust conda:nasm http:vips-bundle
+ 
+ FROM builder AS native
+ 

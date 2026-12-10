@@ -1,0 +1,28 @@
+From 8d05bfffcd02b2ff61a437122dd2a5567f9af835 Mon Sep 17 00:00:00 2001
+From: spike <spike@localhost>
+Date: Thu, 10 Dec 2026 17:24:10 +0100
+Subject: [PATCH] Return an error for an operation libvips doesn't have instead
+ of dereferencing NULL
+
+---
+ src/voption.rs | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/src/voption.rs b/src/voption.rs
+index 0c3ec9c..83bf08c 100644
+--- a/src/voption.rs
++++ b/src/voption.rs
+@@ -56,6 +56,10 @@ pub(crate) fn call_option_string_(
+ ) -> Result<c_int> {
+     unsafe {
+         let mut vips_operation = vips_operation_new(operation);
++        // An operation this libvips wasn't built with (e.g. a left-out loader) gives NULL.
++        if vips_operation.is_null() {
++            return Ok(ERROR_CODE);
++        }
+ 
+         // Set option_string before set options
+         if !option_string.is_null()
+-- 
+2.47.3
+
