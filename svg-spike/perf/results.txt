@@ -1,0 +1,33 @@
+sample                          size engine  median_ms  rss_mib      natural          out
+blend-modes.svg                 1440   rsvg      208.4     45.2  [586,930] [586,930]
+blend-modes.svg                 1440  resvg       23.9     38.2  [585,930] [586,930]
+blend-modes.svg                    0   rsvg      176.8     45.3  [586,930] [586,930]
+blend-modes.svg                    0  resvg       23.3     38.3  [585,930] [586,930]
+diagram-text.svg                1440   rsvg       30.3     45.4  [721,469] [721,469]
+diagram-text.svg                1440  resvg       15.8     39.0  [721,469] [721,469]
+diagram-text.svg                   0   rsvg       29.9     45.2  [721,469] [721,469]
+diagram-text.svg                   0  resvg       13.5     39.0  [721,469] [721,469]
+embedded-photo-6000x4000.svg    1440   rsvg     2175.5    410.7  [6000,4000] [2160,1440]
+embedded-photo-6000x4000.svg    1440  resvg      640.6    165.8  [6000,4000] [2160,1440]
+embedded-photo-6000x4000.svg       0   rsvg     2329.2    451.4  [6000,4000] [6000,4000]
+embedded-photo-6000x4000.svg       0  resvg      808.9    245.4  [6000,4000] [6000,4000]
+icon-tootle.svg                 1440   rsvg       10.7     39.2  [128,128] [128,128]
+icon-tootle.svg                 1440  resvg        6.4     35.0  [128,128] [128,128]
+icon-tootle.svg                    0   rsvg       10.8     39.2  [128,128] [128,128]
+icon-tootle.svg                    0  resvg        6.8     34.9  [128,128] [128,128]
+large-20k-paths.svg             1440   rsvg          -        0  FAILED: timeout 120 s or killed
+large-20k-paths.svg             1440  resvg     2007.8     75.0  [4000,3000] [1920,1440]
+large-20k-paths.svg                0   rsvg          -        0  FAILED: timeout 120 s or killed
+large-20k-paths.svg                0  resvg     4997.1    145.5  [4000,3000] [4000,3000]
+logo-immich.svg                 1440   rsvg       15.0     43.7  [792,792] [792,792]
+logo-immich.svg                 1440  resvg       13.0     38.9  [792,792] [792,792]
+logo-immich.svg                    0   rsvg       15.4     43.6  [792,792] [792,792]
+logo-immich.svg                    0  resvg       14.6     38.9  [792,792] [792,792]
+logomark-futo-76k.svg           1440   rsvg       10.9     39.0  [125,119] [125,119]
+logomark-futo-76k.svg           1440  resvg        6.4     34.9  [125,119] [125,119]
+logomark-futo-76k.svg              0   rsvg        9.4     39.2  [125,119] [125,119]
+logomark-futo-76k.svg              0  resvg        5.7     35.0  [125,119] [125,119]
+poster-8000-filters.svg         1440   rsvg          -        0  FAILED: vips error: OperationError - Could not copy memory. svgload: SVG rendering failed
+poster-8000-filters.svg         1440  resvg       86.1     59.7  [8000,8000] [1440,1440]
+poster-8000-filters.svg            0   rsvg          -        0  FAILED: vips error: OperationError - Could not copy memory. svgload: SVG rendering failed
+poster-8000-filters.svg            0  resvg     2675.0    717.9  [8000,8000] [8000,8000]

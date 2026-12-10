@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect width="400" height="200" fill="white"/>
+<text x="10" y="40" font-size="28">Default family (serif)</text>
+<text x="10" y="80" font-size="28" font-family="Comic Sans MS">Comic Sans MS (absent)</text>
+<text x="10" y="120" font-size="28" font-family="sans-serif">sans-serif 日本語 ✓ 😀</text>
+<text x="10" y="160" font-size="28" font-family="Noto Sans">Noto Sans</text></svg>

@@ -1,0 +1,21 @@
+[package]
+name = "svg-proof"
+version = "0.1.0"
+edition = "2024"
+license = "AGPL-3.0-only"
+publish = false
+
+[dependencies]
+# Text, embedded raster images and .svgz; no system-fonts (that would scan the host's fontconfig dirs)
+# and no memmap (fonts are read into memory once).
+resvg = { version = "0.51", default-features = false, features = ["text", "fontdb", "raster-images", "svgz"] }
+libc = "0.2"
+flate2 = "1"
+# load_fonts_dir; resvg's fontdb feature leaves out reading files.
+fontdb = { version = "0.24", default-features = false, features = ["fs"] }
+# The same binding and revision as Immich's native/Cargo.toml.
+rs-vips = { git = "https://github.com/mertalev/rs-vips", rev = "9bfc47697b704957fce3514e49acdfa60e312cd2", default-features = false }
+
+[profile.release]
+lto = true
+codegen-units = 1

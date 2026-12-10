@@ -1,0 +1,10 @@
+export MISE_DATA_DIR=/workspace/work/.tools/mise
+export MISE_CACHE_DIR=/workspace/work/.tools/mise-cache
+export CARGO_HOME=/workspace/work/.tools/cargo
+export RUSTUP_HOME=/workspace/work/.tools/rustup
+export MAMBA_ROOT_PREFIX=/workspace/work/.tools/mamba
+export PATH=$CARGO_HOME/bin:$PATH
+export MISE_GLOBAL_CONFIG_FILE=/workspace/work/.tools/mise.toml; eval "$(mise env -s bash)"
+export PKG_CONFIG_PATH=/workspace/work/.tools/env/lib/pkgconfig
+export PKG_CONFIG=/workspace/work/.tools/env/bin/pkg-config
+export RUSTFLAGS="-L /workspace/work/.tools/env/lib"
